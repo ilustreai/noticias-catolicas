@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Domingo I do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
+    "season": "Tempo Comum",
+    "celebrationTitle": "29 de novembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
     "gospelShort": "Mc 13,33-37"
   },
   "saint": {
     "feast": "\udfe3 Domingo I do Advento",
     "name": "São Francisco Antônio Fasani, verdadeiro “ministro” franciscano",
-    "description": "Celebração litúrgica do dia: Domingo I do Advento.",
+    "description": "Celebração litúrgica do dia: 29 de novembro de 2026 - Tempo Comum.",
     "url": "https://santo.cancaonova.com/santo/sao-francisco-antonio-fasani-verdadeiro-ministro-franciscano/"
   },
   "gospel": {
@@ -39,44 +39,51 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa visita paróquia romana de Acilia, onde os jovens são o motor da comunidade",
-      "summary": "A visita pastoral do Papa à Paróquia de San Carlo da Sezze, no primeiro domingo do Advento, é vista como uma bênção para os moradores da região que, há 30 anos, desejavam tanto um local de encontro para meninos e meninas que chegaram a.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-11/papa-leao-xiv-visita-paroquial-san-carlo-sezze-roma-novembro-26.html",
+      "title": "No Advento, o pedido de Leão por \"passos concretos de pacificação\" onde há guerra",
+      "summary": "Ao final da oração mariana do Angelus, neste primeiro domingo (29/11) de Advento, o Papa exortou \"passos concretos de pacificação em todos os lugares onde há guerra, e que as populações exauridas possam receber a ajuda necessária\". Leão.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-apelos-angelus-inicio-advento-paz-ajuda-guerra-26.html",
       "published": "2026-11-29"
     },
     {
       "source": "Vatican News",
-      "title": "Líderes pentecostais no Vaticano: rezamos com o Papa e pelo Papa",
-      "summary": "A audiência de Leão XIV a William Wilson, presidente da \"Pentecostal World Fellowship\" neste sábado (28/11), no Vaticano. Ele estava acompanhado do reverendo Max Barroso, presidente da Comissão para as Missões Mundiais: reiteramos a.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-lideres-pentecostais-audiencia-28-novembro-2026.html",
+      "title": "Papa aos paroquianos do centro de Roma: caminhem sempre unidos",
+      "summary": "Durante a visita à Basílica de Sant'Andrea delle Fratte, Leão XIV se reuniu, em dois momentos diferentes, com os diversos grupos presentes na paróquia e com o conselho pastoral, juntamente com os voluntários e missionários. “Todos fazem.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-saudacao-comunidade-paroquial-santo-andrea-fratte.html",
       "published": "2026-11-28"
     },
     {
       "source": "CNBB",
-      "title": "2º Encontro Nacional de Hospitais Católicos, promovido pela Comissão de Bioética da CNBB, está",
-      "summary": "O objetivo do evento é discutir sobre os principais desafios bioéticos à luz da Encíclica Magnífica Humanitas, refletir sobre a missão, identidade e vocação das instituições hospitalares católicas na realidade atual e incentivar a criação.",
-      "url": "https://www.cnbb.org.br/comissao-bioetica-2o-encontro-hospitais-catolicos/",
-      "published": "2026-11-27"
-    },
-    {
-      "source": "CNBB",
-      "title": "Dicastérios da Santa Sé nomeiam três comissários pontifícios para entidades dos Arautos do Evan",
-      "summary": "A Santa Sé publicou nesta sexta-feira, 27 de novembro, um decreto com a nomeação de três comissários pontifícios para as duas Sociedades de Vida Apostólica e a Associação Internacional de Fiéis conhecidas como Arautos do Evangelho. A.",
-      "url": "https://www.cnbb.org.br/santa-se-nomeia-tres-comissarios-pontificios-para-entidades-dos-arautos-do-evangelho/",
+      "title": "REPAM-Brasil participou de audiência pública no Senado sobre a educação superior católica na",
+      "summary": "A Rede Eclesial Pan-Amazônica (REPAM-Brasil) participou, nesta quarta-feira, 25 de novembro, de audiência pública na Comissão de Educação e Cultura do Senado Federal, em Brasília (DF), para debater a importância da presença das.",
+      "url": "https://www.cnbb.org.br/repam-brasil-participou-de-audiencia-publica-no-senado/",
       "published": "2026-11-27"
     },
     {
       "source": "ACI Digital",
-      "title": "começa a novena a Imaculada Conceição",
-      "summary": "“A beatíssima Virgem Maria, no primeiro instante de sua Conceição, por singular graça e privilégio de Deus onipotente, em vista dos méritos de Jesus Cristo, Salvador do gênero humano, foi preservada imune de toda mancha de pecado.",
-      "url": "https://www.acidigital.com/noticia/71219/novena-a-imaculada-conceicao",
+      "title": "Com o Primeiro Domingo do Advento inicia o novo Ano Litúrgico",
+      "summary": "O primeiro domingo do Advento é o primeiro dia do novo Ano Litúrgico para a Igreja Católica, a partir de agora Ano B. Nesta ocasião, no Evangelho (Mc 13,33-37), Jesus encoraja os fiéis a ficar “atentos, porque não sabeis quando chegará o.",
+      "url": "https://www.acidigital.com/noticia/71217/primeiro-domingo-do-advento-inicia-o-novo-ano-liturgico",
       "published": "2026-11-29"
     },
     {
       "source": "ACI Digital",
-      "title": "Como retomar o verdadeiro sentido do calendário do Advento, que está cada vez mais comercial",
-      "summary": "Com a chegada de dezembro, a preparação para o Natal se intensifica e uma tradição cristã nessa época é o calendário do Advento. Mas, uma versão comercial deste calendário virou tendência no Brasil entre diversas marcas de produtos de.",
-      "url": "https://www.acidigital.com/noticia/71215/como-retomar-o-verdadeiro-sentido-do-calendario-do-advento-que-esta-cada-vez-mais-comercial",
+      "title": "é celebrada santa Catarina Labouré, vidente da Medalha Milagrosa",
+      "summary": "Hoje (28), a Igreja celebra santa Catarina Labouré, vidente da Medalha Milagrosa, a quem a Virgem disse: “Deus quer te confiar uma missão; te custará trabalho, mas vencerás se pensar que o fará para a glória de Deus”.",
+      "url": "https://www.acidigital.com/noticia/71213/igreja-celebra-santa-catarina-laboure-vidente-da-medalha-milagrosa",
+      "published": "2026-11-28"
+    },
+    {
+      "source": "Shalom",
+      "title": "Vigiar é viver à espera do Senhor que vem",
+      "summary": "José Ricardo Bezerra e Felipe Bezerra 1º Domingo do Advento, Ano B (Mc 13,33-37) Começa o Advento e, com ele, um novo ano litúrgico: neste Ano B a Igreja nos conduz pelo Evangelho de São Marcos. O Evangelho deste domingo é curto, com.",
+      "url": "https://comshalom.org/vigiar-e-viver-a-espera-do-senhor-que-vem/",
+      "published": "2026-11-28"
+    },
+    {
+      "source": "Shalom",
+      "title": "Igreja inicia novo Ano Litúrgico neste domingo; saiba o que muda",
+      "summary": "1º Domingo do Advento, celebrado em 29 de novembro, marca o início de um novo Ano Litúrgico. Em 2026, a Igreja vive o Ano B, dedicado ao Evangelho de São Marcos.",
+      "url": "https://comshalom.org/comeca-neste-domingo-novo-ano-liturgico-na-igreja/",
       "published": "2026-11-28"
     }
   ],
