@@ -1,28 +1,33 @@
 {
-  "date": "2026-11-28",
-  "editionLabel": "28 de novembro de 2026",
+  "date": "2026-11-29",
+  "editionLabel": "29 de novembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
-    "season": "Tempo Comum",
-    "celebrationTitle": "Santa Maria no Sábado",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
-    "gospelShort": "Lc 21,34-36"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Domingo I do Advento",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Mc 13,33-37"
   },
   "saint": {
-    "feast": "Santa Maria no Sábado",
-    "name": "Santa Catarina Labouré e a Medalha de Nossa Senhora das Graças",
-    "description": "Celebração litúrgica do dia: Santa Maria no Sábado.",
-    "url": "https://santo.cancaonova.com/santo/santa-catarina-laboure/"
+    "feast": "\udfe3 Domingo I do Advento",
+    "name": "São Francisco Antônio Fasani, verdadeiro “ministro” franciscano",
+    "description": "Celebração litúrgica do dia: Domingo I do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-francisco-antonio-fasani-verdadeiro-ministro-franciscano/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 21,34-36)",
+    "ref": "Evangelho de Jesus Cristo segundo Marcos (Mc 13,33-37)",
     "lines": [
-      "Naquele tempo, disse Jesus aos seus discípulos: Tomai cuidado para que vossos corações não fiquem insensíveis por causa da gula, da embriaguez e das preocupações da vida, e esse dia não caia de repente sobre vós; pois esse dia cairá como uma armadilha sobre todos os habitantes de toda a terra.",
-      "Portanto, ficai atentos e orai a todo momento, a fim de terdes força para escapar de tudo o que deve acontecer e para ficardes em pé diante do Filho do Homem."
+      "Naquele tempo, disse Jesus aos seus discípulos: Cuidado!",
+      "Ficai atentos, porque não sabeis quando chegará o momento.",
+      "&Eacute; como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa.",
+      "E mandou o porteiro ficar vigiando.",
+      "Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer.",
+      "Para que não suceda que, vindo de repente, ele vos encontre dormindo.",
+      "O que vos digo, digo a todos: Vigiai! —"
     ],
-    "body": "Naquele tempo, disse Jesus aos seus discípulos: 34 \"Tomai cuidado para que vossos corações não fiquem insensíveis por causa da gula, da embriaguez e das preocupações da vida, e esse dia não caia de repente sobre vós; 35 pois esse dia cairá como uma armadilha sobre todos os habitantes de toda a terra. 36 Portanto, ficai atentos e orai a todo momento, a fim de terdes força para escapar de tudo o que deve acontecer e para ficardes em pé diante do Filho do Homem\". —",
+    "body": "Naquele tempo, disse Jesus aos seus discípulos: 33 \"Cuidado! Ficai atentos, porque não sabeis quando chegará o momento. 34 &Eacute; como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando. 35 Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer. 36 Para que não suceda que, vindo de repente, ele vos encontre dormindo. 37 O que vos digo, digo a todos: Vigiai!\" —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -34,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Líderes pentecostais no Vaticano: rezamos com o Papa e pelo Papa",
-      "summary": "A audiência de Leão XIV a William Wilson, presidente da \"Pentecostal World Fellowship\" neste sábado (28/11), no Vaticano. Ele estava acompanhado do reverendo Max Barroso, presidente da Comissão para as Missões Mundiais: reiteramos a.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-lideres-pentecostais-audiencia-28-novembro-2026.html",
+      "title": "Papa: com as outras religiões, buscar o bem que une, sem atenuar as diferenças",
+      "summary": "No discurso proferido durante a audiência aos participantes do Congresso Internacional promovido pelo Dicastério para o Diálogo Inter-religioso e pelo Pontifício Instituto Patrístico Augustinianum, o Papa exorta a um “diálogo sincero e.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-congresso-internacional-santo-agostinho-2026.html",
       "published": "2026-11-28"
     },
     {
       "source": "Vatican News",
-      "title": "Papa aos paroquianos do centro de Roma: caminhem sempre unidos",
-      "summary": "Durante a visita à Basílica de Sant'Andrea delle Fratte, Leão XIV se reuniu, em dois momentos diferentes, com os diversos grupos presentes na paróquia e com o conselho pastoral, juntamente com os voluntários e missionários. “Todos fazem.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-saudacao-comunidade-paroquial-santo-andrea-fratte.html",
+      "title": "Hebdomada Papae: o boletim de notícias em latim de 28 de novembro",
+      "summary": "As notícias do Vaticano em latim, com tradução para o italiano. No resumo deste sábado (28/11): a Audiência Geral da última quarta-feira (25/11); o encontro do Papa com os novos membros da Comissão Teológica Internacional; a preocupação.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-11/hebdomada-papae-boletim-noticias-28-novembro-2026.html",
       "published": "2026-11-28"
     },
     {
       "source": "CNBB",
-      "title": "2º Encontro Nacional de Hospitais Católicos, promovido pela Comissão de Bioética da CNBB, está",
-      "summary": "O objetivo do evento é discutir sobre os principais desafios bioéticos à luz da Encíclica Magnífica Humanitas, refletir sobre a missão, identidade e vocação das instituições hospitalares católicas na realidade atual e incentivar a criação.",
-      "url": "https://www.cnbb.org.br/comissao-bioetica-2o-encontro-hospitais-catolicos/",
+      "title": "REPAM-Brasil participou de audiência pública no Senado sobre a educação superior católica na",
+      "summary": "A Rede Eclesial Pan-Amazônica (REPAM-Brasil) participou, nesta quarta-feira, 25 de novembro, de audiência pública na Comissão de Educação e Cultura do Senado Federal, em Brasília (DF), para debater a importância da presença das.",
+      "url": "https://www.cnbb.org.br/repam-brasil-participou-de-audiencia-publica-no-senado/",
       "published": "2026-11-27"
     },
     {
       "source": "CNBB",
-      "title": "Dicastérios da Santa Sé nomeiam três comissários pontifícios para entidades dos Arautos do Evan",
-      "summary": "A Santa Sé publicou nesta sexta-feira, 27 de novembro, um decreto com a nomeação de três comissários pontifícios para as duas Sociedades de Vida Apostólica e a Associação Internacional de Fiéis conhecidas como Arautos do Evangelho. A.",
-      "url": "https://www.cnbb.org.br/santa-se-nomeia-tres-comissarios-pontificios-para-entidades-dos-arautos-do-evangelho/",
+      "title": "Deus é fiel! ganha destaque na Igreja",
+      "summary": "Dom Rodolfo Luís Weber Arcebispo de Passo Fundo (RS) Iniciamos o Advento, palavra latina que pode ser traduzida por “chegada”, “vinda”, “presença”. Entramos naquele tempo de quatro semanas com o qual se inicia um novo ano litúrgico e que.",
+      "url": "https://www.cnbb.org.br/deus-e-fiel/",
       "published": "2026-11-27"
     },
     {
       "source": "ACI Digital",
-      "title": "Oração de bênção da árvore de Natal em família",
-      "summary": "Em muitas famílias, costuma-se colocar a árvore de Natal em um lugar visível da casa e enfeitá-la com luzes, estrelas e presentes. Mas, o que significa para um cristão preparar sua árvore? Conheça a mensagem que traz este símbolo e como abençoá-lo em família. A ÁRVORE nos traz à memória a árvore do Paraíso (cf. Gn 2,9-17) de cujo fruto comeram Adão e Eva, desobedecendo a Deus. A árvore, então, nos lembra da origem de nossa desgraça: o pecado....",
-      "url": "https://www.acidigital.com/noticia/50522/oracao-de-bencao-da-arvore-de-natal-em-familia",
+      "title": "Com o Primeiro Domingo do Advento inicia o novo Ano Litúrgico",
+      "summary": "O primeiro domingo do Advento é o primeiro dia do novo Ano Litúrgico para a Igreja Católica, a partir de agora Ano B. Nesta ocasião, no Evangelho (Mc 13,33-37), Jesus encoraja os fiéis a ficar “atentos, porque não sabeis quando chegará o.",
+      "url": "https://www.acidigital.com/noticia/71217/primeiro-domingo-do-advento-inicia-o-novo-ano-liturgico",
+      "published": "2026-11-29"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "é celebrada santa Catarina Labouré, vidente da Medalha Milagrosa",
+      "summary": "Hoje (28), a Igreja celebra santa Catarina Labouré, vidente da Medalha Milagrosa, a quem a Virgem disse: “Deus quer te confiar uma missão; te custará trabalho, mas vencerás se pensar que o fará para a glória de Deus”.",
+      "url": "https://www.acidigital.com/noticia/71213/igreja-celebra-santa-catarina-laboure-vidente-da-medalha-milagrosa",
       "published": "2026-11-28"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Esporte ajuda jovens a superar isolamento digital, diz o papa",
-      "summary": "O papa Leão XIV disse que o esporte é uma das atividades que mais incentiva os jovens a \"sair\" e \"confrontar a realidade física\".",
-      "url": "https://www.acidigital.com/noticia/71201/esporte-ajuda-jovens-a-superar-isolamento-digital-diz-o-papa",
-      "published": "2026-11-27"
     },
     {
       "source": "Aleteia",
-      "title": "O labirinto das sombras e a fé: Por trás do ritual de exorcismos da igreja católica",
-      "summary": "A história da humanidade sempre caminhou de mãos dadas com o mistério, tateando os limites entre a fé e a razão consegue explicar e aquilo que escapa à nossa compreensão mais profunda. Desde os primórdios, a figura do maligno e a sombra.",
-      "url": "https://pt.aleteia.org/2026/11/27/o-labirinto-das-sombras-e-a-fe-por-tras-do-ritual-de-exorcismos-da-igreja-catolica/",
+      "title": "O remédio do Advento: a queda dos donos da razão",
+      "summary": "Quem acha que já tem resposta para tudo costuma fechar a porta antes mesmo de ouvir a batida. É o retrato daquele que lê meia dúzia de páginas na internet, repete frases prontas, corrige o jeito como o outro cozinha, ensina ou reza, e.",
+      "url": "https://pt.aleteia.org/2026/11/27/o-remedio-do-advento-a-queda-dos-donos-da-razao/",
       "published": "2026-11-27"
     }
   ],
   "closingQuote": {
-    "text": "Ficai atentos a fim de terdes força para escapar de tudo o que deve acontecer.",
-    "source": "Lucas 21,34-36"
+    "text": "Vigiai: não sabeis quando o dono da casa vem.",
+    "source": "Marcos 13,33-37"
   },
   "liturgyHours": {
-    "reading": "Abençoai os que vos perseguem, abençoai e não amaldiçoeis. Alegrai-vos com os que se alegram, chorai com os que choram. Mantende um bom entendimento uns com os outros; não vos deixeis levar pelo gosto de grandeza, mas acomodai-vos às coisas humildes.",
+    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
