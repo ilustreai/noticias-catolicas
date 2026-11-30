@@ -1,33 +1,33 @@
 {
-  "date": "2026-11-29",
-  "editionLabel": "29 de novembro de 2026",
+  "date": "2026-11-30",
+  "editionLabel": "30 de novembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Domingo I do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Mc 13,33-37"
+    "rank": "festa",
+    "season": "Tempo Comum",
+    "celebrationTitle": "Santo André, apóstolo",
+    "colorName": "vermelho",
+    "cssColor": "#C62828",
+    "gospelShort": "Mt 4,18-22"
   },
   "saint": {
-    "feast": "\udfe3 Domingo I do Advento",
-    "name": "São Francisco Antônio Fasani, verdadeiro “ministro” franciscano",
-    "description": "Celebração litúrgica do dia: Domingo I do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-francisco-antonio-fasani-verdadeiro-ministro-franciscano/"
+    "feast": "\udd34 [F] Santo André\\, apóstolo",
+    "name": "Santo André, o Apóstolo",
+    "description": "Celebração litúrgica do dia: Santo André, apóstolo.",
+    "url": "https://santo.cancaonova.com/santo/santo-andre-o-apostolo/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Marcos (Mc 13,33-37)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 4,18-22)",
     "lines": [
-      "Naquele tempo, disse Jesus aos seus discípulos: Cuidado!",
-      "Ficai atentos, porque não sabeis quando chegará o momento.",
-      "&Eacute; como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa.",
-      "E mandou o porteiro ficar vigiando.",
-      "Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer.",
-      "Para que não suceda que, vindo de repente, ele vos encontre dormindo.",
-      "O que vos digo, digo a todos: Vigiai! —"
+      "Naquele tempo, quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André.",
+      "Estavam lançando a rede ao mar, pois eram pescadores.",
+      "Jesus disse a eles: Segui-me, e eu farei de vós pescadores de homens.",
+      "Eles, imediatamente deixaram as redes e o seguiram.",
+      "Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João.",
+      "Estavam na barca com seu pai Zebedeu consertando as redes.",
+      "Eles, imediatamente deixaram a barca e o pai, e o seguiram."
     ],
-    "body": "Naquele tempo, disse Jesus aos seus discípulos: 33 \"Cuidado! Ficai atentos, porque não sabeis quando chegará o momento. 34 &Eacute; como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando. 35 Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer. 36 Para que não suceda que, vindo de repente, ele vos encontre dormindo. 37 O que vos digo, digo a todos: Vigiai!\" —",
+    "body": "Naquele tempo, 18 quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores. 19 Jesus disse a eles: \"Segui-me, e eu farei de vós pescadores de homens\". 20 Eles, imediatamente deixaram as redes e o seguiram. 21 Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai Zebedeu consertando as redes. Jesus os chamou. 22 Eles, imediatamente deixaram a barca e o pai, e o seguiram. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,67 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Bispos da Bolívia em visita ad limina: encontro familiar de escuta atenta",
-      "summary": "O Papa Leão XIV exortou a Igreja na Bolívia a estar próxima dos mais pobres e vulneráveis, a promover a unidade em meio à polarização e a responder com coragem e criatividade aos desafios sociais do país. Ele também incentivou o.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-visita-ad-limina-bispos-bolivia-27-novembro-2026.html",
-      "published": "2026-11-29"
+      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
+      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "published": "2026-11-30"
     },
     {
       "source": "Vatican News",
-      "title": "Papa visita paróquia romana de Acilia, onde os jovens são o motor da comunidade",
-      "summary": "A visita pastoral do Papa à Paróquia de San Carlo da Sezze, no primeiro domingo do Advento, é vista como uma bênção para os moradores da região que, há 30 anos, desejavam tanto um local de encontro para meninos e meninas que chegaram a.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-11/papa-leao-xiv-visita-paroquial-san-carlo-sezze-roma-novembro-26.html",
-      "published": "2026-11-29"
+      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
+      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "published": "2026-11-30"
     },
     {
       "source": "CNBB",
-      "title": "Dicastérios da Santa Sé nomeiam três comissários pontifícios para entidades dos Arautos do Evan",
-      "summary": "A Santa Sé publicou nesta sexta-feira, 27 de novembro, um decreto com a nomeação de três comissários pontifícios para as duas Sociedades de Vida Apostólica e a Associação Internacional de Fiéis conhecidas como Arautos do Evangelho. A.",
-      "url": "https://www.cnbb.org.br/santa-se-nomeia-tres-comissarios-pontificios-para-entidades-dos-arautos-do-evangelho/",
-      "published": "2026-11-27"
-    },
-    {
-      "source": "CNBB",
-      "title": "Deus é fiel! ganha destaque na Igreja",
-      "summary": "Dom Rodolfo Luís Weber Arcebispo de Passo Fundo (RS) Iniciamos o Advento, palavra latina que pode ser traduzida por “chegada”, “vinda”, “presença”. Entramos naquele tempo de quatro semanas com o qual se inicia um novo ano litúrgico e que.",
-      "url": "https://www.cnbb.org.br/deus-e-fiel/",
-      "published": "2026-11-27"
+      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
+      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
+      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "published": "2026-11-30"
     },
     {
       "source": "ACI Digital",
-      "title": "começa a novena a Imaculada Conceição",
-      "summary": "“A beatíssima Virgem Maria, no primeiro instante de sua Conceição, por singular graça e privilégio de Deus onipotente, em vista dos méritos de Jesus Cristo, Salvador do gênero humano, foi preservada imune de toda mancha de pecado.",
-      "url": "https://www.acidigital.com/noticia/71219/novena-a-imaculada-conceicao",
-      "published": "2026-11-29"
+      "title": "Igreja no Brasil se prepara para o mês vocacional com intensa programação",
+      "summary": "Dioceses de todo o Brasil organizam eventos e campanhas para o mês vocacional de agosto, incentivando jovens a discernirem sua vocação.",
+      "url": "https://www.acidigital.com/noticia/58573/licoes-de-santa-ana-e-sao-joaquim-para-casais-que-enfrentam-a-infertilidade",
+      "published": "2026-11-30"
     },
     {
       "source": "ACI Digital",
-      "title": "Como retomar o verdadeiro sentido do calendário do Advento, que está cada vez mais comercial",
-      "summary": "Com a chegada de dezembro, a preparação para o Natal se intensifica e uma tradição cristã nessa época é o calendário do Advento. Mas, uma versão comercial deste calendário virou tendência no Brasil entre diversas marcas de produtos de.",
-      "url": "https://www.acidigital.com/noticia/71215/como-retomar-o-verdadeiro-sentido-do-calendario-do-advento-que-esta-cada-vez-mais-comercial",
-      "published": "2026-11-28"
+      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
+      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
+      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "published": "2026-11-30"
+    },
+    {
+      "source": "Shalom",
+      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
+      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
+      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
+      "published": "2026-11-30"
+    },
+    {
+      "source": "Shalom",
+      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
+      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
+      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
+      "published": "2026-11-30"
     },
     {
       "source": "Aleteia",
-      "title": "O remédio do Advento: a queda dos donos da razão",
-      "summary": "Quem acha que já tem resposta para tudo costuma fechar a porta antes mesmo de ouvir a batida. É o retrato daquele que lê meia dúzia de páginas na internet, repete frases prontas, corrige o jeito como o outro cozinha, ensina ou reza, e.",
-      "url": "https://pt.aleteia.org/2026/11/27/o-remedio-do-advento-a-queda-dos-donos-da-razao/",
-      "published": "2026-11-27"
+      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
+      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
+      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "published": "2026-11-30"
     }
   ],
   "closingQuote": {
-    "text": "Vigiai: não sabeis quando o dono da casa vem.",
-    "source": "Marcos 13,33-37"
+    "text": "Imediatamente deixaram as redes e o seguiram.",
+    "source": "Mateus 4,18-22"
   },
   "liturgyHours": {
-    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
+    "reading": "Já não sois estrangeiros nem migrantes, mas concidadãos dos santos. Sois da família de Deus. Vós fostes integrados no edifício que tem como fundamento os apóstolos e os profetas, e o próprio Jesus Cristo como pedra principal. É nele que toda a...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
