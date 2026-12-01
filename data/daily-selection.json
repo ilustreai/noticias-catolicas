@@ -1,33 +1,32 @@
 {
-  "date": "2026-11-30",
-  "editionLabel": "30 de novembro de 2026",
+  "date": "2026-12-01",
+  "editionLabel": "1 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "festa",
-    "season": "Tempo Comum",
-    "celebrationTitle": "Santo André, apóstolo",
-    "colorName": "vermelho",
-    "cssColor": "#C62828",
-    "gospelShort": "Mt 4,18-22"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Terça-Feira da Semana I do Advento",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Lc 10,21-24"
   },
   "saint": {
-    "feast": "\udd34 [F] Santo André\\, apóstolo",
-    "name": "Santo André, o Apóstolo",
-    "description": "Celebração litúrgica do dia: Santo André, apóstolo.",
-    "url": "https://santo.cancaonova.com/santo/santo-andre-o-apostolo/"
+    "feast": "\udfe3 Terça-Feira da Semana I do Advento",
+    "name": "São Carlos de Foucauld, o exemplo de conversão",
+    "description": "Celebração litúrgica do dia: Terça-Feira da Semana I do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-carlos-de-foucauld-o-exemplo-de-conversao/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 4,18-22)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 10,21-24)",
     "lines": [
-      "Naquele tempo, quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André.",
-      "Estavam lançando a rede ao mar, pois eram pescadores.",
-      "Jesus disse a eles: Segui-me, e eu farei de vós pescadores de homens.",
-      "Eles, imediatamente deixaram as redes e o seguiram.",
-      "Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João.",
-      "Estavam na barca com seu pai Zebedeu consertando as redes.",
-      "Eles, imediatamente deixaram a barca e o pai, e o seguiram."
+      "Naquele momento, Jesus exultou no Espírito Santo e disse: Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos.",
+      "Sim, Pai, porque assim foi do teu agrado.",
+      "Tudo me foi entregue pelo meu Pai.",
+      "Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar.",
+      "Jesus voltou-se para os discípulos e disse-lhes em particular: Felizes os olhos que veem o que vós vedes!",
+      "Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir."
     ],
-    "body": "Naquele tempo, 18 quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores. 19 Jesus disse a eles: \"Segui-me, e eu farei de vós pescadores de homens\". 20 Eles, imediatamente deixaram as redes e o seguiram. 21 Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai Zebedeu consertando as redes. Jesus os chamou. 22 Eles, imediatamente deixaram a barca e o pai, e o seguiram. —",
+    "body": "21 Naquele momento, Jesus exultou no Espírito Santo e disse: \"Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. 22 Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar\". 23 Jesus voltou-se para os discípulos e disse-lhes em particular: \"Felizes os olhos que veem o que vós vedes! 24 Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -42,48 +41,41 @@
       "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
       "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
       "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
     },
     {
       "source": "Vatican News",
       "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
       "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
       "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
     },
     {
       "source": "CNBB",
       "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
       "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
       "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
     },
     {
       "source": "ACI Digital",
       "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
       "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
       "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
-      "published": "2026-11-30"
-    },
-    {
-      "source": "Shalom",
-      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
-      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
-      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
     },
     {
       "source": "Shalom",
       "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
       "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
       "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
     },
     {
       "source": "Aleteia",
-      "title": "Você conhece o caderno da natureza? A viagem que transforma crianças em exploradoras no próprio",
-      "summary": "Existe uma alegria única e contagiante em caminhar por uma trilha, parar diante de uma árvore secular e descobrir que aquilo que chamávamos apenas de verde é, na verdade, um cosmos infinito de cores, formas e vidas interconectadas. É.",
-      "url": "https://pt.aleteia.org/2026/11/30/voce-conhece-o-caderno-da-natureza-a-viagem-que-transforma-criancas-em-exploradoras-no-proprio-quintal/",
+      "title": "Durante o Advento, o Papa visitará paróquias de Roma",
+      "summary": "Naquela tarde de domingo, o Papa peruano-americano fez uma visita pastoral à paróquia de San Carlo da Sezze, localizada em Acilia, um pequeno bairro nos arredores de Roma, a sudeste da cidade, na estrada para Óstia. Acompanhado pelo.",
+      "url": "https://pt.aleteia.org/2026/11/30/durante-o-advento-o-papa-visitara-paroquias-de-roma/",
       "published": "2026-11-30"
     },
     {
@@ -91,15 +83,22 @@
       "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
       "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
       "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "published": "2026-12-01"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Filas intermináveis ​​para confissão: assim começa Advento para 600 jovens nos Emirados Árabes",
+      "summary": "“É lindo e edificante ver centenas de adolescentes em silêncio e rezando durante a adoração eucarística, bem como participando intensamente da Santa Missa. É tocante contemplar as filas intermináveis de jovens que aguardam para se.",
+      "url": "https://gaudiumpress.org/content/filas-interminaveis-para-confissao-assim-comeca-advento-para-600-jovens-nos-emirados-arabes-unidos/",
       "published": "2026-11-30"
     }
   ],
   "closingQuote": {
-    "text": "Imediatamente deixaram as redes e o seguiram.",
-    "source": "Mateus 4,18-22"
+    "text": "Jesus exulta no Espírito Santo.",
+    "source": "Lucas 10,21-24"
   },
   "liturgyHours": {
-    "reading": "Já não sois estrangeiros nem migrantes, mas concidadãos dos santos. Sois da família de Deus. Vós fostes integrados no edifício que tem como fundamento os apóstolos e os profetas, e o próprio Jesus Cristo como pedra principal. É nele que toda a...",
+    "reading": "O cetro não será tirado de Judá, nem o bastão de comando dentre seus pés, até que venha Aquele a quem pertencem, e a quem obedecerão os povos.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
