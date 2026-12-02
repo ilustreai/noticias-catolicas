@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-01",
-  "editionLabel": "1 de dezembro de 2026",
+  "date": "2026-12-02",
+  "editionLabel": "2 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
     "season": "Advento",
-    "celebrationTitle": "Terça-Feira da Semana I do Advento",
+    "celebrationTitle": "Quarta-Feira da Semana I do Advento",
     "colorName": "roxo",
     "cssColor": "#7B2D26",
-    "gospelShort": "Lc 10,21-24"
+    "gospelShort": "Mt 15,29-37"
   },
   "saint": {
-    "feast": "\udfe3 Terça-Feira da Semana I do Advento",
-    "name": "São Carlos de Foucauld, o exemplo de conversão",
-    "description": "Celebração litúrgica do dia: Terça-Feira da Semana I do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-carlos-de-foucauld-o-exemplo-de-conversao/"
+    "feast": "\udfe3 Quarta-Feira da Semana I do Advento",
+    "name": "São Silvério, o Papa mártir",
+    "description": "Celebração litúrgica do dia: Quarta-Feira da Semana I do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-silverio-o-papa-martir/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 10,21-24)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 15,29-37)",
     "lines": [
-      "Naquele momento, Jesus exultou no Espírito Santo e disse: Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos.",
-      "Sim, Pai, porque assim foi do teu agrado.",
-      "Tudo me foi entregue pelo meu Pai.",
-      "Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar.",
-      "Jesus voltou-se para os discípulos e disse-lhes em particular: Felizes os olhos que veem o que vós vedes!",
-      "Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir."
+      "Naquele tempo, Jesus foi para as margens do mar da Galileia, subiu a montanha, e sentou-se.",
+      "Numerosas multidões aproximaram-se dele, levando consigo coxos, aleijados, cegos, mudos, e muitos outros doentes.",
+      "Então os colocaram aos pés de Jesus.",
+      "O povo ficou admirado, quando viu os mudos falando, os aleijados sendo curados, os coxos andando e os cegos enxergando.",
+      "E glorificaram o Deus de Israel.",
+      "Jesus chamou seus discípulos e disse: Tenho compaixão da multidão, porque já faz três dias que está comigo, e nada tem para comer.",
+      "Não quero mandá-los embora com fome, para que não desmaiem pelo caminho."
     ],
-    "body": "21 Naquele momento, Jesus exultou no Espírito Santo e disse: \"Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. 22 Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar\". 23 Jesus voltou-se para os discípulos e disse-lhes em particular: \"Felizes os olhos que veem o que vós vedes! 24 Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir\". —",
+    "body": "Naquele tempo, 29 Jesus foi para as margens do mar da Galileia, subiu a montanha, e sentou-se. 30 Numerosas multidões aproximaram-se dele, levando consigo coxos, aleijados, cegos, mudos, e muitos outros doentes. Então os colocaram aos pés de Jesus. E ele os curou. 31 O povo ficou admirado, quando viu os mudos falando, os aleijados sendo curados, os coxos andando e os cegos enxergando. E glorificaram o Deus de Israel. 32 Jesus chamou seus discípulos e disse: \"Tenho compaixão da multidão, porque já faz três dias que está comigo, e nada tem para comer. Não quero mandá-los embora com fome, para que não desmaiem pelo caminho\". 33 Os discípulos disseram: \"Onde vamos buscar, neste deserto, tantos pães para saciar tão grande multidão?\" 34 Jesus perguntou: \"Quantos pães tendes?\" Eles responderam: \"Sete, e alguns peixinhos\". 35 E Jesus mandou que a multidão se sentasse pelo chão. 36 Depois pegou os sete pães e os peixes, deu graças, partiu-os, e os dava aos discípulos, e os discípulos, às multidões. 37 Todos comeram, e ficaram satisfeitos; e encheram sete cestos com os pedaços que sobraram. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -38,57 +39,57 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Santa Sé e Vietnã reforçam relações e discutem visita do Papa Leão XIV",
-      "summary": "A Santa Sé e o Vietnã realizaram, em Hanói, o XIII Encontro do Grupo de Trabalho Conjunto, reafirmando os avanços nas relações bilaterais e o papel da Igreja Católica no país. As partes concordaram em intensificar os contatos de alto.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vietna-santa-se-xiii-encontro-grupo-trabalho-conjunto.html",
+      "title": "Guerra e dor (Galeria de fotos XIV)",
+      "summary": "\"O Concílio Vaticano II exorta todos os homens de boa vontade a preparar a época em que «se possa interditar absolutamente qualquer espécie de guerra» (GS, 82). No entanto, não se nega de modo algum «aos governos o direito à legítima.",
+      "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-guerra-dor-galeria-de-fotos-xiv.html",
       "published": "2026-12-01"
     },
     {
       "source": "Vatican News",
-      "title": "Papa: na Basílica do Vaticano, cuidar do acolhimento e ajudar quem mais precisa",
-      "summary": "O Papa recebe em audiência o Cabido Vaticano, os funcionários da Fábrica de São Pedro e do Vicariato da Cidade do Vaticano. O Pontífice agradece pelo serviço diário e pelo trabalho realizado durante o Jubileu de 2025. Ele recomenda o.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-audiencia-cabido-basilica-sao-pedro-vaticano-2026.html",
-      "published": "2026-11-30"
-    },
-    {
-      "source": "CNBB",
-      "title": "Setor CEB’s da Comissão para o Laicato disponibiliza publicação com rodas de conversa sobre a v",
-      "summary": "A produção do material, cujo título é \"Campanha 21 dias de ativismo pelo fim das violências contra as mulheres\", é fruto do Grupo de Trabalho \"Mulheres Vivas\", constituído a partir dos seminários de assessoras e assessores de Comunidades.",
-      "url": "https://www.cnbb.org.br/setor-cebs-da-comissao-para-o-laicato-disponibiliza-publicacao-com-rodas-de-conversa-sobre-a-violencia-contra-a-mulher/",
+      "title": "Hospital Pediátrico do Papa no Dia de Combate à Aids: o preconceito na infância",
+      "summary": "Por ocasião do Dia Mundial de Combate à Aids, celebrado nesta terça-feira, 1 de dezembro, Stefania Bernardi, responsável pela Unidade Operacional de Doenças Infecciosas do Hospital Bambino Gesù da Santa Sé, descreve a evolução do fenômeno.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hospital-bambino-gesu-hiv-infancia-preconceito-1-dezembro-2026.html",
       "published": "2026-12-01"
     },
     {
       "source": "CNBB",
-      "title": "Preparai o caminho do Senhor!",
-      "summary": "Dom Antonio Carlos Rossi Keller Bispo de Frederico Westphalen (RS) 2º Domingo do Advento Ciclo B A Liturgia do segundo Domingo do Advento apresenta-nos a figura austera e fascinante de São João Batista, cuja missão consistia em preparar.",
-      "url": "https://www.cnbb.org.br/preparai-o-caminho-do-senhor-4/",
+      "title": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível gratuitamente",
+      "summary": "E-book reúne reflexões sobre comunicação, Amazônia e cuidado com a Casa Comum. Disponível gratuitamente, a publicação reúne 24 capítulos com reflexões, experiências e compromissos coletivos sobre comunicação, ecologia integral,.",
+      "url": "https://www.cnbb.org.br/e-book-com-reflexoes-do-14o-muticom/",
+      "published": "2026-12-01"
+    },
+    {
+      "source": "CNBB",
+      "title": "O Deus que não chega de camarote",
+      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) A teologia de Marcos mostra um Cristo que caminha no chão batido das nossas vidas e nos convida a enxergar o sagrado nas encruzilhadas do dia a dia. Meus queridos irmãos e irmãs, que a.",
+      "url": "https://www.cnbb.org.br/o-deus-que-nao-chega-de-camarote/",
       "published": "2026-12-01"
     },
     {
       "source": "ACI Digital",
-      "title": "Arquidiocese de Curitiba e Defesa Civil arrecadam doações para famílias atingidas por temporais",
-      "summary": "A arquidiocese de Curitiba (PR) e a Defesa Civil do Paraná realizam, até 7 de dezembro, uma campanha de arrecadação de alimentos, água potável, produtos de limpeza e itens de higiene pessoal para famílias atingidas pelas tempestades no.",
-      "url": "https://www.acidigital.com/noticia/71267/arquidiocese-de-curitiba-e-defesa-civil-arrecadam-doacoes-para-familias-atingidas-por-temporais",
+      "title": "Colonos israelenses atacam duas igrejas cristãs na Cisjordânia",
+      "summary": "O patriarcado Latino de Jerusalém condenou os \"atos de terrorismo contra lugares sagrados e as comunidades que vivem nessas áreas\".",
+      "url": "https://www.acidigital.com/noticia/71257/colonos-israelenses-atacam-duas-igrejas-cristas-na-cisjordania",
       "published": "2026-12-01"
     },
     {
       "source": "ACI Digital",
-      "title": "A sociedade venezuelana não confia em ninguém, diz cardeal",
-      "summary": "O cardeal Baltazar Porras exigiu transparência no processo de renovação do Supremo Tribunal de Justiça da Venezuela (STJ).",
-      "url": "https://www.acidigital.com/noticia/71233/a-sociedade-venezuelana-nao-confia-em-ninguem-diz-cardeal",
-      "published": "2026-11-30"
+      "title": "Comunidade Taizé divulga nome de irmão expulso por alegações de abuso",
+      "summary": "Por cerca de seis anos, Taizé ocultou o nome de um irmão acusado de abuso sexual de menores que teve de deixar o local em 2020. Agora, revelou ser Daniel de Montmollin, que morreu em 23 de novembro aos 105 anos.",
+      "url": "https://www.acidigital.com/noticia/71251/comunidade-taize-divulga-nome-de-irmao-expulso-por-alegacoes-de-abuso",
+      "published": "2026-12-01"
     },
     {
       "source": "Aleteia",
-      "title": "O Natal só ganha vida quando se transforma em gestos concretos!",
-      "summary": "Quando dezembro chega, o Natal costuma bater à porta cercado de luzes, mesa posta e lembranças antigas. Mas, na conversa transmitida pelo programa Viva a Vida, da Pastoral da Criança, a data ganha um contorno mais pé no chão, longe de.",
-      "url": "https://pt.aleteia.org/2026/12/01/o-natal-so-ganha-vida-quando-se-transforma-em-gestos-concretos/",
+      "title": "Nem toda escolha certa é uma escolha sem dor",
+      "summary": "E dói. A psicologia nos ajuda a compreender que toda escolha envolve, em alguma medida, uma renúncia. Quando escolhemos um caminho, também precisamos lidar com a perda das possibilidades que deixamos para trás. É uma espécie de luto: não.",
+      "url": "https://pt.aleteia.org/2026/12/01/nem-toda-escolha-certa-e-uma-escolha-sem-dor/",
       "published": "2026-12-01"
     }
   ],
   "closingQuote": {
-    "text": "Jesus exulta no Espírito Santo.",
-    "source": "Lucas 10,21-24"
+    "text": "Jesus cura muitos e multiplica os pães.",
+    "source": "Mateus 15,29-37"
   },
   "liturgyHours": {
     "reading": "Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel; ele se alimentará de manteiga e de mel até quando aprender a fugir do mal e a procurar o bem.",
