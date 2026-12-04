@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-03",
-  "editionLabel": "3 de dezembro de 2026",
+  "date": "2026-12-04",
+  "editionLabel": "4 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "São Francisco Xavier, presbítero",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Mt 7,21.24-27"
+    "celebrationTitle": "São João Damasceno, presbítero e doutor da Igreja",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Mt 9,27-31"
   },
   "saint": {
-    "feast": "São Francisco Xavier\\, presbítero",
-    "name": "São Francisco Xavier, grande propagador do Evangelho",
-    "description": "Celebração litúrgica do dia: São Francisco Xavier, presbítero.",
-    "url": "https://santo.cancaonova.com/santo/sao-francisco-xavier-grande-propagador-do-evangelho/"
+    "feast": "São João Damasceno\\, presbítero e doutor da Igreja",
+    "name": "São João Damasceno, o “São Tomás do Oriente”",
+    "description": "Celebração litúrgica do dia: São João Damasceno, presbítero e doutor da Igreja.",
+    "url": "https://santo.cancaonova.com/santo/sao-joao-damasceno-o-sao-tomas-do-oriente/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 7,21.24-27)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 9,27-31)",
     "lines": [
-      "Naquele tempo, disse Jesus aos seus discípulos: Nem todo aquele que me diz: Senhor, Senhor, entrará no Reino dos Céus, mas o que põe em prática a vontade de meu Pai que está nos céus.",
-      "Portanto, quem ouve estas minhas palavras e as põe em prática, é como um homem prudente, que construiu sua casa sobre a rocha.",
-      "Caiu a chuva, vieram as enchentes, os ventos deram contra a casa, mas a casa não caiu, porque estava construída sobre a rocha.",
-      "Por outro lado, quem ouve estas minhas palavras e não as põe em prática, é como um homem sem juízo, que construiu sua casa sobre a areia.",
-      "Caiu a chuva, vieram as enchentes, os ventos sopraram e deram contra a casa, e a casa caiu, e sua ruína foi completa! —"
+      "Naquele tempo, partindo Jesus, dois cegos o seguiram, gritando: Tem piedade de nós, filho de Davi! Quando Jesus entrou em casa, os cegos se aproximaram dele.",
+      "Então Jesus perguntou-lhes: Vós acreditais que eu posso fazer isso? Eles responderam: Sim, Senhor.",
+      "Então Jesus tocou nos olhos deles, dizendo: Faça-se conforme a vossa fé.",
+      "E os olhos deles se abriram.",
+      "Jesus os advertiu severamente: Tomai cuidado para que ninguém fique sabendo.",
+      "Mas eles saíram, e espalharam sua fama por toda aquela região."
     ],
-    "body": "Naquele tempo, disse Jesus aos seus discípulos: 21 \"Nem todo aquele que me diz: 'Senhor, Senhor', entrará no Reino dos Céus, mas o que põe em prática a vontade de meu Pai que está nos céus. 24 Portanto, quem ouve estas minhas palavras e as põe em prática, é como um homem prudente, que construiu sua casa sobre a rocha. 25 Caiu a chuva, vieram as enchentes, os ventos deram contra a casa, mas a casa não caiu, porque estava construída sobre a rocha. 26 Por outro lado, quem ouve estas minhas palavras e não as põe em prática, é como um homem sem juízo, que construiu sua casa sobre a areia. 27 Caiu a chuva, vieram as enchentes, os ventos sopraram e deram contra a casa, e a casa caiu, e sua ruína foi completa!\" —",
+    "body": "Naquele tempo, 27 partindo Jesus, dois cegos o seguiram, gritando: \"Tem piedade de nós, filho de Davi!\" 28 Quando Jesus entrou em casa, os cegos se aproximaram dele. Então Jesus perguntou-lhes: \"Vós acreditais que eu posso fazer isso?\" Eles responderam: \"Sim, Senhor\". 29 Então Jesus tocou nos olhos deles, dizendo: \"Faça-se conforme a vossa fé\". 30 E os olhos deles se abriram. Jesus os advertiu severamente: \"Tomai cuidado para que ninguém fique sabendo\". 31 Mas eles saíram, e espalharam sua fama por toda aquela região. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -37,60 +38,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: não renunciar ao projeto educacional centrado em Cristo",
-      "summary": "Na saudação aos participantes da Assembleia Geral da União Mundial dos Professores Católicos, o Papa lembra que “os desafios específicos do nosso tempo” não são obstáculos para viver a missão, mas “oportunidades para demonstrar a força.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-uniao-mundial-professores-catolicos-vaticano-2026.html",
+      "title": "Já está disponível a revista em português de dezembro do L'Osservatore Romano",
+      "summary": "O jornal da Santa Sé publica mensalmente uma revista em português, que reúne artigos sobre as atividades do Papa, a vida da Igreja e os desafios do mundo contemporâneo, realçando as vozes e realidades do universo lusófono. Na edição de.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/revista-em-portugues-dezembro-l-osservatore-romano-2026.html",
       "published": "2026-12-03"
     },
     {
       "source": "Vatican News",
-      "title": "Papa aos judeus espanhóis: trabalhar pela paz, os povos constituem uma só comunidade",
-      "summary": "Em sua saudação à Federação das Comunidades Judaicas do país ibérico, Leão XIV cita o apelo da “Magnifica humanitas” a evitar “palavras que humilham ou contrapõem”, respeitando a “dignidade da pessoa” e incluindo “os mais frágeis”.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-aos-judeus-espanhois-trabalhar-pela-paz.html",
+      "title": "Papa: com a dignidade humana em risco, diplomacia deve prosseguir no diálogo",
+      "summary": "Na audiência concedida aos embaixadores de cinco países acreditados junto à Santa Sé, Leão XIV destaca como a polarização nas sociedades, o enfraquecimento da cooperação entre os países, do multilateralismo, do respeito ao direito.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-guine-bissau-noruega-estonia-botsuana-ilha-marshal.html",
       "published": "2026-12-03"
     },
     {
       "source": "CNBB",
-      "title": "Comissão para a Liturgia apresenta resultado de escutas com regionais com destaque para fortale",
-      "summary": "Encontro destacou avanços na formação litúrgica e a necessidade de fortalecer o trabalho das comissões regionais e diocesanas. Escutas ajudaram a Comissão a conhecer melhor a vida litúrgica nas dioceses e identificar onde o apoio nacional.",
-      "url": "https://www.cnbb.org.br/comissao-liturgia-sintese-escuta-regionais/",
-      "published": "2026-12-03"
-    },
-    {
-      "source": "CNBB",
-      "title": "Quando a mentira governa",
-      "summary": "Dom João Santos Cardoso Arcebispo de Natal (RN) Em Sobre a mentira, escrito em 395, Santo Agostinho põe o leitor diante de uma pergunta difícil. Seria lícito mentir para salvar um inocente perseguido por um juiz injusto? Ao examinar esse.",
-      "url": "https://www.cnbb.org.br/quando-a-mentira-governa/",
+      "title": "Bispos do Regional Nordeste 4 divulgam orientações sobre uso de vestes litúrgicas",
+      "summary": "As orientações apresentadas pelos bispos são fruto da síntese gerada no Encontro Regional de Liturgia, ocorrido em Oeiras, de 11 a 13 de setembro de 2026. O encontro foi promovido pela Comissão Regional da Pastoral Litúrgica, do Regional.",
+      "url": "https://www.cnbb.org.br/ne-4-orientacoes-sobre-uso-de-vestes-liturgicas/",
       "published": "2026-12-03"
     },
     {
       "source": "ACI Digital",
-      "title": "Professores católicos comentam o lado sombrio do jogo GTA 6",
-      "summary": "O novo Grand Theft Auto (GTA) \"não é simplesmente mais um videogame\", segundo dois professores que querem alertar pais e adolescentes sobre o que está envolvido nesse jogo imersivo.",
-      "url": "https://www.acidigital.com/noticia/71301/professores-catolicos-comentam-o-lado-sombrio-do-jogo-gta-6",
+      "title": "Prêmios Nobel discutem com Leão XIV impacto da IA ​​na paz mundial",
+      "summary": "Cerca de 20 ganhadores do prêmio Nobel se reuniram em Roma para uma cúpula mundial sobre inteligência artificial, paz e dignidade humana.",
+      "url": "https://www.acidigital.com/noticia/71313/premios-nobel-discutem-com-leao-xiv-impacto-da-ia-na-paz",
       "published": "2026-12-03"
     },
     {
-      "source": "Aleteia",
-      "title": "A infância não precisa de pais perfeitos, mas de adultos emocionalmente presentes",
-      "summary": "Quando a gente olha para uma criança, é fácil achar que o desenvolvimento emocional só começa quando ela aprende a conversar direito ou a dar nome ao que sente. Na prática, o cérebro corre na frente. Nos primeiros mil dias de vida, que.",
-      "url": "https://pt.aleteia.org/2026/12/03/a-infancia-nao-precisa-de-pais-perfeitos-mas-de-adultos-emocionalmente-presentes/",
+      "source": "ACI Digital",
+      "title": "são João Damasceno, defensor da veneração de imagens",
+      "summary": "A Igreja celebra hoje (4) a festa de são João Damasceno, doutor da Igreja e defensor da veneração de imagens e relíquias dos santos. “Dado que agora Deus foi visto na carne e viveu entre os homens, eu represento o que é visível em Deus”.",
+      "url": "https://www.acidigital.com/noticia/71317/sao-joao-damasceno-defensor-da-veneracao-de-imagens",
+      "published": "2026-12-04"
+    },
+    {
+      "source": "Shalom",
+      "title": "Pregação Completa de Dom Rino Fisichella na Convenção Shalom 2026: «Existe uma Damasco na tua v",
+      "summary": "Da paz que Paulo deseja aos romanos ao «Levanta-te!» de Damasco: Dom Rino Fisichella pergunta a cada um se existe, na sua vida, uma Damasco, um Ananias e um Barnabé.",
+      "url": "https://comshalom.org/pregacao-de-dom-rino-fisichella-na-convencao-shalom-2026-existe-uma-damasco-na-tua-vida/",
       "published": "2026-12-03"
     },
     {
-      "source": "Aleteia",
-      "title": "Você sabia que nossos anjos da guarda vão nos consolar no purgatório?",
-      "summary": "Tanto por meio das Escrituras quanto da Tradição, a Igreja Católica ensina que Deus designou anjos para estarem ao nosso lado; eles são criaturas espirituais que nos auxiliam de todas as maneiras. Até o próprio Jesus falou sobre os anjos:.",
-      "url": "https://pt.aleteia.org/2026/12/03/voce-sabia-que-nossos-anjos-da-guarda-vao-nos-consolar-no-purgatorio/",
+      "source": "Shalom",
+      "title": "Lisboa celebra cinco anos de missão e contempla os frutos da evangelização na capital portugues",
+      "summary": "Cinco anos de uma história marcada pelo anúncio do Evangelho, pelo encontro com Cristo e por vidas alcançadas pelo amor de Deus.",
+      "url": "https://comshalom.org/shalom-lisboa-celebra-cinco-anos-de-missao-e-contempla-os-frutos-da-evangelizacao-na-capital-portuguesa/",
       "published": "2026-12-03"
     }
   ],
   "closingQuote": {
-    "text": "Aquele que faz a vontade de meu Pai entrará no reino dos céus.",
-    "source": "Mateus 7,21.24-27"
+    "text": "Dois cegos, crendo em Jesus, são curados.",
+    "source": "Mateus 9,27-31"
   },
   "liturgyHours": {
-    "reading": "Lembrai-vos de vossos dirigentes, que vos pregaram a palavra de Deus, e, considerando o fim de sua vida, imitai-lhes a fé. Jesus Cristo é o mesmo, ontem e hoje e por toda a eternidade. Não vos deixeis enganar por qualquer espécie de doutrina...",
+    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
