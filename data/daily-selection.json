@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-04",
-  "editionLabel": "4 de dezembro de 2026",
+  "date": "2026-12-05",
+  "editionLabel": "5 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
-    "season": "Tempo Comum",
-    "celebrationTitle": "São João Damasceno, presbítero e doutor da Igreja",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
-    "gospelShort": "Mt 9,27-31"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Sábado da Semana I do Advento",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Mt 9,35-10,1.6-8"
   },
   "saint": {
-    "feast": "São João Damasceno\\, presbítero e doutor da Igreja",
-    "name": "São João Damasceno, o “São Tomás do Oriente”",
-    "description": "Celebração litúrgica do dia: São João Damasceno, presbítero e doutor da Igreja.",
-    "url": "https://santo.cancaonova.com/santo/sao-joao-damasceno-o-sao-tomas-do-oriente/"
+    "feast": "\udfe3 Sábado da Semana I do Advento",
+    "name": "São Martinho de Dume, bispo",
+    "description": "Celebração litúrgica do dia: Sábado da Semana I do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-martinho-de-dume-bispo/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 9,27-31)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 9,35-10,1.6-8)",
     "lines": [
-      "Naquele tempo, partindo Jesus, dois cegos o seguiram, gritando: Tem piedade de nós, filho de Davi! Quando Jesus entrou em casa, os cegos se aproximaram dele.",
-      "Então Jesus perguntou-lhes: Vós acreditais que eu posso fazer isso? Eles responderam: Sim, Senhor.",
-      "Então Jesus tocou nos olhos deles, dizendo: Faça-se conforme a vossa fé.",
-      "E os olhos deles se abriram.",
-      "Jesus os advertiu severamente: Tomai cuidado para que ninguém fique sabendo.",
-      "Mas eles saíram, e espalharam sua fama por toda aquela região."
+      "Naquele tempo, Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade.",
+      "Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor.",
+      "Então disse a seus discípulos: A Messe é grande, mas os trabalhadores são poucos.",
+      "Pedi pois ao dono da messe que envie trabalhadores para a sua colheita! ,E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade.",
+      "Enviou-os com as seguintes recomendações: Ide, antes, às ovelhas perdidas da casa de Israel!",
+      "Em vosso caminho, anunciai: O Reino dos Céus está próximo.",
+      "Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios."
     ],
-    "body": "Naquele tempo, 27 partindo Jesus, dois cegos o seguiram, gritando: \"Tem piedade de nós, filho de Davi!\" 28 Quando Jesus entrou em casa, os cegos se aproximaram dele. Então Jesus perguntou-lhes: \"Vós acreditais que eu posso fazer isso?\" Eles responderam: \"Sim, Senhor\". 29 Então Jesus tocou nos olhos deles, dizendo: \"Faça-se conforme a vossa fé\". 30 E os olhos deles se abriram. Jesus os advertiu severamente: \"Tomai cuidado para que ninguém fique sabendo\". 31 Mas eles saíram, e espalharam sua fama por toda aquela região. —",
+    "body": "Naquele tempo, 35 Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade. 36 Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37 \"A Messe é grande, mas os trabalhadores são poucos. 38 Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!\" 10,1 E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. Enviou-os com as seguintes recomendações: 6 \"Ide, antes, às ovelhas perdidas da casa de Israel! 7 Em vosso caminho, anunciai: 'O Reino dos Céus está próximo'. 8 Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!\" —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -38,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: não renunciar ao projeto educacional centrado em Cristo",
-      "summary": "Na saudação aos participantes da Assembleia Geral da União Mundial dos Professores Católicos, o Papa lembra que “os desafios específicos do nosso tempo” não são obstáculos para viver a missão, mas “oportunidades para demonstrar a força.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-uniao-mundial-professores-catolicos-vaticano-2026.html",
-      "published": "2026-12-03"
+      "title": "Patriarcas de Antioquia dos Sírios e da Cilícia dos Armênios são destituídos pelos sínodos",
+      "summary": "O Papa Leão XIV concedeu seu consentimento às decisões tomadas pelos respectivos Sínodos dos Bispos, de acordo com os procedimentos estabelecidos pelo recente motu proprio “Mutua concordia”, com o objetivo de restabelecer a comunhão.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/patriarcas-antioquia-sirios-cilicia-armenios-destituidos-sinodos.html",
+      "published": "2026-12-04"
     },
     {
       "source": "Vatican News",
-      "title": "O Concerto com os Pobres, uma música que vem do coração e restitui a dignidade",
-      "summary": "Apresentada na Sala de Imprensa da Santa Sé a sétima edição do evento, programado para este sábado, 5 de dezembro, às 17h30, na Sala Paulo VI, no Vaticano, com a presença de Leão XIV. O esmoleiro do Papa, dom Luis Marín de San Martín: “É.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/concerto-pobres-vaticano-papa-leao-jennifer-hudson.html",
+      "title": "Entre o Peru e Roma: frei Alex Lam e sua trajetória ao lado do Papa Leão XIV",
+      "summary": "É possível dizer que a relação do Papa Leão XIX com o Peru ultrapassa os limites de sua missão religiosa. Engloba laços profundos com a população, cenário de sua formação pastoral e seu lar. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/peru-roma-frei-alex-lam-trajetoria-lado-papa-leao.html",
       "published": "2026-12-04"
     },
     {
       "source": "CNBB",
-      "title": "Diocese de Alagoinhas reinstalou Paróquia Nossa Senhora da Abadia, em Jandaíra, criada em 1718",
-      "summary": "A história da fé católica no distrito de Abadia, no município de Jandaíra, no litoral norte da Bahia, remonta ao século XVIII. Em 1718, foi criada canonicamente a Freguesia de Nossa Senhora da Abadia, cuja trajetória atravessou séculos e.",
-      "url": "https://www.cnbb.org.br/diocese-de-alagoinhas-reinstalou-paroquia-nossa-senhora-da-abadia-em-jandaira-criada-em-1718/",
-      "published": "2026-12-04"
-    },
-    {
-      "source": "CNBB",
-      "title": "Pedras vivas de fé e esperança: a alegria de reabrir a Casa da Mãe",
-      "summary": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) Reabertura da Igreja da Venerável Ordem Terceira de Nossa Senhora da Conceição e Boa Morte Queridos irmãos e irmãs, estimados membros da Venerável Ordem Terceira de Nossa.",
-      "url": "https://www.cnbb.org.br/pedras-vivas-de-fe-e-esperanca-a-alegria-de-reabrir-a-casa-da-mae/",
+      "title": "O coração sem fronteiras de Francisco Xavier",
+      "summary": "Dom Itacir Brassiani Bispo de Santa Cruz do Sul (RS) Este ano de 2026 marca os 400 anos da chegada dos missionários jesuítas ao Sul do Brasil. A epopeia dos santos Roque, Afonso e João foi possível graças a um fato que ocorreu em Paris,.",
+      "url": "https://www.cnbb.org.br/o-coracao-sem-fronteiras-de-francisco-xavier/",
       "published": "2026-12-04"
     },
     {
       "source": "ACI Digital",
-      "title": "Arquidiocese de Salvador promove concurso de presépios",
-      "summary": "Inscrições para o Concurso Arquidiocesano de Presépios de Salvador (BA) começaram ontem (3) e seguem até dia 14. Podem participar famílias, comunidades, instituições e estabelecimentos comerciais.",
-      "url": "https://www.acidigital.com/noticia/71323/arquidiocese-de-salvador-realiza-concurso-de-presepios",
+      "title": "é celebrado são Sabas da Capadócia, aquele que fez \"brotar\" santos no deserto",
+      "summary": "A Igreja católica celebra hoje (5) o dia de são Sabas da Capadócia, monge, discípulo de santo Eutímio o Grande. A maior parte da sua vida, que decorreu entre os séculos V e VI, Sabas viveu na Palestina, dedicando-se à oração, à meditação, à direção espiritual e ao trabalho manual. Sabas nasceu em Cesareia da Capadócia (hoje território da Turquia) no ano de 439, na época do Império Bizantino....",
+      "url": "https://www.acidigital.com/noticia/71351/hoje-e-celebrado-sao-sabas-da-capadocia-aquele-que-fez-brotar-santos-no-deserto",
+      "published": "2026-12-05"
+    },
+    {
+      "source": "Shalom",
+      "title": "Halleluya Social mobiliza participantes em corrente de solidariedade",
+      "summary": "O Festival Halleluya Natal iniciou com uma programação repleta de música, oração e encontros. Para além do festival de música, o Halleluya traz a marca da solidariedade, convidando os participantes a contribuir com a doação de alimentos.",
+      "url": "https://comshalom.org/halleluya-social-mobiliza-participantes-em-corrente-de-solidariedade/",
       "published": "2026-12-04"
     },
     {
-      "source": "ACI Digital",
-      "title": "Enrique Shaw, empresário e pai de família argentino, já tem data de beatificação",
-      "summary": "O venerável servo de Deus Enrique Shaw, empresário argentino e pai de família, será beatificado em 17 de abril do ano que vem na catedral Metropolitana de Buenos Aires, Argentina. O arcebispo de Buenos Aires, Argentina, García Cuerva, anunciou a data em comunicado ontem (3)....",
-      "url": "https://www.acidigital.com/noticia/71319/enrique-shaw-empresario-e-pai-de-familia-argentino-ja-tem-data-de-beatificacao",
-      "published": "2026-12-04"
+      "source": "Shalom",
+      "title": "Colo de Deus estreia no palco do Halleluya Natal; confira a entrevista exclusiva com a banda",
+      "summary": "Pela primeira vez no Halleluya Natal, a Colo de Deus levou ao palco muita animação, música e momentos de louvor e adoração na primeira noite da festa que nunca acaba.",
+      "url": "https://comshalom.org/colo-de-deus-estreia-no-palco-do-halleluya-natal-confira-a-entrevista-exclusiva-com-a-banda/",
+      "published": "2026-12-05"
     },
     {
       "source": "Aleteia",
-      "title": "O peso invisível da batina: o desafio da saúde mental na vida religiosa",
-      "summary": "Quando um padre sobe ao altar ou abre as portas do confessionário, os fiéis costumam enxergar nele uma figura inabalável, quase blindada contra as angústias cotidianas. No imaginário popular, quem dedica a vida a Deus na vida religiosa.",
-      "url": "https://pt.aleteia.org/2026/12/03/o-peso-invisivel-da-batina-o-desafio-da-saude-mental-na-vida-religiosa/",
-      "published": "2026-12-03"
+      "title": "Carolaine Dias achava que sonhar era luxo: hoje, está na universidade e quer ajudar sua comunid",
+      "summary": "Há pessoas que aprendem a sonhar desde pequenas. Outras precisam, primeiro, aprender que têm o direito de sonhar. Carolaine Dias pertence ao segundo grupo. Aos 28 anos, ela cursa o 5º período de Letras Português na Universidade Estadual.",
+      "url": "https://pt.aleteia.org/2026/12/04/carolaine-dias-achava-que-sonhar-era-luxo-hoje-esta-na-universidade-e-quer-ajudar-sua-comunidade/",
+      "published": "2026-12-04"
     }
   ],
   "closingQuote": {
-    "text": "Dois cegos, crendo em Jesus, são curados.",
-    "source": "Mateus 9,27-31"
+    "text": "Vendo Jesus as multidões, compadeceu-se delas.",
+    "source": "Mateus 9,35-10,1.6-8"
   },
   "liturgyHours": {
-    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
+    "reading": "Nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor; sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; no temor...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
