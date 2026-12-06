@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-05",
-  "editionLabel": "5 de dezembro de 2026",
+  "date": "2026-12-06",
+  "editionLabel": "6 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
     "season": "Advento",
-    "celebrationTitle": "Sábado da Semana I do Advento",
+    "celebrationTitle": "Domingo II do Advento",
     "colorName": "roxo",
     "cssColor": "#7B2D26",
-    "gospelShort": "Mt 9,35-10,1.6-8"
+    "gospelShort": "Mc 1,1-8"
   },
   "saint": {
-    "feast": "\udfe3 Sábado da Semana I do Advento",
-    "name": "São Martinho de Dume, bispo",
-    "description": "Celebração litúrgica do dia: Sábado da Semana I do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-martinho-de-dume-bispo/"
+    "feast": "\udfe3 Domingo II do Advento",
+    "name": "São Nicolau de Mira, o padroeiro dos marinheiros",
+    "description": "Celebração litúrgica do dia: Domingo II do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-nicolau-de-mira-o-padroeiro-dos-marinheiros/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 9,35-10,1.6-8)",
+    "ref": "Evangelho de Jesus Cristo segundo Marcos (Mc 1,1-8)",
     "lines": [
-      "Naquele tempo, Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade.",
-      "Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor.",
-      "Então disse a seus discípulos: A Messe é grande, mas os trabalhadores são poucos.",
-      "Pedi pois ao dono da messe que envie trabalhadores para a sua colheita! ,E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade.",
-      "Enviou-os com as seguintes recomendações: Ide, antes, às ovelhas perdidas da casa de Israel!",
-      "Em vosso caminho, anunciai: O Reino dos Céus está próximo.",
-      "Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios."
+      "Início do Evangelho de Jesus Cristo, Filho de Deus.",
+      "Está escrito no livro do profeta Isaías: Eis que envio meu mensageiro à tua frente, para preparar o teu caminho.",
+      "Esta é a voz daquele que grita no deserto: Preparai o caminho do Senhor, endireitai suas estradas! Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados.",
+      "Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro.",
+      "Confessavam os seus pecados e João os batizava no rio Jordão.",
+      "João se vestia com uma pele de camelo e comia gafanhotos e mel do campo.",
+      "E pregava, dizendo: Depois de mim virá alguém mais forte do que eu."
     ],
-    "body": "Naquele tempo, 35 Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade. 36 Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37 \"A Messe é grande, mas os trabalhadores são poucos. 38 Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!\" 10,1 E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. Enviou-os com as seguintes recomendações: 6 \"Ide, antes, às ovelhas perdidas da casa de Israel! 7 Em vosso caminho, anunciai: 'O Reino dos Céus está próximo'. 8 Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!\" —",
+    "body": "1 Início do Evangelho de Jesus Cristo, Filho de Deus. 2 Está escrito no livro do profeta Isaías: \"Eis que envio meu mensageiro à tua frente, para preparar o teu caminho. 3 Esta é a voz daquele que grita no deserto: 'Preparai o caminho do Senhor, endireitai suas estradas!'\" 4 Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados. 5 Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão. 6 João se vestia com uma pele de camelo e comia gafanhotos e mel do campo. 7 E pregava, dizendo: \"Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias. 8 Eu vos batizei com água, mas ele vos batizará com o Espírito Santo\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,67 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "O Papa: o encontro com os mais necessitados, uma forma concreta de viver o Natal",
-      "summary": "A música \"tem a força de unir pessoas diferentes em termos de história, língua e condição, e de fazê-las sentir-se parte de uma única família\". Foi o que disse Leão XIV na audiência concedida aos promotores e artistas do Concerto com os.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html",
-      "published": "2026-12-05"
+      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
+      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "published": "2026-12-06"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV: refletir sobre São Turíbio para responder aos desafios do nosso tempo",
-      "summary": "Telegrama do Papa, assinado pelo secretário de Estado Vaticano, cardeal Pietro Parolin, por ocasião do dia de estudos sobre a figura do conhecido arcebispo de Lima, realizado na sexta-feira, 4 de dezembro, na Universidade Gregoriana. O.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telegrama-gregoriana-dia-sao-turibio.html",
-      "published": "2026-12-05"
+      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
+      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "published": "2026-12-06"
     },
     {
       "source": "CNBB",
-      "title": "Diocese de Alagoinhas reinstalou Paróquia Nossa Senhora da Abadia, em Jandaíra, criada em 1718",
-      "summary": "A história da fé católica no distrito de Abadia, no município de Jandaíra, no litoral norte da Bahia, remonta ao século XVIII. Em 1718, foi criada canonicamente a Freguesia de Nossa Senhora da Abadia, cuja trajetória atravessou séculos e.",
-      "url": "https://www.cnbb.org.br/diocese-de-alagoinhas-reinstalou-paroquia-nossa-senhora-da-abadia-em-jandaira-criada-em-1718/",
-      "published": "2026-12-04"
-    },
-    {
-      "source": "CNBB",
-      "title": "Pedras vivas de fé e esperança: a alegria de reabrir a Casa da Mãe",
-      "summary": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) Reabertura da Igreja da Venerável Ordem Terceira de Nossa Senhora da Conceição e Boa Morte Queridos irmãos e irmãs, estimados membros da Venerável Ordem Terceira de Nossa.",
-      "url": "https://www.cnbb.org.br/pedras-vivas-de-fe-e-esperanca-a-alegria-de-reabrir-a-casa-da-mae/",
-      "published": "2026-12-04"
+      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
+      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
+      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "published": "2026-12-06"
     },
     {
       "source": "ACI Digital",
-      "title": "Enrique Shaw, empresário e pai de família argentino, já tem data de beatificação",
-      "summary": "O venerável servo de Deus Enrique Shaw, empresário argentino e pai de família, será beatificado em 17 de abril do ano que vem na catedral Metropolitana de Buenos Aires, Argentina. O arcebispo de Buenos Aires, Argentina, García Cuerva, anunciou a data em comunicado ontem (3)....",
-      "url": "https://www.acidigital.com/noticia/71319/enrique-shaw-empresario-e-pai-de-familia-argentino-ja-tem-data-de-beatificacao",
+      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
+      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
+      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "published": "2026-12-06"
+    },
+    {
+      "source": "Shalom",
+      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
+      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
+      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
+      "published": "2026-12-06"
+    },
+    {
+      "source": "Shalom",
+      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
+      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
+      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
+      "published": "2026-12-06"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Dan Carney, o filantropo por trás do sucesso da Pizza Hut.",
+      "summary": "Dan Carney, cofundador da Pizza Hut, faleceu em 13 de novembro de 2026, aos 95 anos. Desde sua criação em 1958, sua famosa rede de pizzarias conquistou o mundo. Mas por trás desse sucesso estava um homem profundamente católico, cuja fé.",
+      "url": "https://pt.aleteia.org/2026/12/04/dan-carney-o-filantropo-por-tras-do-sucesso-da-pizza-hut/",
       "published": "2026-12-04"
     },
     {
-      "source": "ACI Digital",
-      "title": "são João Damasceno, defensor da veneração de imagens",
-      "summary": "A Igreja celebra hoje (4) a festa de são João Damasceno, doutor da Igreja e defensor da veneração de imagens e relíquias dos santos. “Dado que agora Deus foi visto na carne e viveu entre os homens, eu represento o que é visível em Deus”.",
-      "url": "https://www.acidigital.com/noticia/71317/sao-joao-damasceno-defensor-da-veneracao-de-imagens",
-      "published": "2026-12-04"
-    },
-    {
-      "source": "Gaudium Press",
-      "title": "Reino Unido: absolvidos católicos processados por rezarem em silêncio perto de clínica de abort",
-      "summary": "O Bispo Philip Egan descreveu Smith-Connor e Tossici-Bolt como “verdadeiros guerreiros pela vida” e considerou o processo a que foram submetidos “um martírio moderno”. Dom Philip Egan Foto: cbcew.org.uk Redação ( 05/12/2026 15:24 ,.",
-      "url": "https://gaudiumpress.org/content/reino-unido-absolvidos-catolicos-processados-por-rezarem-em-silencio-perto-de-clinica-de-aborto/",
-      "published": "2026-12-05"
+      "source": "Aleteia",
+      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
+      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
+      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "published": "2026-12-06"
     }
   ],
   "closingQuote": {
-    "text": "Vendo Jesus as multidões, compadeceu-se delas.",
-    "source": "Mateus 9,35-10,1.6-8"
+    "text": "Endireitai as estradas do Senhor.",
+    "source": "Marcos 1,1-8"
   },
   "liturgyHours": {
-    "reading": "Nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor; sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; no temor...",
+    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
