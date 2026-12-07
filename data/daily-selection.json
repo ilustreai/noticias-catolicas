@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-06",
-  "editionLabel": "6 de dezembro de 2026",
+  "date": "2026-12-07",
+  "editionLabel": "7 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Domingo II do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Mc 1,1-8"
+    "rank": "memoria",
+    "season": "Tempo Comum",
+    "celebrationTitle": "Santo Ambrósio, bispo e doutor da Igreja",
+    "colorName": "branco",
+    "cssColor": "#FFFFFF",
+    "gospelShort": "Lc 5,17-26"
   },
   "saint": {
-    "feast": "\udfe3 Domingo II do Advento",
-    "name": "São Nicolau de Mira, o padroeiro dos marinheiros",
-    "description": "Celebração litúrgica do dia: Domingo II do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-nicolau-de-mira-o-padroeiro-dos-marinheiros/"
+    "feast": "Santo Ambrósio\\, bispo e doutor da Igreja",
+    "name": "Santo Ambrósio, o grande bispo de Milão",
+    "description": "Celebração litúrgica do dia: Santo Ambrósio, bispo e doutor da Igreja.",
+    "url": "https://santo.cancaonova.com/santo/santo-ambrosio-o-grande-bispo-de-milao/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Marcos (Mc 1,1-8)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 5,17-26)",
     "lines": [
-      "Início do Evangelho de Jesus Cristo, Filho de Deus.",
-      "Está escrito no livro do profeta Isaías: Eis que envio meu mensageiro à tua frente, para preparar o teu caminho.",
-      "Esta é a voz daquele que grita no deserto: Preparai o caminho do Senhor, endireitai suas estradas! Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados.",
-      "Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro.",
-      "Confessavam os seus pecados e João os batizava no rio Jordão.",
-      "João se vestia com uma pele de camelo e comia gafanhotos e mel do campo.",
-      "E pregava, dizendo: Depois de mim virá alguém mais forte do que eu."
+      "Um dia Jesus estava ensinando.",
+      "E à sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém.",
+      "E a virtude do Senhor o levava a curar.",
+      "Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo.",
+      "Mas, não achando por onde introduzi-lo, devido à multidão, subiram ao telhado e por entre as telhas o desceram com o leito no meio da assembleia diante de Jesus.",
+      "Vendo-lhes a fé, ele disse: Homem, teus pecados estão perdoados.",
+      "Os escribas e fariseus começaram a murmurar, dizendo: Quem é este que assim blasfema?"
     ],
-    "body": "1 Início do Evangelho de Jesus Cristo, Filho de Deus. 2 Está escrito no livro do profeta Isaías: \"Eis que envio meu mensageiro à tua frente, para preparar o teu caminho. 3 Esta é a voz daquele que grita no deserto: 'Preparai o caminho do Senhor, endireitai suas estradas!'\" 4 Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados. 5 Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão. 6 João se vestia com uma pele de camelo e comia gafanhotos e mel do campo. 7 E pregava, dizendo: \"Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias. 8 Eu vos batizei com água, mas ele vos batizará com o Espírito Santo\". —",
+    "body": "17 Um dia Jesus estava ensinando. E à sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém. E a virtude do Senhor o levava a curar. 18 Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo. 19 Mas, não achando por onde introduzi-lo, devido à multidão, subiram ao telhado e por entre as telhas o desceram com o leito no meio da assembleia diante de Jesus. 20 Vendo-lhes a fé, ele disse: \"Homem, teus pecados estão perdoados\". 21 Os escribas e fariseus começaram a murmurar, dizendo: \"Quem é este que assim blasfema? Quem pode perdoar os pecados senão Deus? 22 Conhecendo-lhes os pensamentos, Jesus respondeu, dizendo: \"Por que murmurais em vossos corações? 23 O que é mais fácil dizer: 'teus pecados estão perdoados', ou dizer: 'levanta-te e anda'? 24 Pois, para que saibais que o Filho do homem tem na terra poder de perdoar os pecados - disse ao paralítico - eu te digo: levanta-te, pega o leito e vai para casa' \". 25 Imediatamente, diante deles, ele se levantou, tomou o leito e foi para casa, louvando a Deus. 26 Todos ficaram fora de si, glorificavam a Deus e cheios de temor diziam: \"Hoje vimos coisas maravilhosas!\" —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,67 +39,53 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
-      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "title": "Núncio Apostólico no Peru: agradeço ao Papa por sua proximidade",
+      "summary": "O arcebispo Paolo Rocco Gualtieri, Núncio Apostólico no Peru, expressou, à mídia do Vaticano, a gratidão da sua comunidade pelas palavras de Leão XIV, durante a audiência geral da última quarta-feira, 2 de dezembro, após as enchentes que.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/entrevista-nuncio-peru-viagem-papa-leao-xiv.html",
       "published": "2026-12-06"
     },
     {
       "source": "Vatican News",
-      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
-      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "title": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
+      "summary": "Leão XIV recordou os \"ataques violentos causaram numerosas vítimas entre a população civil na Ucrânia\" e reiterou seu \"apelo sincero pelo fim deste conflito\". O Papa lembrou os palestinos deslocados em Gaza que estão sofrendo com as.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-apelo-angelus-guerra-ucrania-chuvas-palestinos-gaza.html",
       "published": "2026-12-06"
     },
     {
       "source": "CNBB",
-      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
-      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
-      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "title": "Faleceu dom Xavier Gilles, bispo emérito de Viana (MA)",
+      "summary": "Faleceu neste domingo, 6 de dezembro, Dom Xavier Gilles de Maupeou d Ableiges, bispo emérito de Viana (MA). Nascido na França, Dom Xavier ouviu o chamado missionário ainda diácono e foi em missão para o Maranhão logo após sua ordenação,.",
+      "url": "https://www.cnbb.org.br/faleceu-dom-xavier-gilles-bispo-emerito-de-viana-ma/",
       "published": "2026-12-06"
     },
     {
       "source": "ACI Digital",
-      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
-      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
-      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "title": "Seis diferenças entre são Nicolau e Papai Noel",
+      "summary": "Seis diferenças entre são Nicolau e Papai Noel",
+      "url": "https://www.acidigital.com/noticia/71341/seis-diferencas-entre-sao-nicolau-e-papai-noel",
       "published": "2026-12-06"
     },
     {
-      "source": "Shalom",
-      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
-      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
-      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
-      "published": "2026-12-06"
+      "source": "ACI Digital",
+      "title": "é celebrado santo Ambrósio, bispo de Milão e mentor de santo Agostinho",
+      "summary": "é celebrado santo Ambrósio, bispo de Milão e mentor de santo Agostinho. Hoje é celebrado santo Ambrósio, bispo de Milão e mentor de santo Agostinho.",
+      "url": "https://www.acidigital.com/noticia/71349/santo-ambrosio-bispo-de-milao-e-mentor-de-santo-agostinho",
+      "published": "2026-12-07"
     },
     {
-      "source": "Shalom",
-      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
-      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
-      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
-      "published": "2026-12-06"
-    },
-    {
-      "source": "Aleteia",
-      "title": "Dan Carney, o filantropo por trás do sucesso da Pizza Hut.",
-      "summary": "Dan Carney, cofundador da Pizza Hut, faleceu em 13 de novembro de 2026, aos 95 anos. Desde sua criação em 1958, sua famosa rede de pizzarias conquistou o mundo. Mas por trás desse sucesso estava um homem profundamente católico, cuja fé.",
-      "url": "https://pt.aleteia.org/2026/12/04/dan-carney-o-filantropo-por-tras-do-sucesso-da-pizza-hut/",
-      "published": "2026-12-04"
-    },
-    {
-      "source": "Aleteia",
-      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
-      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
-      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "source": "Gaudium Press",
+      "title": "Venezuela: agitadores perturbam celebração no Santuário de Nossa Senhora do Coromoto",
+      "summary": "A Peregrinação pela esperança, convocada durante o Ano Jubilar Coromoto, foi marcada por episódios de violência, ameaças e intimidações contra fiéis. Homens apontados como integrantes de grupos armados invadiram o presbitério durante a.",
+      "url": "https://gaudiumpress.org/content/venezuela-agitadores-perturbam-celebracao-no-santuario-de-nossa-senhora-do-coromoto/",
       "published": "2026-12-06"
     }
   ],
   "closingQuote": {
-    "text": "Endireitai as estradas do Senhor.",
-    "source": "Marcos 1,1-8"
+    "text": "Hoje vimos coisas maravilhosas!",
+    "source": "Lucas 5,17-26"
   },
   "liturgyHours": {
-    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
+    "reading": "Aprendi a Sabedoria sem maldade e reparto-a sem inveja; não escondo a sua riqueza. É um tesouro inesgotável para os homens; os que a adquirem atraem a amizade de Deus, porque recomendados pelos dons da instrução.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
