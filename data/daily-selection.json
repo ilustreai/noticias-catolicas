@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-07",
-  "editionLabel": "7 de dezembro de 2026",
+  "date": "2026-12-08",
+  "editionLabel": "8 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
+    "rank": "solenidade",
     "season": "Tempo Comum",
-    "celebrationTitle": "Santo Ambrósio, bispo e doutor da Igreja",
+    "celebrationTitle": "Imaculada Conceição da Virgem Santa Maria",
     "colorName": "branco",
     "cssColor": "#FFFFFF",
-    "gospelShort": "Lc 5,17-26"
+    "gospelShort": "Lc 1,26-38 (Anunciação)"
   },
   "saint": {
-    "feast": "Santo Ambrósio\\, bispo e doutor da Igreja",
-    "name": "Santo Ambrósio, o grande bispo de Milão",
-    "description": "Celebração litúrgica do dia: Santo Ambrósio, bispo e doutor da Igreja.",
-    "url": "https://santo.cancaonova.com/santo/santo-ambrosio-o-grande-bispo-de-milao/"
+    "feast": "Imaculada Conceição da Virgem Santa Maria",
+    "name": "Nossa Senhora da Imaculada Conceição, um dogma de fé",
+    "description": "Celebração litúrgica do dia: Imaculada Conceição da Virgem Santa Maria.",
+    "url": "https://santo.cancaonova.com/santo/nossa-senhora-da-imaculada-conceicao-um-dogma-de-fe/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 5,17-26)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,26-38 (Anunciação))",
     "lines": [
-      "Um dia Jesus estava ensinando.",
-      "E à sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém.",
-      "E a virtude do Senhor o levava a curar.",
-      "Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo.",
-      "Mas, não achando por onde introduzi-lo, devido à multidão, subiram ao telhado e por entre as telhas o desceram com o leito no meio da assembleia diante de Jesus.",
-      "Vendo-lhes a fé, ele disse: Homem, teus pecados estão perdoados.",
-      "Os escribas e fariseus começaram a murmurar, dizendo: Quem é este que assim blasfema?"
+      "Naquele tempo, no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José.",
+      "Ele era descendente de Davi e o nome da Virgem era Maria.",
+      "O anjo entrou onde ela estava e disse: Alegra-te, cheia de graça, o Senhor está contigo! Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação.",
+      "O anjo, então, disse-lhe: Não tenhas medo, Maria, porque encontraste graça diante de Deus.",
+      "Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus.",
+      "Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi.",
+      "Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim."
     ],
-    "body": "17 Um dia Jesus estava ensinando. E à sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém. E a virtude do Senhor o levava a curar. 18 Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo. 19 Mas, não achando por onde introduzi-lo, devido à multidão, subiram ao telhado e por entre as telhas o desceram com o leito no meio da assembleia diante de Jesus. 20 Vendo-lhes a fé, ele disse: \"Homem, teus pecados estão perdoados\". 21 Os escribas e fariseus começaram a murmurar, dizendo: \"Quem é este que assim blasfema? Quem pode perdoar os pecados senão Deus? 22 Conhecendo-lhes os pensamentos, Jesus respondeu, dizendo: \"Por que murmurais em vossos corações? 23 O que é mais fácil dizer: 'teus pecados estão perdoados', ou dizer: 'levanta-te e anda'? 24 Pois, para que saibais que o Filho do homem tem na terra poder de perdoar os pecados - disse ao paralítico - eu te digo: levanta-te, pega o leito e vai para casa' \". 25 Imediatamente, diante deles, ele se levantou, tomou o leito e foi para casa, louvando a Deus. 26 Todos ficaram fora de si, glorificavam a Deus e cheios de temor diziam: \"Hoje vimos coisas maravilhosas!\" —",
+    "body": "Naquele tempo, 26 no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27 a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria. 28 O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\" 29 Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação. 30 O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31 Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32 Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33 Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\". 34 Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\" 35 O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36 Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37 porque para Deus nada é impossível\". 38 Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,37 +39,44 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa Leão: perseverar na formação sacerdotal e dar a vida por amor ao Evangelho",
-      "summary": "Ao receber em audiência as comunidades dos Pontifícios Colégios Escocês, Beda e Irlandês, Leão XIV refletiu sobre três os temas da oração, estudo e missão, que \"assumem uma importância ainda maior agora que a Europa enfrenta o desafio de.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-pontificios-colegios-escoces-beda-irlandes.html",
+      "title": "Papa encoraja a montar presépio e árvore de Natal. Mais que decoração, são símbolos de fé",
+      "summary": "Aos doadores das decorações natalinas que este ano enfeitam o Vaticano, Leão XIV recordou que a árvore de Natal e o presépio são muito mais que elementos folclorísticos, mas símbolos cristãos que evocam uma tradição preciosa: o nascimento.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-doadores-arvore-presepio-natal-2026.html",
       "published": "2026-12-07"
     },
     {
       "source": "Vatican News",
-      "title": "Gaza: inundações agravam a situação dos deslocados; Leão XIV pede ajuda urgente",
-      "summary": "Chuvas intensas voltam a atingir os campos de deslocados palestinos, inundando tendas e agravando as condições de vida de uma população que enfrenta o quarto inverno desde o início da guerra. Segundo a ONU, mais de 226 mil pessoas já.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/gaza-inundacoes-ajuda-humanitaria-apelo-leao-xiv-angelus.html",
+      "title": "Uma cruz com a relíquia de São Filipe Néri, presente da Igreja de Roma ao Papa Leão",
+      "summary": "O vigário da Diocese de Roma, cardeal Baldo Reina, a apresentou a Leão XIV em nome da diocese da qual é bispo, durante a audiência no Vaticano com os promotores e artistas do Concerto com os Pobres. A obra contém um fragmento do coração.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/presente-cruz-peitoral-sao-filipe-neri-papa-igreja-roma-affidato.html",
       "published": "2026-12-07"
     },
     {
       "source": "CNBB",
-      "title": "Apelo à conversão e reencontro de cada um de nós com Deus!",
-      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) A liturgia do segundo domingo de Advento constitui um veemente apelo à conversão, ao reencontro de cada um de nós com Deus. Por sua parte, Deus está sempre disposto a oferecer a todos.",
-      "url": "https://www.cnbb.org.br/apelo-a-conversao-e-reencontro-de-cada-um-de-nos-com-deus/",
+      "title": "Serviço de Animação Vocacional do Brasil (SAV-Brasil) lança refrão orante para a celebração do",
+      "summary": "O refrão orante “Vocação, alegria ao coração”, com letra e música de Felipe Costa, foi preparado especialmente para a celebração do Mês Vocacional 2027. A iniciativa oferece às comunidades um instrumento de oração e animação vocacional,.",
+      "url": "https://www.cnbb.org.br/servico-de-animacao-vocacional-do-brasil-sav-brasil-lanca-refrao-orante-para-a-celebracao-do-mes-vocacional-2027/",
       "published": "2026-12-07"
     },
     {
       "source": "CNBB",
-      "title": "Direitos Humanos: construindo a humanidade juntos",
-      "summary": "Dom Roberto Francisco Ferreria Paz Bispo de Campos (RJ) Em pleno clima de Advento, na proximidade do Senhor que vem para salvar, comemoramos no dia 10 de dezembro, o dia Internacional dos Direitos Humanos. Neste ano, já muito perto dos 80.",
-      "url": "https://www.cnbb.org.br/direitos-humanos-construindo-a-humanidade-juntos/",
+      "title": "Preparar caminhos de justiça e paz no deserto do mundo",
+      "summary": "Dom Antônio Carlos Altieri Arcebispo Emérito de Passo Fundo (RS) Queridos irmãos e irmãs, dando continuidade à nossa caminhada neste tempo abençoado do Advento, a liturgia deste II Domingo do Advento faz ecoar na Igreja uma voz.",
+      "url": "https://www.cnbb.org.br/preparar-caminhos-de-justica-e-paz-no-deserto-do-mundo/",
       "published": "2026-12-07"
     },
     {
       "source": "ACI Digital",
-      "title": "Beleza não se compra, nem se conquista, diz Leão XIV em Concerto com os Pobres",
-      "summary": "Cerca de 8 mil pessoas lotaram a Aula Paulo VI, no Vaticano, para o evento, inclusive 3 mil pessoas em situação de vulnerabilidade.",
-      "url": "https://www.acidigital.com/noticia/71355/beleza-nao-se-compra-nem-se-conquista-diz-leao-xiv-em-concerto-com-os-pobres",
+      "title": "Diocese de Rio Branco cria canal para denúncias de abusos contra crianças e vulneráveis",
+      "summary": "A diocese de Rio Branco (AC) criou um canal para receber denúncias de abusos contra crianças, adolescentes e pessoas vulneráveis. A iniciativa faz parte da reformulação da Comissão Diocesana para a Proteção de Crianças, Adolescentes e.",
+      "url": "https://www.acidigital.com/noticia/71363/diocese-de-rio-branco-cria-canal-para-denuncias-de-abusos-contra-criancas-e-vulneraveis",
+      "published": "2026-12-07"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Leão XIV pede fim da guerra na Ucrânia e ajuda urgente para Gaza, atingida por inundações",
+      "summary": "Em sua reflexão do Ângelus, o papa exortou os cristãos a reconhecerem sua necessidade de Deus e a abraçarem a esperança de novos começos em Cristo.",
+      "url": "https://www.acidigital.com/noticia/71353/leao-xiv-pede-fim-da-guerra-na-ucrania-e-ajuda-urgente-para-gaza-atingida-por-inundacoes",
       "published": "2026-12-07"
     },
     {
@@ -78,21 +85,14 @@
       "summary": "Este evento beneficente, que acontecerá no final da tarde na Sala Paulo VI, no Vaticano, é realizado todos os anos no período que antecede o Natal. Aos artistas que participam deste encontro de solidariedade e inclusão , o Papa afirmou.",
       "url": "https://pt.aleteia.org/2026/12/07/leao-xiv-nao-se-distraia-neste-natal-e-nao-perca-a-oportunidade-de-fazer-o-bem/",
       "published": "2026-12-07"
-    },
-    {
-      "source": "Aleteia",
-      "title": "Padroeira dos doentes de câncer",
-      "summary": "Uma devoção à Santíssima Virgem Maria pouco conhecida no México, mas muito venerada no estado de Querétaro. Nossa Senhora das Dores encontra-se na basílica da comunidade de Soriano, município de Colón. A história dessa imagem da Virgem.",
-      "url": "https://pt.aleteia.org/2026/12/07/padroeira-dos-doentes-de-cancer/",
-      "published": "2026-12-07"
     }
   ],
   "closingQuote": {
-    "text": "Hoje vimos coisas maravilhosas!",
-    "source": "Lucas 5,17-26"
+    "text": "Alegra-te, cheia de graça, o Senhor está contigo!",
+    "source": "Lucas 1,26-38"
   },
   "liturgyHours": {
-    "reading": "Aprendi a Sabedoria sem maldade e reparto-a sem inveja; não escondo a sua riqueza. É um tesouro inesgotável para os homens; os que a adquirem atraem a amizade de Deus, porque recomendados pelos dons da instrução.",
+    "reading": "E agora, isto diz o Senhor que te criou, Jacó, que te formou, Israel: Não tenhas medo, porque eu te resgatei e te chamei pelo nome; tu és meu.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
