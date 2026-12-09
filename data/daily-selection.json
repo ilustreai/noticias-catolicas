@@ -1,33 +1,29 @@
 {
-  "date": "2026-12-08",
-  "editionLabel": "8 de dezembro de 2026",
+  "date": "2026-12-09",
+  "editionLabel": "9 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "solenidade",
+    "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "Imaculada Conceição da Virgem Santa Maria",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Lc 1,26-38 (Anunciação)"
+    "celebrationTitle": "São João Diogo Cuauhtlatoatzin",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Mt 11,28-30"
   },
   "saint": {
-    "feast": "Imaculada Conceição da Virgem Santa Maria",
-    "name": "Nossa Senhora da Imaculada Conceição, um dogma de fé",
-    "description": "Celebração litúrgica do dia: Imaculada Conceição da Virgem Santa Maria.",
-    "url": "https://santo.cancaonova.com/santo/nossa-senhora-da-imaculada-conceicao-um-dogma-de-fe/"
+    "feast": "São João Diogo Cuauhtlatoatzin",
+    "name": "São Juan Diego Cuauhtlatoatzin e a Nossa Senhora de Guadalupe",
+    "description": "Celebração litúrgica do dia: São João Diogo Cuauhtlatoatzin.",
+    "url": "https://santo.cancaonova.com/santo/sao-juan-diego-cuauhtlatoatzin-e-a-nossa-senhora-de-guadalupe/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,26-38 (Anunciação))",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,28-30)",
     "lines": [
-      "Naquele tempo, no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José.",
-      "Ele era descendente de Davi e o nome da Virgem era Maria.",
-      "O anjo entrou onde ela estava e disse: Alegra-te, cheia de graça, o Senhor está contigo! Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação.",
-      "O anjo, então, disse-lhe: Não tenhas medo, Maria, porque encontraste graça diante de Deus.",
-      "Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus.",
-      "Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi.",
-      "Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim."
+      "Naquele tempo, tomou Jesus a palavra e disse: Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso.",
+      "Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso.",
+      "Pois o meu jugo é suave e o meu fardo é leve."
     ],
-    "body": "Naquele tempo, 26 no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27 a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria. 28 O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\" 29 Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação. 30 O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31 Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32 Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33 Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\". 34 Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\" 35 O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36 Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37 porque para Deus nada é impossível\". 38 Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se. —",
+    "body": "Naquele tempo, tomou Jesus a palavra e disse: 28 \"Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29 Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30 Pois o meu jugo é suave e o meu fardo é leve\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,67 +35,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
-      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "title": "Leão XIV vai à Praça de Espanha homenagear a Imaculada Conceição",
+      "summary": "A tradição dos Papas de prestar homenagem à Imaculada Conceição junto ao monumento da Praça de Espanha, em Roma, começou em 1953, com o Papa Pio XII. Naquele ano, em 8 de dezembro, durante a abertura do Ano Mariano, o Pontífice foi.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-homenagem-imaculada-conceicao-praca-espanha.html",
       "published": "2026-12-08"
     },
     {
       "source": "Vatican News",
-      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
-      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "title": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza",
+      "summary": "Na solenidade da Imaculada Conceição, Leão XIV definiu Maria como \"a beleza da magnifica humanitas\". \"A solenidade de hoje convida-nos à confiança e à esperança, levando-nos a contemplar o projeto de amor de Deus sobre cada um de nós: Ele.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-imaculada-conceicao-2026.html",
       "published": "2026-12-08"
     },
     {
       "source": "CNBB",
-      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
-      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
-      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de deze",
+      "summary": "Neste fim de semana, 12 e 13 de dezembro, 3º Domingo do Advento, as comunidades católicas de todo o país realizam a coleta da Campanha para a Evangelização. Promovida pela CNBB, a campanha convida os fiéis a preparar o coração para o.",
+      "url": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/",
+      "published": "2026-12-08"
+    },
+    {
+      "source": "CNBB",
+      "title": "Solenidade da Imaculada Conceição",
+      "summary": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) A Solenidade da Imaculada Conceição de Maria está colocada em um contexto importante, isto é, no tempo litúrgico do Advento, e ajuda-nos a ver a Nossa Senhora no cumprimento da.",
+      "url": "https://www.cnbb.org.br/solenidade-da-imaculada-conceicao/",
       "published": "2026-12-08"
     },
     {
       "source": "ACI Digital",
-      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
-      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
-      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
-      "published": "2026-12-08"
-    },
-    {
-      "source": "Shalom",
-      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
-      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
-      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
-      "published": "2026-12-08"
-    },
-    {
-      "source": "Shalom",
-      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
-      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
-      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
+      "title": "Padre mexicano sofre ataque com drones carregados de explosivos",
+      "summary": "O padre mexicano Filiberto Velázquez sobreviveu a um ataque com drones carregados de explosivos enquanto estava com a família nas montanhas do Estado de Guerrero, México.",
+      "url": "https://www.acidigital.com/noticia/71395/padre-mexicano-sofre-ataque-com-drones-carregados-de-explosivos",
       "published": "2026-12-08"
     },
     {
       "source": "Aleteia",
-      "title": "Padroeira dos doentes de câncer",
-      "summary": "Uma devoção à Santíssima Virgem Maria pouco conhecida no México, mas muito venerada no estado de Querétaro. Nossa Senhora das Dores encontra-se na basílica da comunidade de Soriano, município de Colón. A história dessa imagem da Virgem.",
-      "url": "https://pt.aleteia.org/2026/12/07/padroeira-dos-doentes-de-cancer/",
-      "published": "2026-12-07"
+      "title": "Histórias de guerra: A felicidade não se compra e corações de mães despedaçados",
+      "summary": "Jimmy Stewart, que interpretou o icônico papel de George Bailey em A Felicidade Não Se Compra (It s a Wonderful Life), é o tema de um novo filme. Jimmy, lançado em 6 de novembro em mercados selecionados pela Fathom Entertainment, examina.",
+      "url": "https://pt.aleteia.org/2026/12/08/historias-de-guerra-a-felicidade-nao-se-compra-e-coracoes-de-maes-despedacados/",
+      "published": "2026-12-08"
     },
     {
       "source": "Aleteia",
-      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
-      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
-      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "title": "Leão XIV pede que os desertos sociais e espirituais recuem",
+      "summary": "Como faz todos os domingos do Advento —o tempo que prepara o Natal na liturgia católica—, Leão XIV continuou seu percurso pelas paróquias de Roma, indo neste 6 de dezembro de 2026 a Sant Eligio. Nesta área do leste da cidade, que sofreu.",
+      "url": "https://pt.aleteia.org/2026/12/08/leao-xiv-pede-que-os-desertos-sociais-e-espirituais-recuem/",
       "published": "2026-12-08"
     }
   ],
   "closingQuote": {
-    "text": "Alegra-te, cheia de graça, o Senhor está contigo!",
-    "source": "Lucas 1,26-38"
+    "text": "Vinde a mim todos vós que estais cansados.",
+    "source": "Mateus 11,28-30"
   },
   "liturgyHours": {
-    "reading": "E agora, isto diz o Senhor que te criou, Jacó, que te formou, Israel: Não tenhas medo, porque eu te resgatei e te chamei pelo nome; tu és meu.",
+    "reading": "Pela misericórdia de Deus, eu vos exorto, irmãos, a vos oferecerdes em sacrifício vivo, santo e agradável a Deus: Este é o vosso culto espiritual. Não vos conformeis com o mundo, mas transformai-vos, renovando vossa maneira de pensar e de julgar,...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
