@@ -1,29 +1,31 @@
 {
-  "date": "2026-12-09",
-  "editionLabel": "9 de dezembro de 2026",
+  "date": "2026-12-10",
+  "editionLabel": "10 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "São João Diogo Cuauhtlatoatzin",
+    "celebrationTitle": "Nossa Senhora de Loreto",
     "colorName": "verde",
     "cssColor": "#2E7D32",
-    "gospelShort": "Mt 11,28-30"
+    "gospelShort": "Mt 11,11-15"
   },
   "saint": {
-    "feast": "São João Diogo Cuauhtlatoatzin",
-    "name": "São Juan Diego Cuauhtlatoatzin e a Nossa Senhora de Guadalupe",
-    "description": "Celebração litúrgica do dia: São João Diogo Cuauhtlatoatzin.",
-    "url": "https://santo.cancaonova.com/santo/sao-juan-diego-cuauhtlatoatzin-e-a-nossa-senhora-de-guadalupe/"
+    "feast": "Nossa Senhora de Loreto",
+    "name": "Nossa Senhora de Loreto, aberta ao mundo",
+    "description": "Celebração litúrgica do dia: Nossa Senhora de Loreto.",
+    "url": "https://santo.cancaonova.com/santo/nossa-senhora-de-loreto-aberta-ao-mundo/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,28-30)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,11-15)",
     "lines": [
-      "Naquele tempo, tomou Jesus a palavra e disse: Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso.",
-      "Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso.",
-      "Pois o meu jugo é suave e o meu fardo é leve."
+      "Naquele tempo, disse Jesus à multidão: Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista.",
+      "No entanto, o menor no Reino dos Céus é maior do que ele.",
+      "Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam.",
+      "Com efeito, todos os profetas e a Lei profetizaram até João.",
+      "E se quereis aceitar, ele é o Elias que há de vir."
     ],
-    "body": "Naquele tempo, tomou Jesus a palavra e disse: 28 \"Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29 Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30 Pois o meu jugo é suave e o meu fardo é leve\". —",
+    "body": "Naquele tempo, disse Jesus à multidão: 11 Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele. 12 Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam. 13 Com efeito, todos os profetas e a Lei profetizaram até João. 14 E se quereis aceitar, ele é o Elias que há de vir. 15 Quem tem ouvidos, ouça\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -35,60 +37,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: harmonizar os sistemas jurídicos para alcançar a paz universal",
-      "summary": "O Papa recebeu em audiência uma delegação do Instituto Internacional para a Unificação do Direito Privado (UNIDROIT), que comemora os 100 anos de sua fundação. O Pontífice encorajou as iniciativas do Instituto em apoio à \"economia de.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-audiencia-direito-privado-unidroit.html",
+      "title": "Papa: peçamos ao Senhor bispos sábios e zelosos",
+      "summary": "Os bispos foram os protagonistas da catequese de Leão XIV na Audiência Geral de hoje, à luz do decreto conciliar \"Christus Dominus\". \"Louvemos o Senhor e peçamos a Ele que conceda sempre pastores sábios e zelosos para o seu rebanho\",.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-geral-christus-dominus-decreto-conciliar.html",
       "published": "2026-12-09"
     },
     {
       "source": "Vatican News",
-      "title": "“De fato, ele é a nossa paz”, a homilia inédita de Joseph Ratzinger em Munique",
-      "summary": "A reflexão foi proferida durante a celebração ecumênica na Liebfrauendom de Munique, em 20 de janeiro de 1978. O texto em italiano agora está incluído no volume 8/2 da \"Opera omnia\" de Joseph Ratzinger-Bento XVI, “Igreja: sinal entre os.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/joseph-ratzinger-homilia-inedita-papa-bento-xvi-livro-lev-2026.html",
+      "title": "Papa Leão: a migração \"não se trata de estatísticas, mas de indivíduos e suas famílias\"",
+      "summary": "Em mensagem enviada à 117ª Sessão do Conselho da Organização Internacional para as Migrações, em Genebra, o Pontífice destaca os 75 anos da entidade, pede acolhida, fraternidade e combate à desinformação. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-migracao-nao-estatisticas-individuos-familias.html",
       "published": "2026-12-09"
     },
     {
       "source": "CNBB",
-      "title": "Papa aceita renúncia de dom Jacinto Bergmann; dom Cleonir Dalbosco assume a arquidiocese de",
-      "summary": "O Papa Leão XIV aceitou, nesta quarta-feira, 9 de novembro, o pedido de renúncia apresentado por dom Jacinto Bergman ao governo pastoral da arquidiocese de Pelotas (RS). Em consequência, assumirá o governo daquela Igreja Particular, dom.",
-      "url": "https://www.cnbb.org.br/papa-aceita-renuncia-de-dom-jacinto-bergman-dom-cleonir-paulo-assume-a-arquidiocese-de-pelotas-rs/",
+      "title": "Maria de Guadalupe: a Mãe que caminha com o seu povo",
+      "summary": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) Na alegria do tempo do Advento, celebramos a Padroeira da América como sinal de ternura, esperança e unidade para todas as famílias Enquanto percorremos os dias luminosos da.",
+      "url": "https://www.cnbb.org.br/maria-de-guadalupe-a-mae-que-caminha-com-o-seu-povo/",
       "published": "2026-12-09"
     },
     {
       "source": "CNBB",
-      "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de deze",
-      "summary": "Neste fim de semana, 12 e 13 de dezembro, 3º Domingo do Advento, as comunidades católicas de todo o país realizam a coleta da Campanha para a Evangelização. Promovida pela CNBB, a campanha convida os fiéis a preparar o coração para o.",
-      "url": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/",
+      "title": "3º Domingo do Advento ganha destaque na Igreja",
+      "summary": "Dom Carmo João Rhoden Bispo Emérito de Taubaté (SP) 3º Domingo do Advento 13/12/26. (Jo 1,68.19-28) Texto Referencial: “… mas no meio de vós está aquele que vós não conheceis, e que vem depois de mim”. (Jo 1,26b). João Batista continua.",
+      "url": "https://www.cnbb.org.br/3o-domingo-do-advento-7/",
       "published": "2026-12-09"
     },
     {
       "source": "ACI Digital",
-      "title": "Milhares de fiéis homenageiam Nossa Senhora da Conceição no Recife",
-      "summary": "A procissão de Nossa Senhora da Conceição reuniu 300 mil pessoas ontem (8), no Recife (PE). Ao longo do dia, 500 mil pessoas passaram pelo santuário do Morro da Conceição.",
-      "url": "https://www.acidigital.com/noticia/71413/milhares-de-fieis-homenageiam-nossa-senhora-da-conceicao-no-recife",
+      "title": "Conheça a imagem de são Juan Diego com Nossa Senhora de Guadalupe nos Jardins Vaticanos",
+      "summary": "Os Jardins Vaticanos têm muitas fontes e esculturas, entre elas, há uma imagem de são Juan Diego, cuja memória a Igreja celebra hoje (9), com Nossa Senhora de Guadalupe gravada em sua tilma , um tipo de manta típica da região de origem do santo indígena mexicano. A escultura do santo é uma estátua de mármore branco que representa o então arcebispo frei Juan de Zumárraga em frente a são Juan Diego, que lhe mostra a imagem de Nossa Senhora de Guadalupe impressa em cores em sua tilma ....",
+      "url": "https://www.acidigital.com/noticia/53935/conheca-a-imagem-de-sao-juan-diego-com-nossa-senhora-de-guadalupe-nos-jardins-vaticanos",
       "published": "2026-12-09"
     },
     {
-      "source": "Aleteia",
-      "title": "Papa Leão, Shawn Mendes e Bruna Marquezine: dois anéis misteriosos",
-      "summary": "Não é todo dia que um jovem casal famoso aparece no Vaticano com duas alianças de ouro. E quando o papa está envolvido, é difícil para os fãs não ficarem um pouquinho animados! Na quarta-feira, 2 de dezembro, o astro pop canadense Shawn.",
-      "url": "https://pt.aleteia.org/2026/12/09/papa-leao-shawn-mendes-e-bruna-marquezine-dois-aneis-misteriosos/",
+      "source": "Shalom",
+      "title": "Cardeal Odilo Scherer celebra 50 anos de sacerdócio durante Santa Missa na Sé",
+      "summary": "Na tarde desta segunda (7) foi celebrada a Santa Missa em Ação de Graças pelos 50 anos de sacerdócio do Cardeal Odilo Pedro Scherer , Arcebispo Metropolitano de São Paulo. A cerimônia aconteceu na Catedral Metropolitana Nossa Senhora da Assunção, também conhecida como Igreja da Sé. >",
+      "url": "https://comshalom.org/cardeal-odilo-scherer-celebra-50-anos-de-sacerdocio/",
       "published": "2026-12-09"
     },
     {
-      "source": "Gaudium Press",
-      "title": "Presépio e iluminação da árvore de Natal na Praça São Pedro são inaugurados",
-      "summary": "O evento reuniu milhares de fiéis no Vaticano e marcou o início da exposição natalina, que segue aberta ao público até 10 de janeiro.",
-      "url": "https://gaudiumpress.org/content/presepio-e-iluminacao-da-arvore-de-natal-na-praca-sao-pedro-sao-inaugurados/",
+      "source": "Shalom",
+      "title": "Igreja do Ressuscitado: conheça os projetos da Capela do Santíssimo e do Caminho Espiritual",
+      "summary": "Próximas etapas da construção do complexo unem arquitetura, arte sacra e espiritualidade do Carisma Shalom para favorecer a experiência de encontro com Deus.",
+      "url": "https://comshalom.org/igreja-ressuscitado-capela-santissimo-caminho-espiritual/",
       "published": "2026-12-09"
     }
   ],
   "closingQuote": {
-    "text": "Vinde a mim todos vós que estais cansados.",
-    "source": "Mateus 11,28-30"
+    "text": "Não surgiu nenhum maior do que João Batista.",
+    "source": "Mateus 11,11-15"
   },
   "liturgyHours": {
-    "reading": "Pela misericórdia de Deus, eu vos exorto, irmãos, a vos oferecerdes em sacrifício vivo, santo e agradável a Deus: Este é o vosso culto espiritual. Não vos conformeis com o mundo, mas transformai-vos, renovando vossa maneira de pensar e de julgar,...",
+    "reading": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a salvação.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
