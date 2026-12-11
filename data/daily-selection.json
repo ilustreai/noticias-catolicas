@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-10",
-  "editionLabel": "10 de dezembro de 2026",
+  "date": "2026-12-11",
+  "editionLabel": "11 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "Nossa Senhora de Loreto",
+    "celebrationTitle": "São Dâmaso I, papa",
     "colorName": "verde",
     "cssColor": "#2E7D32",
-    "gospelShort": "Mt 11,11-15"
+    "gospelShort": "Mt 11,16-19"
   },
   "saint": {
-    "feast": "Nossa Senhora de Loreto",
-    "name": "Nossa Senhora de Loreto, aberta ao mundo",
-    "description": "Celebração litúrgica do dia: Nossa Senhora de Loreto.",
-    "url": "https://santo.cancaonova.com/santo/nossa-senhora-de-loreto-aberta-ao-mundo/"
+    "feast": "São Dâmaso I\\, papa",
+    "name": "São Dâmaso I, o \"Papa das Catacumbas\"",
+    "description": "Celebração litúrgica do dia: São Dâmaso I, papa.",
+    "url": "https://santo.cancaonova.com/santo/sao-damaso-i-o-papa-das-catacumbas/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,11-15)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,16-19)",
     "lines": [
-      "Naquele tempo, disse Jesus à multidão: Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista.",
-      "No entanto, o menor no Reino dos Céus é maior do que ele.",
-      "Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam.",
-      "Com efeito, todos os profetas e a Lei profetizaram até João.",
-      "E se quereis aceitar, ele é o Elias que há de vir."
+      "Naquele tempo, disse Jesus às multidões: Com quem vou comparar esta geração?",
+      "São como crianças sentadas nas praças, que gritam para os colegas, dizendo: Tocamos flauta e vós não dançastes.",
+      "Entoamos lamentações e vós não batestes no peito! Veio João, que não come nem bebe, e dizem: Ele está com um demônio.",
+      "Veio o Filho do Homem, que come e bebe, e dizem: &Eacute; um comilão e beberrão, amigo de cobradores de impostos e de pecadores.",
+      "Mas a sabedoria foi reconhecida com base em suas obras."
     ],
-    "body": "Naquele tempo, disse Jesus à multidão: 11 Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele. 12 Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam. 13 Com efeito, todos os profetas e a Lei profetizaram até João. 14 E se quereis aceitar, ele é o Elias que há de vir. 15 Quem tem ouvidos, ouça\". —",
+    "body": "Naquele tempo, disse Jesus às multidões: 16 \"Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17 'Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!' 18 Veio João, que não come nem bebe, e dizem: 'Ele está com um demônio'. 19 Veio o Filho do Homem, que come e bebe, e dizem: '&Eacute; um comilão e beberrão, amigo de cobradores de impostos e de pecadores'. Mas a sabedoria foi reconhecida com base em suas obras\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -37,60 +37,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Dez anos de Amoris laetitia: escuta e acolhimento para acompanhar as famílias",
-      "summary": "Relatório de encontro internacional no Vaticano analisa as transformações dos vínculos afetivos na última década, alerta para o distanciamento dos jovens e pede a superação de posturas julgadoras diante das fragilidades humanas. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/dez-anos-amoris-laetitia-escuta-acolhimento-acompanhar.html",
+      "title": "Papa: que os juristas protejam normas capazes de limitar a força e defender vulneráveis",
+      "summary": "Leão XIV recebe em audiência a União dos Juristas Católicos Italianos e ressalta que a verdadeira força do direito “nasce da verdade e da justiça que expressa, e se manifesta como serviço”. “Para o jurista cristão, servir ao direito é uma.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-uniao-juristas-catolicos-italia-2026.html",
       "published": "2026-12-10"
     },
     {
       "source": "Vatican News",
-      "title": "Papa aos jogadores de Roma e Lazio: sejam embaixadores de um esporte que une",
-      "summary": "No próximo domingo, 13 de dezembro, se jogará no Estádio Olímpico o chamado \"derby\", o clássico entre os dois times da capital: Lazio e Roma. A expectativa este ano é ainda maior pelo fato de as duas equipes estarem no topo da.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-jogadores-times-lazio-roma-futebol.html",
+      "title": "Papa Leão XIV convoca a Igreja a relançar a pastoral familiar; combate à violência doméstica",
+      "summary": "Em uma carta dirigida aos líderes das Igrejas locais e divulgada por ocasião da apresentação do Relatório de síntese do encontro “Dez anos após Amoris laetitia: anunciar o Evangelho com as famílias hoje”, o Papa Leão XIV traçou um roteiro.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-convoca-igreja-relancar-pastoral-familiar.html",
       "published": "2026-12-10"
     },
     {
       "source": "CNBB",
-      "title": "Papa Leão XIV nomeia bispo auxiliar para a arquidiocese de Aparecida",
-      "summary": "A Nunciatura Apostólica no Brasil comunicou nesta quarta-feira, 9 de dezembro, a decisão do Papa Leão XIV em conceder um bispo auxiliar para a arquidiocese de Aparecida, no Estado de São Paulo, e nomeou dom Lúcio Nicoletto, transferindo-o.",
-      "url": "https://www.cnbb.org.br/papa-leao-xiv-nomeia-bispo-auxiliar-para-a-arquidiocese-de-aparecida/",
-      "published": "2026-12-09"
+      "title": "Brasil sediará, pela primeira vez fora de Roma, Encontro Internacional sobre Vida Consagrada e",
+      "summary": "De 23 a 26 de novembro de 2027, no Mosteiro de Itaici, em Indaiatuba (SP), o III Encontro Internacional sobre Vida Consagrada e Proteção reunirá novamente lideranças da Igreja sob o lema “Na verdade, o cuidado: relações que curam na vida.",
+      "url": "https://www.cnbb.org.br/brasil-sediara-pela-primeira-vez-fora-de-roma-o-iii-encontro-internacional-sobre-vida-consagrada-e-protecao-em-2027-edicao-atual-reune-300-liderancas-na-italia/",
+      "published": "2026-12-10"
     },
     {
       "source": "CNBB",
-      "title": "Campanha da Evangelização: sua oferta é missão!",
-      "summary": "Dom Leomar Brustolin Arcebispo de Santa Maria (RS) Como anunciar uma grande alegria a um país marcado por tantas desigualdades, sofrimentos e desafios? A Campanha para a Evangelização, que terá sua coleta nos dias 12 e 13 de dezembro.",
-      "url": "https://www.cnbb.org.br/campanha-da-evangelizacao-sua-oferta-e-missao/",
+      "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de deze",
+      "summary": "Neste fim de semana, 12 e 13 de dezembro, 3º Domingo do Advento, as comunidades católicas de todo o país realizam a coleta da Campanha para a Evangelização. Promovida pela CNBB, a campanha convida os fiéis a preparar o coração para o.",
+      "url": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/",
+      "published": "2026-12-09"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Bispo venezuelano ordena missas de reparação à profanação de basílica por chavistas",
+      "summary": "As paredes das igrejas foram pintadas com slogans contra o bispo local depois que ele denunciou violações de direitos fundamentais e exigiu eleições livres e transparentes.",
+      "url": "https://www.acidigital.com/noticia/71441/bispo-venezuelano-ordena-missas-de-reparacao-a-profanacao-de-basilica-por-chavistas",
       "published": "2026-12-10"
     },
     {
       "source": "ACI Digital",
-      "title": "Frente Parlamentar Católica pede retirada do PL da Misoginia e alerta para risco à liberdade re",
-      "summary": "A Frente Parlamentar Católica na Câmara dos Deputados pede a retirada da pauta de votações do Plenário do Projeto de Lei (PL) 896/2023, que propõe incluir a misoginia na Lei do Racismo (7.716/1989). Em nota publicada ontem (9), o grupo.",
-      "url": "https://www.acidigital.com/noticia/71445/frente-parlamentar-catolica-pede-retirada-do-pl-da-misoginia-e-alerta-para-risco-a-liberdade",
+      "title": "Com objeção da Igreja, Alemanha aprova consentimento presumido para doação de órgãos",
+      "summary": "Segundo a lei, que entrará em vigor em 2030, os familiares não poderão mais tomar decisões em nome do morto. A Igreja propõe uma solução diferente.",
+      "url": "https://www.acidigital.com/noticia/71443/com-objecao-da-igreja-alemanha-aprova-consentimento-presumido-para-doacao-de-orgaos",
       "published": "2026-12-10"
     },
     {
       "source": "Aleteia",
-      "title": "Do incêndio ao renascimento, ele narra cinco anos no santuário interior de Notre-Dame.",
-      "summary": "Dois anos após sua reabertura, em 7 e 8 de dezembro de 2024, Notre-Dame de Paris continua a fascinar e evocar emoções. Por trás do renascimento da catedral, está a memória de uma noite de abril de 2019, quando as chamas consumiram sua.",
-      "url": "https://pt.aleteia.org/2026/12/10/do-incendio-ao-renascimento-ele-narra-cinco-anos-no-santuario-interior-de-notre-dame/",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "Aleteia",
-      "title": "As pistas de Leão XIV para fazer crescer a fé em família",
-      "summary": "A família é um lugar de vida e de transmissão, mas também um espaço onde cada um aprende a amar e a crescer na fé. Ciente dos desafios que os lares enfrentam hoje, o papa Leão XIV recordou, durante a missa celebrada em Buenos Aires em 9.",
-      "url": "https://pt.aleteia.org/2026/12/10/as-pistas-de-leao-xiv-para-fazer-crescer-a-fe-em-familia/",
+      "title": "O que a Igreja realmente ensina sobre demonologia",
+      "summary": "Quando a notícia correu pela internet informando que a Arquidiocese de Ribeirão Preto havia nomeado um sacerdote autorizado para a prática do exorcismo, o impacto foi imediato. Se a Igreja nomeou alguém para expulsar o demônio é porque.",
+      "url": "https://pt.aleteia.org/2026/12/10/o-que-a-igreja-realmente-ensina-sobre-demonologia/",
       "published": "2026-12-10"
     }
   ],
   "closingQuote": {
-    "text": "Não surgiu nenhum maior do que João Batista.",
-    "source": "Mateus 11,11-15"
+    "text": "Não ouvem nem a João nem ao Filho do Homem.",
+    "source": "Mateus 11,16-19"
   },
   "liturgyHours": {
-    "reading": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a salvação.",
+    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
