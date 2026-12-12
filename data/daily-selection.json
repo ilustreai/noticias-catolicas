@@ -1,31 +1,33 @@
 {
-  "date": "2026-12-11",
-  "editionLabel": "11 de dezembro de 2026",
+  "date": "2026-12-12",
+  "editionLabel": "12 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "São Dâmaso I, papa",
+    "celebrationTitle": "Nossa Senhora de Guadalupe",
     "colorName": "verde",
     "cssColor": "#2E7D32",
-    "gospelShort": "Mt 11,16-19"
+    "gospelShort": "Lc 1,39-47"
   },
   "saint": {
-    "feast": "São Dâmaso I\\, papa",
-    "name": "São Dâmaso I, o \"Papa das Catacumbas\"",
-    "description": "Celebração litúrgica do dia: São Dâmaso I, papa.",
-    "url": "https://santo.cancaonova.com/santo/sao-damaso-i-o-papa-das-catacumbas/"
+    "feast": "Nossa Senhora de Guadalupe",
+    "name": "Nossa Senhora de Guadalupe, a padroeira da América Latina",
+    "description": "Celebração litúrgica do dia: Nossa Senhora de Guadalupe.",
+    "url": "https://santo.cancaonova.com/santo/nossa-senhora-de-guadalupe-a-padroeira-da-america-latina/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 11,16-19)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,39-47)",
     "lines": [
-      "Naquele tempo, disse Jesus às multidões: Com quem vou comparar esta geração?",
-      "São como crianças sentadas nas praças, que gritam para os colegas, dizendo: Tocamos flauta e vós não dançastes.",
-      "Entoamos lamentações e vós não batestes no peito! Veio João, que não come nem bebe, e dizem: Ele está com um demônio.",
-      "Veio o Filho do Homem, que come e bebe, e dizem: &Eacute; um comilão e beberrão, amigo de cobradores de impostos e de pecadores.",
-      "Mas a sabedoria foi reconhecida com base em suas obras."
+      "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judéia.",
+      "Entrou na casa de Zacarias e cumprimentou Isabel.",
+      "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo.",
+      "Com um grande grito, exclamou: Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!",
+      "Como posso merecer que a mãe do meu Senhor me venha visitar?",
+      "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre.",
+      "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu."
     ],
-    "body": "Naquele tempo, disse Jesus às multidões: 16 \"Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17 'Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!' 18 Veio João, que não come nem bebe, e dizem: 'Ele está com um demônio'. 19 Veio o Filho do Homem, que come e bebe, e dizem: '&Eacute; um comilão e beberrão, amigo de cobradores de impostos e de pecadores'. Mas a sabedoria foi reconhecida com base em suas obras\". —",
+    "body": "39 Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judéia. 40 Entrou na casa de Zacarias e cumprimentou Isabel. 41 Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42 Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43 Como posso merecer que a mãe do meu Senhor me venha visitar? 44 Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45 Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\". 46 Então Maria disse: \"A minha alma engrandece o Senhor, 47 e se alegrou o meu espírito em Deus, meu Salvador\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -37,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa: a paz requer educação, para depor as armas da palavra agressiva",
-      "summary": "A tradição dos Concertos de Natal no Vaticano teve início em 1993, apoiado por João Paulo II para promover o projeto “50 Igrejas para Roma 2000”, destinado à construção de novas paróquias e centros pastorais nas periferias romanas em.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-artistas-concerto-natal-2026.html",
+      "title": "Papa oferece sufrágios pelos mortos em consequência do temporal no Paraguai",
+      "summary": "Leão XIV manifesta sua “proximidade e solidariedade a todos os que trabalham para restabelecer prontamente a situação”, lê-se no telegrama enviado pelo cardeal secretário de Estado, Pietro Parolin, a Dom Pierre Laurent Jubinville, bispo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-sufragio-falleciso-temporal-paraguai.html",
       "published": "2026-12-11"
     },
     {
       "source": "Vatican News",
-      "title": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\"",
-      "summary": "Leão XIV recebe 350 consagrados, bispos e especialistas reunidos para o segundo Encontro Anual sobre a prevenção dos abusos na Vida Consagrada, promovido pela Pontifícia Comissão para a Tutela dos Menores. O Pontífice dirige-se às vítimas.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-discurso-encontro-prevencao-abusos-vida-consagrada.html",
+      "title": "Funcionários vaticanos: Papa reduz tempo para progressão horizontal por mérito",
+      "summary": "Ao aprovar uma medida do Conselho do Escritório do Trabalho da Sé Apostólica (ULSA), o Papa estabeleceu — por meio de um rescrito — que o reconhecimento por mérito, que inclui aumentos salariais dentro de níveis funcionais específicos,.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/rescrito-secretaria-economia-funcionarios-vaticano-trabalho-ulsa.html",
       "published": "2026-12-11"
     },
     {
       "source": "CNBB",
-      "title": "Dioceses que necessitam apoio para formação de seminaristas e padres podem se inscrever no Comu",
-      "summary": "Aprovado na 50ª Assembleia Geral da CNBB, o projeto surgiu como uma resposta concreta à celebração dos 50 anos do Concílio Vaticano II, sendo desde então reconhecido como uma importante expressão de colegialidade entre os bispos do.",
-      "url": "https://www.cnbb.org.br/dioceses-que-necessitam-apoio-financeiro-para-formacao-de-seminaristas-e-padres-podem-se-inscrever-no-comunhao-e-partilha-da-cnbb/",
+      "title": "Comissão Episcopal para a Liturgia e Edições CNBB lançam livro com melodias para o canto da pre",
+      "summary": "A publicação oferece às comunidades eclesiais um subsídio para favorecer a participação ativa da assembleia nas celebrações eucarísticas, valorizando a riqueza da música litúrgica desenvolvida no Brasil e a dimensão dialogal da.",
+      "url": "https://www.cnbb.org.br/comissao-episcopal-para-a-liturgia-e-edicoes-cnbb-lancam-livro-com-melodias-para-o-canto-da-presidencia-da-eucaristia/",
       "published": "2026-12-11"
     },
     {
       "source": "CNBB",
-      "title": "reafirma compromisso com dignidade das mulheres e pede debate público sobre o PL da Misoginia",
-      "summary": "\"Estamos convictos de que o amadurecimento desse debate contribuirá para uma legislação mais precisa, equilibrada e capaz de assegurar a proteção das mulheres em plena harmonia com as garantias constitucionais\", escreveram os bispos em.",
-      "url": "https://www.cnbb.org.br/cnbb-dignidade-mulheres-debate-publico-pl-misoginia/",
+      "title": "No Domingo da Alegria, católicos são convidados a participar da Coleta Nacional para a Evangeli",
+      "summary": "Coleta Nacional para a Evangelização acontece neste fim de semana, 12 e 13 de dezembro, nas missas e celebrações do 3º Domingo do Advento, em todas as paróquias e comunidades do país. Iniciada em 22 de novembro, na Solenidade de Cristo.",
+      "url": "https://www.cnbb.org.br/no-domingo-da-alegria-catolicos-sao-convidados-a-participar-da-coleta-nacional-para-a-evangelizacao-2026/",
       "published": "2026-12-11"
     },
     {
       "source": "ACI Digital",
-      "title": "Bispo venezuelano ordena missas de reparação à profanação de basílica por chavistas",
-      "summary": "As paredes das igrejas foram pintadas com slogans contra o bispo local depois que ele denunciou violações de direitos fundamentais e exigiu eleições livres e transparentes.",
-      "url": "https://www.acidigital.com/noticia/71441/bispo-venezuelano-ordena-missas-de-reparacao-a-profanacao-de-basilica-por-chavistas",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Frei Gilson celebra duas missas em Hartford, nos EUA, na festa de Nossa Senhora de Guadalupe",
-      "summary": "O frei Gilson Azevedo, CMES, celebra duas missas amanhã (12), festa de Nossa Senhora de Guadalupe, na paróquia Nossa Senhora de Fátima, em Hartford, Connecticut, EUA.",
-      "url": "https://www.acidigital.com/noticia/71475/frei-gilson-celebra-duas-missas-em-hartford-nos-eua-na-festa-de-nossa-senhora-de-guadalupe",
+      "title": "Leão XIV diz a juristas ‘para não subordinar a verdade ao consenso’",
+      "summary": "O papa recebeu ontem (10), no Vaticano, membros da União dos Juristas Católicos Italianos (UGCI), que estavam reunidos em Roma.",
+      "url": "https://www.acidigital.com/noticia/71457/leao-xiv-diz-a-juristas-para-nao-subordinar-a-verdade-ao-consenso",
       "published": "2026-12-11"
     },
     {
-      "source": "Gaudium Press",
-      "title": "Especialistas alertam: a inteligência artificial está atrofiando nossos cérebros?",
-      "summary": "Especialistas já descrevem o fenômeno com dois termos em inglês que começam a circular: deskilling (a perda de habilidades que se possuíam e que deixaram de ser exercitadas) e never-skilling (a não aquisição de competências porque a.",
-      "url": "https://gaudiumpress.org/content/especialistas-alertam-a-inteligencia-artificial-esta-atrofiando-nossos-cerebros/",
+      "source": "ACI Digital",
+      "title": "Vencer sem humilhar, perder sem desistir , diz Leão XIV a atletas",
+      "summary": "O papa Leão XIV desafiou atletas esta semana a mostrarem à sociedade que a competição não precisa transformar pessoas em inimigas....",
+      "url": "https://www.acidigital.com/noticia/71473/vencer-sem-humilhar-perder-sem-desistir-diz-leao-xiv-a-atletas",
+      "published": "2026-12-11"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Após uma tentativa de suicídio, ele sonha com as Paralimpíadas.",
+      "summary": "Quando Kristijan Tramte entrar na pista de atletismo hoje, nem a perda de uma perna, um braço e parte do outro, nem os desafios de aprender a usar próteses o impedirão de seguir em frente. O jovem de 24 anos, da região da Alta Carniola,.",
+      "url": "https://pt.aleteia.org/2026/12/11/apos-uma-tentativa-de-suicidio-ele-sonha-com-as-paralimpiadas/",
       "published": "2026-12-11"
     }
   ],
   "closingQuote": {
-    "text": "Não ouvem nem a João nem ao Filho do Homem.",
-    "source": "Mateus 11,16-19"
+    "text": "Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!",
+    "source": "Lucas 1,39-47"
   },
   "liturgyHours": {
-    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
+    "reading": "Como era glorioso ao fazer a volta do santuário, ao sair da casa do Véu! Era como a estrela da manhã no meio da nuvem, como a lua cheia nos dias de festa; como o sol resplandecendo sobre o santuário do Altíssimo, como arco-íris brilhando entre as...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
