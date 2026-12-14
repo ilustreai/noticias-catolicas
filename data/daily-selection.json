@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-13",
-  "editionLabel": "13 de dezembro de 2026",
+  "date": "2026-12-14",
+  "editionLabel": "14 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Domingo III do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Jo 1,6-8.19-28"
+    "rank": "memoria",
+    "season": "Tempo Comum",
+    "celebrationTitle": "São João da Cruz, presbítero e doutor da Igreja",
+    "colorName": "branco",
+    "cssColor": "#FFFFFF",
+    "gospelShort": "Mt 21,23-27"
   },
   "saint": {
-    "feast": "\udfe3 Domingo III do Advento",
-    "name": "Santa Luzia, protetora dos olhos",
-    "description": "Celebração litúrgica do dia: Domingo III do Advento.",
-    "url": "https://santo.cancaonova.com/santo/santa-luzia-protetora-dos-olhos/"
+    "feast": "São João da Cruz\\, presbítero e doutor da Igreja",
+    "name": "São João da Cruz, reformador da espiritualidade carmelitana",
+    "description": "Celebração litúrgica do dia: São João da Cruz, presbítero e doutor da Igreja.",
+    "url": "https://santo.cancaonova.com/santo/sao-joao-da-cruz-reformador-da-espiritualidade-carmelitana/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo João (Jo 1,6-8.19-28)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 21,23-27)",
     "lines": [
-      "Surgiu um homem enviado por Deus; Seu nome era João.",
-      "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele.",
-      "Ele não era a luz, mas veio para dar testemunho da luz.",
-      "Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: Quem és tu? João confessou e não negou.",
-      "Confessou: Eu não sou o Messias.",
-      "Eles perguntaram: Quem és, então?",
-      "&Eacute;s tu Elias? João respondeu: Não sou."
+      "Naquele tempo, Jesus voltou ao Templo.",
+      "Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: Com que autoridade fazes estas coisas?",
+      "Quem te deu tal autoridade? Jesus respondeu-lhes: Também eu vos farei uma pergunta.",
+      "Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas.",
+      "Donde vinha o batismo de João?",
+      "Do céu ou dos homens? Eles refletiam entre si: Se dissermos: Do céu, ele nos dirá: Por que não acreditastes nele? Se dissermos: Dos homens, temos medo do povo, pois todos têm João Batista na conta de profeta.",
+      "Eles então responderam a Jesus: Não sabemos."
     ],
-    "body": "6 Surgiu um homem enviado por Deus; Seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz. 19 Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: \"Quem és tu?\" 20 João confessou e não negou. Confessou: \"Eu não sou o Messias\". 21 Eles perguntaram: \"Quem és, então? &Eacute;s tu Elias?\" João respondeu: \"Não sou\". Eles perguntaram: \"&Eacute;s o Profeta?\" Ele respondeu: \"Não\". 22 Perguntaram então: \"Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?\" 23 João declarou: \"Eu sou a voz que grita no deserto: 'Aplainai o caminho do Senhor'\" &mdash; conforme disse o profeta Isaías. 24 Ora, os que tinham sido enviados pertenciam aos fariseus 25 e perguntaram: \"Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?\" 26 João respondeu: \"Eu batizo com água; mas no meio de vós está aquele que vós não conheceis, 27 e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias\". 28 Isso aconteceu em Betânia além do Jordão, onde João estava batizando. —",
+    "body": "Naquele tempo, 23 Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: \"Com que autoridade fazes estas coisas? Quem te deu tal autoridade?\" 24 Jesus respondeu-lhes: \"Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas. 25 Donde vinha o batismo de João? Do céu ou dos homens?\" Eles refletiam entre si: \"Se dissermos: 'Do céu', ele nos dirá: 'Por que não acreditastes nele?' 26 Se dissermos: 'Dos homens', temos medo do povo, pois todos têm João Batista na conta de profeta\". 27 Eles então responderam a Jesus: \"Não sabemos\". Ao que Jesus também respondeu: \"Eu também não vos direi com que autoridade faço estas coisas\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,67 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Neste domingo, a visita do Papa à Paróquia de Santa Luzia",
-      "summary": "O Papa visita neste domingo, 13 de dezembro, a paróquia do bairro romano “Della Vittoria”, na Circonvallazione Clodia, que já acolheu São João Paulo II em 1987. Em uma região a poucos passos do Vaticano, as atividades da comunidade são.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-diocese-roma-paroquia-santa-luzia.html",
-      "published": "2026-12-13"
+      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
+      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "published": "2026-12-14"
     },
     {
       "source": "Vatican News",
-      "title": "Tagle: “O dom da minha comunhão com os três últimos Sucessores de Pedro”",
-      "summary": "Por ocasião do 25º aniversário de ordenação episcopal do cardeal decano do Colégio Cardinalício e pró-prefeito do Dicastério para a Evangelização, na Seção para a Primeira Evangelização e as Novas Igrejas Particulares, a Agência Fides.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-25-anos-episcopado-relacao-papas.html",
-      "published": "2026-12-13"
+      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
+      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "published": "2026-12-14"
     },
     {
       "source": "CNBB",
-      "title": "Neste final de semana, a Igreja no Brasil se une pelo anuncio da alegria do Evangelho com a",
-      "summary": "Com a doação de cada fiel na Coleta para a Evangelização, é possível manter viva a missão de anunciar o Evangelho em todo o Brasil. Historicamente, a campanha busca conscientizar as comunidades sobre a importância de se autossustentarem.",
-      "url": "https://www.cnbb.org.br/igreja-no-brasil-anuncio-evangelho-coleta-nacional-evangelizacao/",
-      "published": "2026-12-11"
-    },
-    {
-      "source": "CNBB",
-      "title": "No Domingo da Alegria, católicos são convidados a participar da Coleta Nacional para a Evangeli",
-      "summary": "Coleta Nacional para a Evangelização acontece neste fim de semana, 12 e 13 de dezembro, nas missas e celebrações do 3º Domingo do Advento, em todas as paróquias e comunidades do país. Iniciada em 22 de novembro, na Solenidade de Cristo.",
-      "url": "https://www.cnbb.org.br/no-domingo-da-alegria-catolicos-sao-convidados-a-participar-da-coleta-nacional-para-a-evangelizacao-2026/",
-      "published": "2026-12-11"
+      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
+      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
+      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "published": "2026-12-14"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV: A unidade da Igreja é “mais valiosa do que nunca” para um mundo dividido",
-      "summary": "Diante de sacerdotes da Itália na basílica de São Pedro, no Vaticano, Leão XIV fez um apelo por uma renovação do zelo missionário, pelo fortalecimento da fraternidade sacerdotal e pelo enfrentamento da secularização sem medo.",
-      "url": "https://www.acidigital.com/noticia/71485/leao-xiv-a-unidade-da-igreja-e-mais-valiosa-do-que-nunca-para-um-mundo-dividido",
-      "published": "2026-12-12"
+      "title": "Igreja no Brasil se prepara para o mês vocacional com intensa programação",
+      "summary": "Dioceses de todo o Brasil organizam eventos e campanhas para o mês vocacional de agosto, incentivando jovens a discernirem sua vocação.",
+      "url": "https://www.acidigital.com/noticia/58573/licoes-de-santa-ana-e-sao-joaquim-para-casais-que-enfrentam-a-infertilidade",
+      "published": "2026-12-14"
     },
     {
       "source": "ACI Digital",
-      "title": "Nossa Senhora de Guadalupe apareceu na Venezuela",
-      "summary": "O México e a Venezuela têm uma graça do Céu. Deus quis que Sua Santíssima Mãe aparecesse em ambos os países. Mas há um vínculo mais profundo, desconhecido para muitos, que une a história da fé mariana de ambas as nações: Nossa Senhora de.",
-      "url": "https://www.acidigital.com/noticia/60457/nossa-senhora-de-guadalupe-apareceu-na-venezuela",
-      "published": "2026-12-12"
+      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
+      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
+      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "published": "2026-12-14"
+    },
+    {
+      "source": "Shalom",
+      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
+      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
+      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
+      "published": "2026-12-14"
+    },
+    {
+      "source": "Shalom",
+      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
+      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
+      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
+      "published": "2026-12-14"
     },
     {
       "source": "Aleteia",
-      "title": "Sete invocações para o Natal",
-      "summary": "Quando chega o dia 17 de dezembro, o calendário muda de passo e a gente entra na semana mais estreita antes do Natal, aquele trecho final de espera em que a Igreja lembra a expectativa da Virgem Maria — celebrada também como Nossa Senhora.",
-      "url": "https://pt.aleteia.org/2026/12/11/sete-invocacoes-para-o-natal/",
-      "published": "2026-12-11"
+      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
+      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
+      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "published": "2026-12-14"
     }
   ],
   "closingQuote": {
-    "text": "No meio de vós está aquele que vós não conheceis.",
-    "source": "João 1,6-8.19-28"
+    "text": "Donde vinha o batismo de João?",
+    "source": "Mateus 21,23-27"
   },
   "liturgyHours": {
-    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
+    "reading": "Aprendi a Sabedoria sem maldade e reparto-a sem inveja; não escondo a sua riqueza. É um tesouro inesgotável para os homens; os que a adquirem atraem a amizade de Deus, porque recomendados pelos dons da instrução.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
