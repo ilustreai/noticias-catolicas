@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-14",
-  "editionLabel": "14 de dezembro de 2026",
+  "date": "2026-12-15",
+  "editionLabel": "15 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
-    "season": "Tempo Comum",
-    "celebrationTitle": "São João da Cruz, presbítero e doutor da Igreja",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Mt 21,23-27"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Terça-Feira da Semana III do Advento",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Mt 21,28-32"
   },
   "saint": {
-    "feast": "São João da Cruz\\, presbítero e doutor da Igreja",
-    "name": "São João da Cruz, reformador da espiritualidade carmelitana",
-    "description": "Celebração litúrgica do dia: São João da Cruz, presbítero e doutor da Igreja.",
-    "url": "https://santo.cancaonova.com/santo/sao-joao-da-cruz-reformador-da-espiritualidade-carmelitana/"
+    "feast": "\udfe3 Terça-Feira da Semana III do Advento",
+    "name": "São Valeriano, o bispo idoso",
+    "description": "Celebração litúrgica do dia: Terça-Feira da Semana III do Advento.",
+    "url": "https://santo.cancaonova.com/santo/sao-valeriano-o-bispo-idoso/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 21,23-27)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 21,28-32)",
     "lines": [
-      "Naquele tempo, Jesus voltou ao Templo.",
-      "Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: Com que autoridade fazes estas coisas?",
-      "Quem te deu tal autoridade? Jesus respondeu-lhes: Também eu vos farei uma pergunta.",
-      "Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas.",
-      "Donde vinha o batismo de João?",
-      "Do céu ou dos homens? Eles refletiam entre si: Se dissermos: Do céu, ele nos dirá: Por que não acreditastes nele? Se dissermos: Dos homens, temos medo do povo, pois todos têm João Batista na conta de profeta.",
-      "Eles então responderam a Jesus: Não sabemos."
+      "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo: Que vos parece?",
+      "Dirigindo-se ao primeiro, ele disse: Filho, vai trabalhar hoje na vinha! O filho respondeu: Não quero.",
+      "Mas depois mudou de opinião e foi.",
+      "O pai dirigiu-se ao outro filho e disse a mesma coisa.",
+      "Este respondeu: `Sim, senhor, eu vou.",
+      "Qual dos dois fez a vontade do pai? Os sumos sacerdotes e os anciãos do povo responderam: O primeiro.",
+      "Então Jesus lhes disse: Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus."
     ],
-    "body": "Naquele tempo, 23 Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: \"Com que autoridade fazes estas coisas? Quem te deu tal autoridade?\" 24 Jesus respondeu-lhes: \"Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas. 25 Donde vinha o batismo de João? Do céu ou dos homens?\" Eles refletiam entre si: \"Se dissermos: 'Do céu', ele nos dirá: 'Por que não acreditastes nele?' 26 Se dissermos: 'Dos homens', temos medo do povo, pois todos têm João Batista na conta de profeta\". 27 Eles então responderam a Jesus: \"Não sabemos\". Ao que Jesus também respondeu: \"Eu também não vos direi com que autoridade faço estas coisas\". —",
+    "body": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo: 28 \"Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: 'Filho, vai trabalhar hoje na vinha!' 29 O filho respondeu: 'Não quero'. Mas depois mudou de opinião e foi. 30 O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: `Sim, senhor, eu vou'. Mas não foi. 31 Qual dos dois fez a vontade do pai?' Os sumos sacerdotes e os anciãos do povo responderam: \"O primeiro\". Então Jesus lhes disse: \"Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus. 32 Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,57 +39,57 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Igreja angolana em júbilo com a nomeação de Dom Imbamba ao Colégio Cardinalício",
-      "summary": "A Igreja Católica em Angola manifesta satisfação com o anúncio do Papa Leão XIV de incluir o arcebispo de Saurimo, Dom José Manuel Imbamba, entre os sete novos cardeais da Igreja Católica. O prelado, que também preside à Conferência.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/angola-dom-imbamba-anuncio-cardeal-consistorio-reacao-igreja.html",
+      "title": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
+      "summary": "Ao receber em audiência os participantes do encontro \"Artesãos e mestres culturais do silêncio\", promovido pelo Dicastério para a Cultura e a Educação, Leão XIV destacou o valor do silêncio no mundo atual: \"O silêncio pode neutralizar a.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html",
       "published": "2026-12-14"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV: viver o silêncio como um espaço para ouvir o canto de paz que o Natal anuncia",
-      "summary": "Em sua saudação ao final do Concerto de Natal na Sala Paulo VI, o Papa enfatizou que a \"quietude do coração\", \"capaz de esperar e escutar, é certamente um recurso a ser redescoberto e preservado\". Ele também lembrou que São João da Cruz,.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-natal-vaticano-silencio-canto-paz.html",
+      "title": "Leão XIV ao clero: não gastar energia apenas para conservar estruturas",
+      "summary": "Discurso ao clero italiano retoma um desafio que o Documento de Aparecida já apontava há quase 20 anos: abandonar estruturas ultrapassadas, que já não favorecem a transmissão da fé Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-ao-clero-nao-gastar-energia-apenas-para-conservar.html",
       "published": "2026-12-14"
     },
     {
       "source": "CNBB",
-      "title": "envia “Nota de Pesar” pelo falecimento do cacique Raoni Metuktire",
-      "summary": "O cacique atuou em defesa da Amazônia e pela demarcação de terras indígenas no paí. Liderança indígena importante do Brasil e no mundo, Raoni foi ouvido por diversos presidentes da República. A Conferência Nacional dos Bispos do Brasil.",
-      "url": "https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/",
+      "title": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro de 2027",
+      "summary": "O Papa Leão XIV anunciou neste domingo, 13 de dezembro, após a oração do Angelus, que criará sete novos cardeais no próximo dia 22 de fevereiro, primeiro dia do Consistório já convocado. A decisão ampliará o Colégio Cardinalício com novos.",
+      "url": "https://www.cnbb.org.br/leao-xiv-anuncia-a-criacao-de-sete-novos-cardeais-em-22-de-fevereiro/",
       "published": "2026-12-14"
     },
     {
       "source": "CNBB",
-      "title": "“Tire as sandálias dos pés, pois o lugar em que estas é terra sagrada (Ex 3,5)",
-      "summary": "Dom Carlos José de Oliveira Bispo da Diocese de Limeira (SP) Irmãos e irmãs, já querido povo da Diocese de Limeira! Neste tempo favorável, no qual aguardamos a vinda do Salvador, O Menino Deus, o Verbo Encarnado, eu, apenas um indigno.",
-      "url": "https://www.cnbb.org.br/dom-carlos-jose-tire-as-sandalias-dos-pes-pois-o-lugar-em-que-estas-e-terra-sagrada/",
+      "title": "A Coleta para a Evangelização e o compromisso social, comunitário e missionário da Igreja",
+      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) A realização da Coleta Nacional da Campanha para a Evangelização no Domingo Gaudete abre uma oportunidade preciosa para olhar além das paredes do templo e compreender o alcance concreto.",
+      "url": "https://www.cnbb.org.br/dom-anuar-coleta-para-a-evangelizacao-compromisso-social-comunitario-missionario-igreja/",
       "published": "2026-12-14"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV: A unidade da Igreja é “mais valiosa do que nunca” para um mundo dividido",
-      "summary": "Diante de sacerdotes da Itália na basílica de São Pedro, no Vaticano, Leão XIV fez um apelo por uma renovação do zelo missionário, pelo fortalecimento da fraternidade sacerdotal e pelo enfrentamento da secularização sem medo.",
-      "url": "https://www.acidigital.com/noticia/71485/leao-xiv-a-unidade-da-igreja-e-mais-valiosa-do-que-nunca-para-um-mundo-dividido",
-      "published": "2026-12-12"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Causa de beatificação do defensor da vida Carlo Casini é aberta em Roma",
-      "summary": "A diocese de Roma abriu formalmente o processo de beatificação de Carlo Casini, veterano líder pró-vida italiano, jurista e leigo que dedicou sua vida à defesa dos nascituros e à promoção de uma cultura de vida. O cardeal Baldassare Reina, vigário-geral de Roma, chefiou a sessão de abertura do inquérito diocesano sobre a vida, as virtudes heroicas e a reputação de santidade do servo de Deus Carlo Casini....",
-      "url": "https://www.acidigital.com/noticia/71511/causa-de-beatificacao-do-defensor-da-vida-carlo-casini-e-aberta-em-roma",
+      "title": "Leão XIV ordena visita apostólica a diocese dos EUA próxima ao Caminho Neocatecumenal",
+      "summary": "A diocese, no Novo México, tem enfrentado \"situações desafiadoras\", como uma crise financeira, disse seu bispo esta semana.",
+      "url": "https://www.acidigital.com/noticia/71507/leao-xiv-ordena-visita-apostolica-a-diocese-dos-eua-proxima-ao-caminho-neocatecumenal",
       "published": "2026-12-14"
     },
     {
       "source": "Aleteia",
-      "title": "Videogames: um guia para um jogo seguro",
-      "summary": "Vamos falar sobre os aparelhos da Nitendo como referência, mas diversos aparelhos têm elementos semelhantes de segurança e cabe aos consumidores usá-los da melhor maneira. Os consoles da Nintendo costumam ser os primeiros que as crianças.",
-      "url": "https://pt.aleteia.org/2026/12/14/videogames-um-guia-para-um-jogo-seguro/",
+      "title": "Angelus: Com a aproximação do Natal, Leão XIV pede maior proximidade “com os necessitados”",
+      "summary": "A época festiva não está isenta de dificuldades”, lamentou o pontífice peruano-americano, convidando a todos a “se aproximarem ainda mais dos necessitados”. Na Praça de São Pedro, uma grande delegação da associação agrícola italiana.",
+      "url": "https://pt.aleteia.org/2026/12/14/angelus-com-a-aproximacao-do-natal-leao-xiv-pede-maior-proximidade-com-os-necessitados/",
+      "published": "2026-12-14"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Cinco ideias para dar um toque especial ao seu Amigo Secreto",
+      "summary": "Encontrar o presente perfeito para a pessoa cujo nome foi sorteado, um presente que a surpreenda e que caiba no orçamento, nem sempre é fácil. Com a aproximação do Natal , o Amigo Secreto , a brincadeira em que se sorteia o nome de um.",
+      "url": "https://pt.aleteia.org/2026/12/14/cinco-ideias-para-dar-um-toque-especial-ao-seu-amigo-secreto/",
       "published": "2026-12-14"
     }
   ],
   "closingQuote": {
-    "text": "Donde vinha o batismo de João?",
-    "source": "Mateus 21,23-27"
+    "text": "João veio, e os pecadores creram nele.",
+    "source": "Mateus 21,28-32"
   },
   "liturgyHours": {
     "reading": "O cetro não será tirado de Judá, nem o bastão de comando dentre seus pés, até que venha Aquele a quem pertencem, e a quem obedecerão os povos.",
