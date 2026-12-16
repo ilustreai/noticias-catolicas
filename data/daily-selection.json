@@ -1,33 +1,29 @@
 {
-  "date": "2026-12-15",
-  "editionLabel": "15 de dezembro de 2026",
+  "date": "2026-12-16",
+  "editionLabel": "16 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
     "season": "Advento",
-    "celebrationTitle": "Terça-Feira da Semana III do Advento",
+    "celebrationTitle": "Quarta-Feira da Semana III do Advento",
     "colorName": "roxo",
     "cssColor": "#7B2D26",
-    "gospelShort": "Mt 21,28-32"
+    "gospelShort": "Lc 7,19-23"
   },
   "saint": {
-    "feast": "\udfe3 Terça-Feira da Semana III do Advento",
-    "name": "São Valeriano, o bispo idoso",
-    "description": "Celebração litúrgica do dia: Terça-Feira da Semana III do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-valeriano-o-bispo-idoso/"
+    "feast": "\udfe3 Quarta-Feira da Semana III do Advento",
+    "name": "Santa Adelaide, amiga do Santo Odilo",
+    "description": "Celebração litúrgica do dia: Quarta-Feira da Semana III do Advento.",
+    "url": "https://santo.cancaonova.com/santo/santa-adelaide-amiga-santo-odilo/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 21,28-32)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 7,19-23)",
     "lines": [
-      "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo: Que vos parece?",
-      "Dirigindo-se ao primeiro, ele disse: Filho, vai trabalhar hoje na vinha! O filho respondeu: Não quero.",
-      "Mas depois mudou de opinião e foi.",
-      "O pai dirigiu-se ao outro filho e disse a mesma coisa.",
-      "Este respondeu: `Sim, senhor, eu vou.",
-      "Qual dos dois fez a vontade do pai? Os sumos sacerdotes e os anciãos do povo responderam: O primeiro.",
-      "Então Jesus lhes disse: Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus."
+      "Naquele tempo, João convocou dois de seus discípulos, e mandou-os perguntar ao Senhor: &Eacute;s tu aquele que há de vir, ou devemos esperar outro? Eles foram ter com Jesus, e disseram: João Batista nos mandou a ti para perguntar: &Eacute;s tu aquele que há de vir, ou devemos esperar outro?  Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista.",
+      "Então, Jesus lhes respondeu: Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres.",
+      "E feliz é aquele que não se escandaliza por causa de mim! —"
     ],
-    "body": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo: 28 \"Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: 'Filho, vai trabalhar hoje na vinha!' 29 O filho respondeu: 'Não quero'. Mas depois mudou de opinião e foi. 30 O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: `Sim, senhor, eu vou'. Mas não foi. 31 Qual dos dois fez a vontade do pai?' Os sumos sacerdotes e os anciãos do povo responderam: \"O primeiro\". Então Jesus lhes disse: \"Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus. 32 Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele\". —",
+    "body": "Naquele tempo, João convocou dois de seus discípulos, 19 e mandou-os perguntar ao Senhor: \"&Eacute;s tu aquele que há de vir, ou devemos esperar outro?\" 20 Eles foram ter com Jesus, e disseram: \"João Batista nos mandou a ti para perguntar: '&Eacute;s tu aquele que há de vir, ou devemos esperar outro?' '' 21 Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista. 22 Então, Jesus lhes respondeu: \"Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres. 23 E feliz é aquele que não se escandaliza por causa de mim!\" —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,57 +35,57 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
-      "summary": "Ao receber em audiência os participantes do encontro \"Artesãos e mestres culturais do silêncio\", promovido pelo Dicastério para a Cultura e a Educação, Leão XIV destacou o valor do silêncio no mundo atual: \"O silêncio pode neutralizar a.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html",
-      "published": "2026-12-14"
+      "title": "Líbano: núncio Borgia anuncia ajuda do Papa a famílias do sul do país",
+      "summary": "O arcebispo Paolo Borgia, por ocasião do recital natalino dos alunos da escola dos Sagrados Corações, em Maarjayoun, anunciou novas ajudas de Leão XIV aos habitantes do sul do país. Em entrevista à mídia vaticana, fez um apelo para que o.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/libano-nuncio-borgia-papa-leao-guerra-israel-beirute-paz.html",
+      "published": "2026-12-15"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV entregará Prêmio Ratzinger ao teólogo John Cavadini",
-      "summary": "O teólogo estadunidense John C. Cavadini receberá o reconhecimento por seus estudos sobre os Padres da Igreja e Santo Agostinho. A entrega será realizada pelo Papa Leão XIV, no próximo sábado, no Vaticano. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/premio-ratzinger-2026-leao-xiv-teologo-john-cavadini.html",
+      "title": "Dia Mundial da Paz: a cooperação como antídoto contra a lógica da dominação",
+      "summary": "Foi apresentada na Sala de Imprensa da Santa Sé a mensagem do Papa Leão XIV para o 60º Dia Mundial da Paz que será celebrado em 1º de janeiro de 2027. Irmã Smerilli: o progresso nunca deve ocorrer às custas da humanidade. Kirchschlaeger:.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coletiva-imprensa-apresentacao-mensagem-dia-mundial-paz.html",
       "published": "2026-12-15"
     },
     {
       "source": "CNBB",
-      "title": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro de 2027",
-      "summary": "O Papa Leão XIV anunciou neste domingo, 13 de dezembro, após a oração do Angelus, que criará sete novos cardeais no próximo dia 22 de fevereiro, primeiro dia do Consistório já convocado. A decisão ampliará o Colégio Cardinalício com novos.",
-      "url": "https://www.cnbb.org.br/leao-xiv-anuncia-a-criacao-de-sete-novos-cardeais-em-22-de-fevereiro/",
-      "published": "2026-12-14"
-    },
-    {
-      "source": "CNBB",
-      "title": "envia “Nota de Pesar” pelo falecimento do cacique Raoni Metuktire",
-      "summary": "O cacique atuou em defesa da Amazônia e pela demarcação de terras indígenas no paí. Liderança indígena importante do Brasil e no mundo, Raoni foi ouvido por diversos presidentes da República. A Conferência Nacional dos Bispos do Brasil.",
-      "url": "https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/",
+      "title": "A Coleta para a Evangelização e o compromisso social, comunitário e missionário da Igreja",
+      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) A realização da Coleta Nacional da Campanha para a Evangelização no Domingo Gaudete abre uma oportunidade preciosa para olhar além das paredes do templo e compreender o alcance concreto.",
+      "url": "https://www.cnbb.org.br/dom-anuar-coleta-para-a-evangelizacao-compromisso-social-comunitario-missionario-igreja/",
       "published": "2026-12-14"
     },
     {
       "source": "ACI Digital",
-      "title": "Arquidiocese de Olinda e Recife terá cocatedral no bairro do Espinheiro",
-      "summary": "A Igreja do Santíssimo Coração Eucarístico de Jesus, no bairro do Espinheiro, em Recife (PE), será elevada à cocatedral de Olinda e Recife na quinta-feira (17), às 19h30 durante uma missa celebrada pelo arcebispo de Olinda e Recife, dom.",
-      "url": "https://www.acidigital.com/noticia/71525/arquidiocese-de-olinda-e-recife-tera-cocatedral-no-bairro-do-espinheiro",
-      "published": "2026-12-15"
+      "title": "As sete antífonas de Advento que são rezadas na semana antes do Natal",
+      "summary": "Nos dias que antecedem o Natal, na oração das vésperas, rezadas nas tardes, a Igreja reza as Grandes Antífonas do Ó, por começarem todas com essa expresão.",
+      "url": "https://www.acidigital.com/noticia/50659/as-sete-antifonas-de-advento-que-sao-rezadas-na-semana-antes-do-natal",
+      "published": "2026-12-16"
     },
     {
       "source": "ACI Digital",
-      "title": "Bispo de Mogi das Cruzes envia mensagem de Natal aos detentos",
-      "summary": "O bispo de Mogi das Cruzes (SP), dom Pedro Luiz Stringhini, enviou uma mensagem de Natal aos detentos dos Centros de Detenção Provisória (CDPs) de Mogi das Cruzes e Suzano (SP).",
-      "url": "https://www.acidigital.com/noticia/71531/bispo-de-mogi-das-cruzes-envia-mensagem-de-natal-aos-detentos",
+      "title": "Republicanos pedem que Trump confronte presidente da Nigéria no G20 sobre perseguição a cristão",
+      "summary": "Trump não comentou o recente massacre de cerca de 130 nigerianos em comunidades cristãs, embora o presidente da Nigéria tenha agradecido o apoio dos EUA na luta contra o terrorismo na África.",
+      "url": "https://www.acidigital.com/noticia/71523/republicanos-pedem-que-trump-confronte-presidente-da-nigeria-no-g20-sobre-perseguicao-a-cristaos",
       "published": "2026-12-15"
     },
     {
-      "source": "Gaudium Press",
-      "title": "Símbolos religiosos não podem ser tratados como se fossem radioativos",
-      "summary": "A Suprema Corte mantém em vigor os cartazes com os Dez Mandamentos nas escolas públicas da Louisiana e do Texas. Os autores da ação insistem que elas impõem uma fé aos alunos. Suprema Corte dos EUA Foto: Wikipedia Redação ( 15/12/2026.",
-      "url": "https://gaudiumpress.org/content/simbolos-religiosos-nao-podem-ser-tratados-como-se-fossem-radioativos/",
+      "source": "Aleteia",
+      "title": "Cinco ideias para dar um toque especial ao seu Amigo Secreto",
+      "summary": "Encontrar o presente perfeito para a pessoa cujo nome foi sorteado, um presente que a surpreenda e que caiba no orçamento, nem sempre é fácil. Com a aproximação do Natal , o Amigo Secreto , a brincadeira em que se sorteia o nome de um.",
+      "url": "https://pt.aleteia.org/2026/12/14/cinco-ideias-para-dar-um-toque-especial-ao-seu-amigo-secreto/",
+      "published": "2026-12-14"
+    },
+    {
+      "source": "Aleteia",
+      "title": "A pergunta de Jonathan Roumie que poderia mudar o seu Natal",
+      "summary": "Jonathan Roumie, o intérprete de Jesus em The Chosen, lançou um desafio incomum neste 8 de dezembro, no Instagram, para o Advento. E se este Natal fosse o último? A pergunta pode parecer brutal e bem distante das preocupações do Advento,.",
+      "url": "https://pt.aleteia.org/2026/12/15/a-pergunta-de-jonathan-roumie-que-poderia-mudar-o-seu-natal/",
       "published": "2026-12-15"
     }
   ],
   "closingQuote": {
-    "text": "João veio, e os pecadores creram nele.",
-    "source": "Mateus 21,28-32"
+    "text": "Ide contar a João o que vistes e ouvistes.",
+    "source": "Lucas 7,19-23"
   },
   "liturgyHours": {
     "reading": "Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel; ele se alimentará de manteiga e de mel até quando aprender a fugir do mal e a procurar o bem.",
