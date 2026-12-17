@@ -1,29 +1,33 @@
 {
-  "date": "2026-12-16",
-  "editionLabel": "16 de dezembro de 2026",
+  "date": "2026-12-17",
+  "editionLabel": "17 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Quarta-Feira da Semana III do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Lc 7,19-23"
+    "season": "Tempo Comum",
+    "celebrationTitle": "17 de dezembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Mt 1,1-17"
   },
   "saint": {
-    "feast": "\udfe3 Quarta-Feira da Semana III do Advento",
-    "name": "Santa Adelaide, amiga do Santo Odilo",
-    "description": "Celebração litúrgica do dia: Quarta-Feira da Semana III do Advento.",
-    "url": "https://santo.cancaonova.com/santo/santa-adelaide-amiga-santo-odilo/"
+    "feast": "\udfe3 Féria do Advento (Dezembro 17)",
+    "name": "São José Manyanet, devoto da Sagrada Família",
+    "description": "Celebração litúrgica do dia: 17 de dezembro de 2026 - Tempo Comum.",
+    "url": "https://santo.cancaonova.com/santo/sao-jose-manyanet-devoto-da-sagrada-familia/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 7,19-23)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 1,1-17)",
     "lines": [
-      "Naquele tempo, João convocou dois de seus discípulos, e mandou-os perguntar ao Senhor: &Eacute;s tu aquele que há de vir, ou devemos esperar outro? Eles foram ter com Jesus, e disseram: João Batista nos mandou a ti para perguntar: &Eacute;s tu aquele que há de vir, ou devemos esperar outro?  Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista.",
-      "Então, Jesus lhes respondeu: Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres.",
-      "E feliz é aquele que não se escandaliza por causa de mim! —"
+      "Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão.",
+      "Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos.",
+      "Judá gerou Farés e Zara, cuja mãe era Tamar.",
+      "Farés gerou Esrom; Esrom gerou Aram; Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; Salmon gerou Booz, cuja mãe era Raab.",
+      "Booz gerou Obed, cuja mãe era Rute.",
+      "Davi gerou Salomão, daquela que tinha sido a mulher de Urias.",
+      "Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias."
     ],
-    "body": "Naquele tempo, João convocou dois de seus discípulos, 19 e mandou-os perguntar ao Senhor: \"&Eacute;s tu aquele que há de vir, ou devemos esperar outro?\" 20 Eles foram ter com Jesus, e disseram: \"João Batista nos mandou a ti para perguntar: '&Eacute;s tu aquele que há de vir, ou devemos esperar outro?' '' 21 Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista. 22 Então, Jesus lhes respondeu: \"Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres. 23 E feliz é aquele que não se escandaliza por causa de mim!\" —",
+    "body": "1 Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão. 2 Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos. 3 Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram; 4 Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; 5 Salmon gerou Booz, cuja mãe era Raab. Booz gerou Obed, cuja mãe era Rute. Obed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias. 7 Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; 8 Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; 9 Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; 10 Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias. 11 Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia. 12 Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; 13 Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor; 14 Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud; 15 Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó. 16 Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo. 17 Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -35,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: redescobrir o Oriente cristão e rezar pela unidade",
-      "summary": "Na Audiência Geral, Leão XIV prosseguiu com sua série de catequeses sobre os documentos do Concílio Vaticano II, concentrando-se no Decreto Orientalium Ecclesiarum, descrevendo as tradições desenvolvidas no Oriente. Um passo significativo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
+      "title": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
+      "summary": "Em diálogo com Isaac Herzog, o Papa manifestou preocupação com a emergência humanitária na Faixa de Gaza e as repetidas violências contra a população civil na Cisjordânia. Pontífice também destacou a importância das comunidades cristãs na.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
       "published": "2026-12-16"
     },
     {
       "source": "Vatican News",
-      "title": "Dia Mundial da Paz: a cooperação como antídoto contra a lógica da dominação",
-      "summary": "Foi apresentada na Sala de Imprensa da Santa Sé a mensagem do Papa Leão XIV para o 60º Dia Mundial da Paz que será celebrado em 1º de janeiro de 2027. Irmã Smerilli: o progresso nunca deve ocorrer às custas da humanidade. Kirchschlaeger:.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coletiva-imprensa-apresentacao-mensagem-dia-mundial-paz.html",
-      "published": "2026-12-15"
+      "title": "A proximidade do Papa com as populações afetadas pelo terremoto na China",
+      "summary": "Na audiência geral desta quarta-feira na Sala Paulo VI, Leão XIV dirigiu seu pensamento àqueles que perderam a vida no terremoto ocorrido no último dia 14 de dezembro nas províncias de Gansu e Ningxia, que causou mais de 60 vítimas Leia.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-terremoto-china-proximidade-solidariedade.html",
+      "published": "2026-12-16"
     },
     {
       "source": "CNBB",
-      "title": "reafirma posição contrária à redução da maioridade penal diante do avanço da proposta na Câmara",
-      "summary": "Ao longo dos anos, a CNBB tem se manifestado contrariamente à redução da maioridade penal, por meio de notas, mensagens, pronunciamentos e cartas dirigidas aos parlamentares brasileiros. A posição do episcopado brasileiro está.",
-      "url": "https://www.cnbb.org.br/cnbb-reafirma-posicao-contraria-a-reducao-da-maioridade-penal-diante-do-avanco-da-proposta-na-camara/",
+      "title": "E o presente do natal? ganha destaque na Igreja",
+      "summary": "Dom Leomar Antônio Brustolin Arcebispo de Santa Maria (RS) Quanto estamos dispostos a gastar com presentes de Natal? E quanto estamos dispostos a oferecer de nós mesmos? A proximidade do Natal movimenta o comércio, multiplica as compras e.",
+      "url": "https://www.cnbb.org.br/e-o-presente-do-natal/",
       "published": "2026-12-16"
     },
     {
       "source": "ACI Digital",
-      "title": "CNBB propõe ‘compromissos concretos’ contra tráfico de meninas para fins de exploração sexual",
-      "summary": "A Comissão Episcopal Especial para o Enfrentamento ao Tráfico Humano da Conferência Nacional dos Bispos do Brasil (CNBB) publicou um “chamado à responsabilidade coletiva diante do tráfico de meninas para fins de violência e exploração.",
-      "url": "https://www.acidigital.com/noticia/71543/cnbb-propoe-compromissos-concretos-contra-trafico-de-meninas-para-fins-de-exploracao-sexual",
-      "published": "2026-12-16"
+      "title": "Antífonas de Nossa Senhora do Ó são caminho espiritual para preparar boa confissão, diz liturgi",
+      "summary": "Quem reza a liturgia das horas entoa hoje, na oração das vésperas, a antífona: “Ó Sabedoria, que saístes da boca do Altíssimo, e atingis até os confins de todo o universo e com força e suavidade governais o mundo inteiro: Oh, vinde.",
+      "url": "https://www.acidigital.com/noticia/71559/antifonas-de-nossa-senhora-do-o-sao-caminho-espiritual-para-preparar-boa-confissao-diz",
+      "published": "2026-12-17"
     },
     {
       "source": "ACI Digital",
-      "title": "Tradição hindu inspira presépio em exposição no Vaticano",
-      "summary": "Os rostos e as vestimentas de Jesus, Maria e José são retratados na tradição do Kathakali, modo clássico de dança-drama de Kerala, Índia.",
-      "url": "https://www.acidigital.com/noticia/71545/tradicao-hindu-inspira-presepio-em-exposicao-no-vaticano",
-      "published": "2026-12-16"
+      "title": "é celebrado são Lázaro, o amigo que Jesus ressuscitou",
+      "summary": "Hoje (17) é celebrada a festa de são Lázaro, irmão de Marta e Maria, a quem o Senhor ressuscitou depois de quatro dias de falecido. Etimologicamente, seu nome significa “Deus ajuda”. Ele teve a graça de ser o protagonista de um dos.",
+      "url": "https://www.acidigital.com/noticia/71557/sao-lazaro-o-amigo-que-jesus-ressuscitou",
+      "published": "2026-12-17"
     },
     {
-      "source": "Aleteia",
-      "title": "A armadilha na palma da mão: Saiba o que é ludopatia",
-      "summary": "A cena se repete longe dos holofotes, no silêncio de um quarto ou na intimidade de uma sala de estar, onde o celular deixa de ser apenas um instrumento de comunicação e passa a funcionar como uma porta aberta para o prejuízo. O que muitas.",
-      "url": "https://pt.aleteia.org/2026/12/16/a-armadilha-na-palma-da-mao-saiba-o-que-e-ludopatia/",
-      "published": "2026-12-16"
+      "source": "Shalom",
+      "title": "Como os santos católicos viviam o Natal e o que podemos aprender com eles?",
+      "summary": "O Natal sempre ocupou um lugar especial na espiritualidade dos santos. Para além das celebrações e tradições, a solenidade do nascimento de Jesus era uma oportunidade de contemplar o mistério de Deus que se faz pequeno, pobre e próximo da.",
+      "url": "https://comshalom.org/como-os-santos-catolicos-viviam-o-natal-e-o-que-podemos-aprender-com-eles/",
+      "published": "2026-12-15"
     },
     {
-      "source": "Gaudium Press",
-      "title": "De oncologista à religiosa: a história de Adriana Fernández do Nascimento",
-      "summary": "Adriana Fernández, médica especialista em oncologia, abandonou uma brilhante carreira hospitalar para abraçar uma vida contemplativa como religiosa clarissa em Valência, Espanha. Redação ( 15/12/2026 11:46 , Gaudium Press ) Aos 43 anos,.",
-      "url": "https://gaudiumpress.org/content/de-oncologista-a-religiosa-a-historia-de-adriana-fernandez-do-nascimento/",
+      "source": "Shalom",
+      "title": "Novena de Natal: reze com a Comunidade Católica Shalom e prepare o coração para a chegada de",
+      "summary": "A novena oficial da Comunidade integra o roteiro espiritual “Vinde amar o Amor” e também pode ser acompanhada por meio do programa Paz a Vós.",
+      "url": "https://comshalom.org/novena-de-natal-2026-shalom-paz-a-vos-vinde-amar-o-amor/",
       "published": "2026-12-16"
     }
   ],
   "closingQuote": {
-    "text": "Ide contar a João o que vistes e ouvistes.",
-    "source": "Lucas 7,19-23"
+    "text": "Genealogia de Jesus Cristo, filho de Davi.",
+    "source": "Mateus 1,1-17"
   },
   "liturgyHours": {
-    "reading": "Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel; ele se alimentará de manteiga e de mel até quando aprender a fugir do mal e a procurar o bem.",
+    "reading": "Nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor; sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; no temor...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
