@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Tempo Comum",
-    "celebrationTitle": "17 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "season": "Advento",
+    "celebrationTitle": "Féria do Advento (Dezembro 17)",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
     "gospelShort": "Mt 1,1-17"
   },
   "saint": {
     "feast": "\udfe3 Féria do Advento (Dezembro 17)",
     "name": "São José Manyanet, devoto da Sagrada Família",
-    "description": "Celebração litúrgica do dia: 17 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 17).",
     "url": "https://santo.cancaonova.com/santo/sao-jose-manyanet-devoto-da-sagrada-familia/"
   },
   "gospel": {
@@ -39,52 +39,52 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
-      "summary": "Em diálogo com Isaac Herzog, o Papa manifestou preocupação com a emergência humanitária na Faixa de Gaza e as repetidas violências contra a população civil na Cisjordânia. Pontífice também destacou a importância das comunidades cristãs na.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
+      "title": "Leão XIV: redescobrir o Oriente cristão e rezar pela unidade",
+      "summary": "Na Audiência Geral, Leão XIV prosseguiu com sua série de catequeses sobre os documentos do Concílio Vaticano II, concentrando-se no Decreto Orientalium Ecclesiarum, descrevendo as tradições desenvolvidas no Oriente. Um passo significativo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
       "published": "2026-12-16"
     },
     {
       "source": "Vatican News",
-      "title": "A proximidade do Papa com as populações afetadas pelo terremoto na China",
-      "summary": "Na audiência geral desta quarta-feira na Sala Paulo VI, Leão XIV dirigiu seu pensamento àqueles que perderam a vida no terremoto ocorrido no último dia 14 de dezembro nas províncias de Gansu e Ningxia, que causou mais de 60 vítimas Leia.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-terremoto-china-proximidade-solidariedade.html",
-      "published": "2026-12-16"
+      "title": "Papa sobre dependências: fragilidade se transformou em lucro. Reprimir não basta",
+      "summary": "Leão XIV advertiu para a profunda desumanização que as dependências provocam, com o agravante de transformar a fragilidade das pessoas em fonte de lucro. \"Ninguém se salva sozinho; renascemos quando estamos juntos, caminhando lado a lado,.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html",
+      "published": "2026-12-17"
     },
     {
       "source": "CNBB",
-      "title": "E o presente do natal? ganha destaque na Igreja",
-      "summary": "Dom Leomar Antônio Brustolin Arcebispo de Santa Maria (RS) Quanto estamos dispostos a gastar com presentes de Natal? E quanto estamos dispostos a oferecer de nós mesmos? A proximidade do Natal movimenta o comércio, multiplica as compras e.",
-      "url": "https://www.cnbb.org.br/e-o-presente-do-natal/",
-      "published": "2026-12-16"
+      "title": "A liberdade para além das grades",
+      "summary": "Dom João Santos Cardoso Arcebispo de Natal (RN) Neste terceiro domingo do Advento, celebrei a Eucaristia com cerca de cem homens privados de liberdade, muitos deles jovens. Na primeira leitura da liturgia, ouvimos estas palavras do.",
+      "url": "https://www.cnbb.org.br/a-liberdade-para-alem-das-grades/",
+      "published": "2026-12-17"
     },
     {
       "source": "CNBB",
-      "title": "4º Domingo do Advento Ciclo",
-      "summary": "Dom Antonio Carlos Rossi Keller Bispo de Frederico Westphalen (RS) “O Senhor Deus lhe dará o trono de Davi, seu pai” (Lc 1,32) 4º Domingo do Advento Ciclo B Chegamos ao limiar do Natal. O 4º Domingo do Advento coloca-nos diante do.",
-      "url": "https://www.cnbb.org.br/4o-domingo-do-advento-ciclo-b/",
-      "published": "2026-12-16"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Antífonas de Nossa Senhora do Ó são caminho espiritual para preparar boa confissão, diz liturgi",
-      "summary": "Quem reza a liturgia das horas entoa hoje, na oração das vésperas, a antífona: “Ó Sabedoria, que saístes da boca do Altíssimo, e atingis até os confins de todo o universo e com força e suavidade governais o mundo inteiro: Oh, vinde.",
-      "url": "https://www.acidigital.com/noticia/71559/antifonas-de-nossa-senhora-do-o-sao-caminho-espiritual-para-preparar-boa-confissao-diz",
+      "title": "Catedral de Nossa Senhora do Pilar é reaberta em São João del-Rei após dois anos de restauração",
+      "summary": "A programação começou com a procissão do clero da Igreja de Nossa Senhora do Rosário até a Catedral. Diante da porta central, Dom José Eudes realizou o rito de abertura, batendo seis vezes com a extremidade inferior do báculo, gesto que.",
+      "url": "https://www.cnbb.org.br/catedral-de-nossa-senhora-do-pilar-e-reaberta-em-sao-joao-del-rei-apos-dois-anos-de-restauracao/",
       "published": "2026-12-17"
     },
     {
       "source": "ACI Digital",
-      "title": "Aos sete anos, Joseph Ratzinger pediu três presentes de Natal a Jesus",
-      "summary": "Em 1934, Joseph Ratzinger tinha sete anos e escreveu uma carta ao Menino Jesus pedindo três presentes de Natal. A carta do menino que se tornaria o papa Bento XVI foi guardada por sua irmã Maria Ratzinger, que já morreu, e foi encontrada na casa que a família tinha na região da Baviera, Alemanha, uma zona que historicamente foi marcada pela fé católica de seus habitantes....",
-      "url": "https://www.acidigital.com/noticia/71561/aos-sete-anos-joseph-ratzinger-pediu-presentes-de-natal-a-jesus",
+      "title": "Patriarcado de Lisboa promove retiro para jovens afastados da Igreja",
+      "summary": "O Serviço da Juventude do Patriarcado de Lisboa, Portugal, vai organizar de 8 a 10 de janeiro um retiro para pessoas de 18 a 35 anos que estão afastados da Igreja.",
+      "url": "https://www.acidigital.com/noticia/71567/patriarcado-de-lisboa-promove-retiro-para-jovens-afastados-da-igreja",
+      "published": "2026-12-17"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Vigília de oração pela paz na Terra Santa acontece em Lisboa às vésperas do Natal",
+      "summary": "Vigília de oração pela paz na Terra Santa vai acontecer na segunda-feira (21), às 21h, na basílica da Estrela, em Lisboa.",
+      "url": "https://www.acidigital.com/noticia/71571/vigilia-de-oracao-pela-paz-na-terra-santa-acontece-em-lisboa-as-vesperas-do-natal",
       "published": "2026-12-17"
     },
     {
       "source": "Aleteia",
-      "title": "A armadilha na palma da mão: Saiba o que é ludopatia",
-      "summary": "A cena se repete longe dos holofotes, no silêncio de um quarto ou na intimidade de uma sala de estar, onde o celular deixa de ser apenas um instrumento de comunicação e passa a funcionar como uma porta aberta para o prejuízo. O que muitas.",
-      "url": "https://pt.aleteia.org/2026/12/16/a-armadilha-na-palma-da-mao-saiba-o-que-e-ludopatia/",
-      "published": "2026-12-16"
+      "title": "Kimi Antonelli, jovem estrela da Fórmula 1, revela sua fé: “Às vezes vou sozinho à igreja”",
+      "summary": "Aos 20 anos, Andrea Kimi Antonelli já conhece a intensidade de um dos ambientes mais exigentes do esporte mundial. Piloto da Mercedes na Fórmula 1, o jovem italiano convive com grandes expectativas, viagens constantes, compromissos.",
+      "url": "https://pt.aleteia.org/2026/12/17/kimi-antonelli-jovem-estrela-da-formula-1-revela-sua-fe-as-vezes-vou-sozinho-a-igreja/",
+      "published": "2026-12-17"
     }
   ],
   "closingQuote": {
