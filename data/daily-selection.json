@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Tempo Comum",
-    "celebrationTitle": "18 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "season": "Advento",
+    "celebrationTitle": "Féria do Advento (Dezembro 18)",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
     "gospelShort": "Mt 1,18-24"
   },
   "saint": {
     "feast": "\udfe3 Féria do Advento (Dezembro 18)",
     "name": "Nossa Senhora do Ó, esperamos o Salvador",
-    "description": "Celebração litúrgica do dia: 18 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 18).",
     "url": "https://santo.cancaonova.com/santo/nossa-senhora-do-o-esperamos-o-salvador/"
   },
   "gospel": {
@@ -39,51 +39,51 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa: a vida de cada jovem é uma obra-prima única de Deus!",
-      "summary": "Ao receber os membros da Ação Católica Juvenil, (Azione Cattolica dei Ragazzi - ACR), Leão XIV fez votos de que os jovens sejam sempre capazes de se maravilhar com as maravilhas de Deus. A instituição foi criada oficialmente em 1969 no.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html",
+      "title": "Leão XIV se encontra com bispos poloneses: construir unidade, construir pontes",
+      "summary": "Esta manhã, o Papa recebeu no Vaticano os líderes da Conferência Episcopal Polonesa. Eles apresentaram ao Pontífice a situação da Igreja e da sociedade, abordando também as divisões, a ajuda à Ucrânia e a necessidade de reconciliação. Foi.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html",
       "published": "2026-12-18"
     },
     {
       "source": "Vatican News",
-      "title": "Papa aborda Igrejas orientais católicas, presentes no Brasil com mais de um milhão de fiéis",
-      "summary": "Catequese de Leão XIV comentou o decreto conciliar Orientalium Ecclesiarum. No Brasil, maronitas, melquitas e ucranianos celebram em seus próprios ritos, em eparquias e em um ordinariato. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html",
+      "title": "Pasolini: de Ester e Maria, a coragem de não deixar que o medo decida",
+      "summary": "Terceira e última meditação do Advento do pregador da Casa Pontifícia, na manhã desta sexta-feira, 18 de dezembro, na Sala Paulo VI, na presença do Papa Leão XIV. A figura da jovem órfã que se tornou rainha da Pérsia nos lembra que cada.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pasolini-ester-maria-coragem-medo-papa-vaticano-advento.html",
       "published": "2026-12-18"
     },
     {
       "source": "CNBB",
-      "title": "O suspiro que abre o céu: a sabedoria silenciosa das Antífonas do Ó",
-      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) Quando a Igreja nos ensina a silenciar a pressa de dezembro para redescobrir a arte de esperar com o coração aberto À medida que dezembro avança, o mundo inteiro parece entrar em um.",
-      "url": "https://www.cnbb.org.br/o-suspiro-que-abre-o-ceu-a-sabedoria-silenciosa-das-antifonas-do-o/",
-      "published": "2026-12-18"
-    },
-    {
-      "source": "CNBB",
-      "title": "“Você construirá uma casa para eu morar?”",
-      "summary": "Dom Itacir Brassiani Bispo de Santa Cruz do Sul (RS) Apenas uma semana nos separa das festas natalinas. A cada dia que passa, a fervura do comércio que antecede estes festejos aumenta um grau. E a nossa cabeça começa a rodar, repleta que.",
-      "url": "https://www.cnbb.org.br/voce-construira-uma-casa-para-eu-morar/",
+      "title": "“Estai sempre alegres” ganha destaque na Igreja",
+      "summary": "Dom Walmor Oliveira de Azevedo Arcebispo de Belo Horizonte (MG) Uma indicação provocante selada pelo ardor missionário do apóstolo Paulo, dirigindo-se aos Tessalonicenses, no século primeiro da era cristã: “Estai sempre alegres”. A uma.",
+      "url": "https://www.cnbb.org.br/estai-sempre-alegres/",
       "published": "2026-12-18"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV pede fim de ‘preconceitos’: vícios também afetam o mundo do sucesso e do poder",
-      "summary": "O papa Leão XIV pediu que se aborde a realidade dos vícios \"sem preconceitos e sem pretender ter soluções fáceis\", dizendo que não se trata de um problema restrito às periferias, nem que afeta só \"os mais pobres e os imigrantes\"....",
-      "url": "https://www.acidigital.com/noticia/71583/leao-xiv-pede-fim-de-preconceitos-vicios-tambem-afetam-o-mundo-do-sucesso-e-do-poder",
-      "published": "2026-12-17"
+      "title": "Cruz da vigília da juventude de Leão XIV em Paris vai para escola tradicionalista",
+      "summary": "A cruz gigante que ficava no centro da vigília da juventude com o papa Leão XIV no Stade de France, um dos pontos altos de sua visita à França entre 25 e 28 de setembro, terá uma nova função. Pouco mais de dois meses depois daquele evento de 25 de setembro, que atraiu cerca de 80 mil pessoas, uma votação online concedeu o monumento de madeira de 4,8 m ao Cours Notre-Dame, pequena escola particular católica tradicionalista em Montpellier, no sul da França....",
+      "url": "https://www.acidigital.com/noticia/71607/cruz-da-vigilia-da-juventude-de-leao-xiv-em-paris-vai-para-escola-tradicionalista",
+      "published": "2026-12-18"
     },
     {
       "source": "ACI Digital",
-      "title": "é celebrada Nossa Senhora do Ó, a expectativa pelo nascimento de Jesus",
-      "summary": "Diz o Evangelho que “Maria guardava todas as coisas em seu coração” (Lc 2,19). E este mesmo coração guardou as aspirações santas da Mãe de Deus por ver o seu Filho nascido. É isto o que o Igreja celebra hoje,18 de dezembro, com a festa da.",
-      "url": "https://www.acidigital.com/noticia/71585/nossa-senhora-do-o-a-expectativa-pelo-nascimento-de-jesus",
+      "title": "Cardeal Pizzaballa chega a Gaza para acompanhar cristãos antes do Natal",
+      "summary": "No domingo (20), ele vai celebrar uma missa de Natal, na qual várias crianças receberão a primeira comunhão e serão crismadas.",
+      "url": "https://www.acidigital.com/noticia/71593/cardeal-pizzaballa-chega-a-gaza-para-acompanhar-cristaos-antes-do-natal",
       "published": "2026-12-18"
     },
     {
       "source": "Aleteia",
-      "title": "O silêncio de um minuto antes de o dia correr",
-      "summary": "Há um jeito simples de começar a manhã antes que o mundo inteiro grite dentro do bolso. Antes mesmo de acender a tela do celular, basta fazer o sinal da cruz e dizer devagar: “Senhor, entrego este dia a ti”. Não exige retiro em mosteiro.",
-      "url": "https://pt.aleteia.org/2026/12/18/o-silencio-de-um-minuto-antes-de-o-dia-correr/",
+      "title": "Esse canto milenar do Advento que parece uma canção de ninar",
+      "summary": "Enquanto “Papai Noel”, “noite feliz” ou “Meu pinheirinho” já ecoam nas lojas e nas ruas, outras melodias acompanham os cristãos nas semanas que antecedem o Natal. De fato, os cantos do Advento, entoados durante as celebrações, expressam.",
+      "url": "https://pt.aleteia.org/2026/12/18/esse-canto-milenar-do-advento-que-parece-uma-cancao-de-ninar/",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Qual a finalidade da arte sacra?",
+      "summary": "Chamada a refletir a Deus e manifestar os seus mistérios, quando a arte sacra se afasta de sua essência de sacralidade, perde sua própria identidade, tornando-se profana e banal. Foto: António Carneiro Redação ( 18/12/2026 08:56 , Gaudium.",
+      "url": "https://gaudiumpress.org/content/qual-a-finalidade-da-arte-sacra/",
       "published": "2026-12-18"
     }
   ],
