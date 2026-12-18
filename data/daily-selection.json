@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Tempo Comum",
-    "celebrationTitle": "18 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "season": "Advento",
+    "celebrationTitle": "Féria do Advento (Dezembro 18)",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
     "gospelShort": "Mt 1,18-24"
   },
   "saint": {
     "feast": "\udfe3 Féria do Advento (Dezembro 18)",
     "name": "Nossa Senhora do Ó, esperamos o Salvador",
-    "description": "Celebração litúrgica do dia: 18 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 18).",
     "url": "https://santo.cancaonova.com/santo/nossa-senhora-do-o-esperamos-o-salvador/"
   },
   "gospel": {
@@ -39,52 +39,52 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
-      "summary": "Em diálogo com Isaac Herzog, o Papa manifestou preocupação com a emergência humanitária na Faixa de Gaza e as repetidas violências contra a população civil na Cisjordânia. Pontífice também destacou a importância das comunidades cristãs na.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
-      "published": "2026-12-16"
+      "title": "Pasolini: de Ester e Maria, a coragem de não deixar que o medo decida",
+      "summary": "Terceira e última meditação do Advento do pregador da Casa Pontifícia, na manhã desta sexta-feira, 18 de dezembro, na Sala Paulo VI, na presença do Papa Leão XIV. A figura da jovem órfã que se tornou rainha da Pérsia nos lembra que cada.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pasolini-ester-maria-coragem-medo-papa-vaticano-advento.html",
+      "published": "2026-12-18"
     },
     {
       "source": "Vatican News",
-      "title": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
-      "summary": "O Patriarca Latino de Jerusalém chegou esta quinta-feira à Faixa de Gaza para a tradicional visita pastoral pré-natalina à paróquia da Sagrada Família. Com ele está também a Superiora Geral das Missionárias da Caridade. Ele se reunirá com.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
-      "published": "2026-12-17"
+      "title": "Leão XIV se encontra com bispos poloneses: construir unidade",
+      "summary": "Construir a unidade, construir pontes.\" Este foi o convite que Leão XIV estendeu aos líderes da Conferência Episcopal Polonesa, recebidos na manhã da última quinta-feira, 17 de dezembro, em audiência na Residência Apostólica Vaticana. Esta é a terceira vez que os líderes da Conferência Episcopal Polonesa vêm ao Vaticano para se encontrar com o Sucessor de Pedro pouco antes do Natal....",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html",
+      "published": "2026-12-18"
     },
     {
       "source": "CNBB",
-      "title": "Setor de Música Litúrgica da CNBB disponibiliza subsídio “Cantar o ciclo de Natal do Senhor”",
-      "summary": "No subsídio, sobre as celebrações da Solenidade do Natal do Senhor e posteriores, o ponto alto, a celebração do Mistério da Encarnação, é desdobrado e ampliado nas festas que seguem: Sagrada Família, Mãe de Deus, Epifania e Batismo do.",
-      "url": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/",
-      "published": "2026-12-17"
-    },
-    {
-      "source": "CNBB",
-      "title": "Acolhida ganha destaque na Igreja",
-      "summary": "Dom Rodolfo Luís Weber Arcebispo de Passo Fundo (RS) A proximidade do Natal convida-nos a preparar o coração para acolher Jesus, o “Filho do Altíssimo”, a exemplo de Maria. Ela disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a.",
-      "url": "https://www.cnbb.org.br/acolhida/",
+      "title": "A liberdade para além das grades",
+      "summary": "Dom João Santos Cardoso Arcebispo de Natal (RN) Neste terceiro domingo do Advento, celebrei a Eucaristia com cerca de cem homens privados de liberdade, muitos deles jovens. Na primeira leitura da liturgia, ouvimos estas palavras do.",
+      "url": "https://www.cnbb.org.br/a-liberdade-para-alem-das-grades/",
       "published": "2026-12-17"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV pede fim de ‘preconceitos’: vícios também afetam o mundo do sucesso e do poder",
-      "summary": "O papa Leão XIV pediu que se aborde a realidade dos vícios \"sem preconceitos e sem pretender ter soluções fáceis\", dizendo que não se trata de um problema restrito às periferias, nem que afeta só \"os mais pobres e os imigrantes\"....",
-      "url": "https://www.acidigital.com/noticia/71583/leao-xiv-pede-fim-de-preconceitos-vicios-tambem-afetam-o-mundo-do-sucesso-e-do-poder",
-      "published": "2026-12-17"
+      "title": "Frases de são João Paulo II para compartilhar o Natal em família",
+      "summary": "“Mistério de alegria é o Natal... Da mesma alegria participa a Igreja, repassada, hoje, pela luz do Filho de Deus: as trevas jamais poderão obscurecê-la”, disse em certa ocasião são João Paulo II. A seguir, outras sete frases do papa.",
+      "url": "https://www.acidigital.com/noticia/50607/frases-de-sao-joao-paulo-ii-para-compartilhar-o-natal-em-familia",
+      "published": "2026-12-18"
     },
     {
       "source": "ACI Digital",
-      "title": "é celebrada Nossa Senhora do Ó, a expectativa pelo nascimento de Jesus",
-      "summary": "Diz o Evangelho que “Maria guardava todas as coisas em seu coração” (Lc 2,19). E este mesmo coração guardou as aspirações santas da Mãe de Deus por ver o seu Filho nascido. É isto o que o Igreja celebra hoje,18 de dezembro, com a festa da.",
-      "url": "https://www.acidigital.com/noticia/71585/nossa-senhora-do-o-a-expectativa-pelo-nascimento-de-jesus",
+      "title": "Vigília de oração pela paz na Terra Santa acontece em Lisboa às vésperas do Natal",
+      "summary": "Vigília de oração pela paz na Terra Santa vai acontecer na segunda-feira (21), às 21h, na basílica da Estrela, em Lisboa.",
+      "url": "https://www.acidigital.com/noticia/71571/vigilia-de-oracao-pela-paz-na-terra-santa-acontece-em-lisboa-as-vesperas-do-natal",
+      "published": "2026-12-17"
+    },
+    {
+      "source": "Aleteia",
+      "title": "5 formas de encontrar a paz interior nos momentos difíceis",
+      "summary": "Todos nós vivenciamos na vida momentos em que os problemas parecem superar as nossas forças. O estresse, a incerteza ou a dor fazem com que seja difícil manter a calma e confiar que Deus nos guia por meio dessas experiências. Como.",
+      "url": "https://pt.aleteia.org/2026/12/18/5-formas-de-encontrar-a-paz-interior-nos-momentos-dificeis/",
       "published": "2026-12-18"
     },
     {
       "source": "Aleteia",
-      "title": "Três mulheres de fibra que abriram a estrada para o “sim” de Maria",
-      "summary": "Há um costume antigo de olhar para Nossa Senhora como se estivesse num altar alto demais, cercada de luz serena e livre de dúvidas, quase longe do chão onde a gente pisa. Foi justamente para desfazer essa distância que o pregador da Casa.",
-      "url": "https://pt.aleteia.org/2026/12/17/tres-mulheres-de-fibra-que-abriram-a-estrada-para-o-sim-de-maria/",
-      "published": "2026-12-17"
+      "title": "Ela, uma história de amor , um filme sobre a Virgem Maria que chegará em breve aos cinemas.",
+      "summary": "Será a próxima agradável surpresa nos cinemas? Nos próximos meses, o documentário Ella, una historia de amor (Ela, uma História de Amor ), que retrata a figura da Virgem Maria, estreará em 19 países. Esta grande homenagem cinematográfica.",
+      "url": "https://pt.aleteia.org/2026/12/18/ela-uma-historia-de-amor-um-filme-sobre-a-virgem-maria-que-chegara-em-breve-aos-cinemas/",
+      "published": "2026-12-18"
     }
   ],
   "closingQuote": {
