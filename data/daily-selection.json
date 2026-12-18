@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-17",
-  "editionLabel": "17 de dezembro de 2026",
+  "date": "2026-12-18",
+  "editionLabel": "18 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Féria do Advento (Dezembro 17)",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Mt 1,1-17"
+    "season": "Tempo Comum",
+    "celebrationTitle": "18 de dezembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Mt 1,18-24"
   },
   "saint": {
-    "feast": "\udfe3 Féria do Advento (Dezembro 17)",
-    "name": "São José Manyanet, devoto da Sagrada Família",
-    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 17).",
-    "url": "https://santo.cancaonova.com/santo/sao-jose-manyanet-devoto-da-sagrada-familia/"
+    "feast": "\udfe3 Féria do Advento (Dezembro 18)",
+    "name": "Nossa Senhora do Ó, esperamos o Salvador",
+    "description": "Celebração litúrgica do dia: 18 de dezembro de 2026 - Tempo Comum.",
+    "url": "https://santo.cancaonova.com/santo/nossa-senhora-do-o-esperamos-o-salvador/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 1,1-17)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 1,18-24)",
     "lines": [
-      "Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão.",
-      "Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos.",
-      "Judá gerou Farés e Zara, cuja mãe era Tamar.",
-      "Farés gerou Esrom; Esrom gerou Aram; Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; Salmon gerou Booz, cuja mãe era Raab.",
-      "Booz gerou Obed, cuja mãe era Rute.",
-      "Davi gerou Salomão, daquela que tinha sido a mulher de Urias.",
-      "Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias."
+      "A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo.",
+      "José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria, em segredo.",
+      "Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo.",
+      "Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados.",
+      "Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: Eis que a virgem conceberá e dará à luz um filho.",
+      "Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco.",
+      "Quando acordou, José fez conforme o anjo do Senhor havia mandado, e aceitou sua esposa."
     ],
-    "body": "1 Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão. 2 Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos. 3 Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram; 4 Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; 5 Salmon gerou Booz, cuja mãe era Raab. Booz gerou Obed, cuja mãe era Rute. Obed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias. 7 Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; 8 Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; 9 Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; 10 Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias. 11 Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia. 12 Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; 13 Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor; 14 Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud; 15 Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó. 16 Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo. 17 Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze. —",
+    "body": "18 A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19 José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria, em segredo. 20 Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: \"José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21 Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados\". 22 Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23 \"Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco\". 24 Quando acordou, José fez conforme o anjo do Senhor havia mandado, e aceitou sua esposa. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV: redescobrir o Oriente cristão e rezar pela unidade",
-      "summary": "Na Audiência Geral, Leão XIV prosseguiu com sua série de catequeses sobre os documentos do Concílio Vaticano II, concentrando-se no Decreto Orientalium Ecclesiarum, descrevendo as tradições desenvolvidas no Oriente. Um passo significativo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
+      "title": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
+      "summary": "Em diálogo com Isaac Herzog, o Papa manifestou preocupação com a emergência humanitária na Faixa de Gaza e as repetidas violências contra a população civil na Cisjordânia. Pontífice também destacou a importância das comunidades cristãs na.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
       "published": "2026-12-16"
     },
     {
       "source": "Vatican News",
-      "title": "Papa sobre dependências: fragilidade se transformou em lucro. Reprimir não basta",
-      "summary": "Leão XIV advertiu para a profunda desumanização que as dependências provocam, com o agravante de transformar a fragilidade das pessoas em fonte de lucro. \"Ninguém se salva sozinho; renascemos quando estamos juntos, caminhando lado a lado,.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html",
+      "title": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
+      "summary": "O Patriarca Latino de Jerusalém chegou esta quinta-feira à Faixa de Gaza para a tradicional visita pastoral pré-natalina à paróquia da Sagrada Família. Com ele está também a Superiora Geral das Missionárias da Caridade. Ele se reunirá com.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
       "published": "2026-12-17"
     },
     {
       "source": "CNBB",
-      "title": "A liberdade para além das grades",
-      "summary": "Dom João Santos Cardoso Arcebispo de Natal (RN) Neste terceiro domingo do Advento, celebrei a Eucaristia com cerca de cem homens privados de liberdade, muitos deles jovens. Na primeira leitura da liturgia, ouvimos estas palavras do.",
-      "url": "https://www.cnbb.org.br/a-liberdade-para-alem-das-grades/",
+      "title": "Setor de Música Litúrgica da CNBB disponibiliza subsídio “Cantar o ciclo de Natal do Senhor”",
+      "summary": "No subsídio, sobre as celebrações da Solenidade do Natal do Senhor e posteriores, o ponto alto, a celebração do Mistério da Encarnação, é desdobrado e ampliado nas festas que seguem: Sagrada Família, Mãe de Deus, Epifania e Batismo do.",
+      "url": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/",
       "published": "2026-12-17"
     },
     {
       "source": "CNBB",
-      "title": "Catedral de Nossa Senhora do Pilar é reaberta em São João del-Rei após dois anos de restauração",
-      "summary": "A programação começou com a procissão do clero da Igreja de Nossa Senhora do Rosário até a Catedral. Diante da porta central, Dom José Eudes realizou o rito de abertura, batendo seis vezes com a extremidade inferior do báculo, gesto que.",
-      "url": "https://www.cnbb.org.br/catedral-de-nossa-senhora-do-pilar-e-reaberta-em-sao-joao-del-rei-apos-dois-anos-de-restauracao/",
+      "title": "Acolhida ganha destaque na Igreja",
+      "summary": "Dom Rodolfo Luís Weber Arcebispo de Passo Fundo (RS) A proximidade do Natal convida-nos a preparar o coração para acolher Jesus, o “Filho do Altíssimo”, a exemplo de Maria. Ela disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a.",
+      "url": "https://www.cnbb.org.br/acolhida/",
       "published": "2026-12-17"
     },
     {
       "source": "ACI Digital",
-      "title": "Patriarcado de Lisboa promove retiro para jovens afastados da Igreja",
-      "summary": "O Serviço da Juventude do Patriarcado de Lisboa, Portugal, vai organizar de 8 a 10 de janeiro um retiro para pessoas de 18 a 35 anos que estão afastados da Igreja.",
-      "url": "https://www.acidigital.com/noticia/71567/patriarcado-de-lisboa-promove-retiro-para-jovens-afastados-da-igreja",
+      "title": "Leão XIV pede fim de ‘preconceitos’: vícios também afetam o mundo do sucesso e do poder",
+      "summary": "O papa Leão XIV pediu que se aborde a realidade dos vícios \"sem preconceitos e sem pretender ter soluções fáceis\", dizendo que não se trata de um problema restrito às periferias, nem que afeta só \"os mais pobres e os imigrantes\"....",
+      "url": "https://www.acidigital.com/noticia/71583/leao-xiv-pede-fim-de-preconceitos-vicios-tambem-afetam-o-mundo-do-sucesso-e-do-poder",
       "published": "2026-12-17"
     },
     {
       "source": "ACI Digital",
-      "title": "Vigília de oração pela paz na Terra Santa acontece em Lisboa às vésperas do Natal",
-      "summary": "Vigília de oração pela paz na Terra Santa vai acontecer na segunda-feira (21), às 21h, na basílica da Estrela, em Lisboa.",
-      "url": "https://www.acidigital.com/noticia/71571/vigilia-de-oracao-pela-paz-na-terra-santa-acontece-em-lisboa-as-vesperas-do-natal",
-      "published": "2026-12-17"
+      "title": "é celebrada Nossa Senhora do Ó, a expectativa pelo nascimento de Jesus",
+      "summary": "Diz o Evangelho que “Maria guardava todas as coisas em seu coração” (Lc 2,19). E este mesmo coração guardou as aspirações santas da Mãe de Deus por ver o seu Filho nascido. É isto o que o Igreja celebra hoje,18 de dezembro, com a festa da.",
+      "url": "https://www.acidigital.com/noticia/71585/nossa-senhora-do-o-a-expectativa-pelo-nascimento-de-jesus",
+      "published": "2026-12-18"
     },
     {
       "source": "Aleteia",
-      "title": "Kimi Antonelli, jovem estrela da Fórmula 1, revela sua fé: “Às vezes vou sozinho à igreja”",
-      "summary": "Aos 20 anos, Andrea Kimi Antonelli já conhece a intensidade de um dos ambientes mais exigentes do esporte mundial. Piloto da Mercedes na Fórmula 1, o jovem italiano convive com grandes expectativas, viagens constantes, compromissos.",
-      "url": "https://pt.aleteia.org/2026/12/17/kimi-antonelli-jovem-estrela-da-formula-1-revela-sua-fe-as-vezes-vou-sozinho-a-igreja/",
+      "title": "Três mulheres de fibra que abriram a estrada para o “sim” de Maria",
+      "summary": "Há um costume antigo de olhar para Nossa Senhora como se estivesse num altar alto demais, cercada de luz serena e livre de dúvidas, quase longe do chão onde a gente pisa. Foi justamente para desfazer essa distância que o pregador da Casa.",
+      "url": "https://pt.aleteia.org/2026/12/17/tres-mulheres-de-fibra-que-abriram-a-estrada-para-o-sim-de-maria/",
       "published": "2026-12-17"
     }
   ],
   "closingQuote": {
-    "text": "Genealogia de Jesus Cristo, filho de Davi.",
-    "source": "Mateus 1,1-17"
+    "text": "Jesus nascerá de Maria, prometida em casamento a José, filho de Davi.",
+    "source": "Mateus 1,18-24"
   },
   "liturgyHours": {
-    "reading": "Nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor; sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; no temor...",
+    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
