@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Tempo Comum",
-    "celebrationTitle": "20 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "season": "Advento",
+    "celebrationTitle": "Domingo IV do Advento",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
     "gospelShort": "Lc 1,26-38"
   },
   "saint": {
     "feast": "\udfe3 Domingo IV do Advento",
     "name": "São Domingos de Silos, restaurador do mosteiro de Silos",
-    "description": "Celebração litúrgica do dia: 20 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Domingo IV do Advento.",
     "url": "https://santo.cancaonova.com/santo/sao-domingos-de-silos-restaurador-do-mosteiro-de-silos/"
   },
   "gospel": {
@@ -39,59 +39,52 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
-      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "title": "O Papa: não temais, o Senhor vem! “Ele pede para ser acolhido na nossa vida\"",
+      "summary": "A Oração do Angelus na Praça São Pedro: a poucos dias do Natal, a mensagem da Anunciação volta a colocar o foco no acolhimento, na esperança e na recusa da indiferença perante as crises do mundo. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-temais-senhor-vem-pede-para-ser-acolhido-angelus.html",
       "published": "2026-12-20"
     },
     {
       "source": "Vatican News",
-      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
-      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "title": "Pizzaballa em Gaza: entre os escombros, a dignidade e a vontade de viver",
+      "summary": "O patriarca latino de Jerusalém na Faixa de Gaza para a tradicional visita pastoral em preparação ao Natal. O encontro com as famílias deslocadas nos acampamentos inundados pelas chuvas: “Elas precisam de tudo, sem exceções”. O testemunho.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-escombros-dignidade-vontade.html",
       "published": "2026-12-20"
     },
     {
       "source": "CNBB",
-      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
-      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
-      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "title": "Papa Leão XIV nomeia administrador apostólico sede vacante para a prelazia de São Félix",
+      "summary": "O Papa Leão XIV nomeou, nesta sexta-feira, 18, um administrador apostólico para a prelazia de São Félix (MT). Dom Paulo Renato Fernandes Gonçalves de Campos, bispo de Barra do Garças (MT), conduzirá a Igreja Particular até a nomeação do.",
+      "url": "https://www.cnbb.org.br/administrador-apostolico-sede-vacante-prelazia-sao-felix/",
+      "published": "2026-12-19"
+    },
+    {
+      "source": "CNBB",
+      "title": "A obediência da fé diante da Encarnação",
+      "summary": "Dom Orani João, Cardeal Tempesta, O. Cist. Arcebispo Metropolitano de São Sebastião do Rio de Janeiro (RJ) No desdobramento contínuo do itinerário litúrgico do Ano B, a Santa Mãe Igreja nos conduz do júbilo teologal do Domingo Gaudete.",
+      "url": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/",
       "published": "2026-12-20"
     },
     {
       "source": "ACI Digital",
-      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
-      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
-      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "title": "O milagre eucarístico que aconteceu no Natal e mostra um coração em agonia",
+      "summary": "Um dos milagres eucarísticos mais recentes oficialmente aprovados pela Santa Sé ocorreu no Natal de 2013 na Polônia e contém tecido de um coração em agonia.",
+      "url": "https://www.acidigital.com/noticia/50684/o-milagre-eucaristico-que-aconteceu-no-natal-e-mostra-um-coracao-em-agonia",
       "published": "2026-12-20"
     },
     {
-      "source": "Shalom",
-      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
-      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
-      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
-      "published": "2026-12-20"
-    },
-    {
-      "source": "Shalom",
-      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
-      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
-      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
-      "published": "2026-12-20"
-    },
-    {
-      "source": "Aleteia",
-      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
-      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
-      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "source": "ACI Digital",
+      "title": "é celebrado o quarto e último domingo do Advento",
+      "summary": "Celebramos hoje o quarto domingo do Advento e a Igreja reflete sobre o anúncio do nascimento de Jesus feito a Maria. Todos são convidados a imitar Maria, a “Virgem do Advento”, que desde aquele “Sim” ao anjo, por nove meses preparou humildemente sua casa e seu coração para ter em seus braços o Salvador. Em ambiente familiar, recomenda-se que todos os preparativos sejam com o firme propósito de aceitar Jesus no lar, na comunidade, no trabalho, na paróquia etc....",
+      "url": "https://www.acidigital.com/noticia/71617/quarto-e-ultimo-domingo-do-advento",
       "published": "2026-12-20"
     },
     {
       "source": "Gaudium Press",
-      "title": "Reino Unido: Charles III põe fim a quase dois séculos de discriminação contra primeiros-ministr",
-      "summary": "Reino Unido: Carlos III põe fim a quase dois séculos de discriminação contra primeiros-ministros católicos O Rei Charles III aprovou a norma que derruba um veto de quase dois séculos, liberando primeiros-ministros católicos e judeus para.",
-      "url": "https://gaudiumpress.org/content/reino-unido-carlos-iii-poe-fim-a-quase-dois-seculos-de-discriminacao-contra-primeiros-ministros-catolicos/",
-      "published": "2026-12-19"
+      "title": "Virgem, Mãe e escrava ganha destaque na Igreja",
+      "summary": "A virgindade de Maria foi a porta pela qual Deus entrou no mundo. Anunciação, por Fra Angélico Museu do Prado, Madri Foto: Sergio Hollmann Redação ( 19/12/2026 17:14 , Gaudium Press ) Deus nunca se deixa vencer em generosidade: as suas.",
+      "url": "https://gaudiumpress.org/content/virgem-mae-e-escrava/",
+      "published": "2026-12-20"
     }
   ],
   "closingQuote": {
