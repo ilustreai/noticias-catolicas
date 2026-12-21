@@ -3,9 +3,9 @@
   "editionLabel": "21 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
+    "rank": "tempo",
     "season": "Tempo Comum",
-    "celebrationTitle": "São Pedro Canísio, presbítero e doutor da Igreja",
+    "celebrationTitle": "21 de dezembro de 2026 - Tempo Comum",
     "colorName": "verde",
     "cssColor": "#2E7D32",
     "gospelShort": "Lc 1,39-45"
@@ -13,7 +13,7 @@
   "saint": {
     "feast": "\udfe3 [m*] São Pedro Canísio\\, presbítero e doutor da Igreja",
     "name": "São Pedro Canísio, doutor da Igreja",
-    "description": "Celebração litúrgica do dia: São Pedro Canísio, presbítero e doutor da Igreja.",
+    "description": "Celebração litúrgica do dia: 21 de dezembro de 2026 - Tempo Comum.",
     "url": "https://santo.cancaonova.com/santo/sao-pedro-canisio-doutor-da-igreja/"
   },
   "gospel": {
@@ -39,44 +39,37 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Hebdomada Papae: as notícias em latim",
-      "summary": "Notícias do Vaticano em latim com tradução para o italiano, transmitidas todos os domingos. No resumo de hoje: 60ª Jornada Mundial da Paz, a mensagem de Leão XIV; a saudação do Papa ao final do Concerto de Natal; o Pontífice anunciou o.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-noticias-latim.html",
-      "published": "2026-12-20"
+      "title": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
+      "summary": "Em sua primeira saudação como Decano do Colégio Cardinalício, o cardeal assegurou ao Papa, na audiência de hoje, 21 de dezembro, para as felicitações de Natal à Cúria Romana, \"o compromisso com uma colaboração leal e generosa\". \"Estas são.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html",
+      "published": "2026-12-21"
     },
     {
       "source": "Vatican News",
-      "title": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
-      "summary": "Nas felicitações de Natal aos funcionários da Santa Sé e do Governatorato do Estado da Cidade do Vaticano, Leão XIV os convidou a refletir sobre a forma como trabalham e como se relacionam com os colegas e superiores. Convidou a \"não.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-felicitacoes-natal-funcionarios-santa-se-governatorato.html",
+      "title": "Papa à Cúria Romana: combater os abusos é uma forma indispensável de servir a esperança",
+      "summary": "No tradicional encontro para as felicitações natalinas, Leão XIV convidou os colaboradores da Cúria Romana e do Governatorato a refletirem sobre a Igreja como organismo vivo, a virtude da esperança e a gratidão. O Pontífice pediu.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-curia-romana-felicitacao-natal-2026-combater-abuso.html",
       "published": "2026-12-21"
     },
     {
       "source": "CNBB",
-      "title": "Retrospectiva 2026: Comissão para a Animação Bíblico-Catequética fortalece ações de formação e",
-      "summary": "A formação de catequistas, o fortalecimento da Animação Bíblica da Pastoral e a consolidação da Iniciação à Vida Cristã marcaram a atuação da Comissão para a Animação Bíblico-Catequética da CNBB em 2026. Ao longo do ano, a Comissão.",
-      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-animacao-biblico-catequetica-fortalece-acoes-de-formacao-e-evangelizacao/",
-      "published": "2026-12-21"
-    },
-    {
-      "source": "CNBB",
-      "title": "Visitas a brasileiros no exterior e articulação sinodal marcam trabalho da Comissão para a Ação",
-      "summary": "Escuta, proximidade e articulação pastoral foram expressões norteadoras do trabalho da Comissão Episcopal para a Ação Missionária e a Cooperação Intereclesial da CNBB, neste ano de 2026. As visitas da Pastoral dos Brasileiros no Exterior.",
-      "url": "https://www.cnbb.org.br/trabalho-comissao-acao-missionaria-da-cnbb-em-2026/",
-      "published": "2026-12-21"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "O milagre eucarístico que aconteceu no Natal e mostra um coração em agonia",
-      "summary": "Um dos milagres eucarísticos mais recentes oficialmente aprovados pela Santa Sé ocorreu no Natal de 2013 na Polônia e contém tecido de um coração em agonia.",
-      "url": "https://www.acidigital.com/noticia/50684/o-milagre-eucaristico-que-aconteceu-no-natal-e-mostra-um-coracao-em-agonia",
+      "title": "A obediência da fé diante da Encarnação",
+      "summary": "Dom Orani João, Cardeal Tempesta, O. Cist. Arcebispo Metropolitano de São Sebastião do Rio de Janeiro (RJ) No desdobramento contínuo do itinerário litúrgico do Ano B, a Santa Mãe Igreja nos conduz do júbilo teologal do Domingo Gaudete.",
+      "url": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/",
       "published": "2026-12-20"
     },
     {
-      "source": "Aleteia",
-      "title": "Não farás! 10 mandamentos da etiqueta natalina",
-      "summary": "O Natal é a estação da paz, da boa vontade e de amar o próximo. Tudo muito simples até o momento em que o seu cunhado, depois de três taças de vinho, decide explicar o que há de errado com o mundo. Some a isso um peru que está demorando.",
-      "url": "https://pt.aleteia.org/2026/12/21/nao-faras-10-mandamentos-da-etiqueta-natalina/",
+      "source": "CNBB",
+      "title": "A casa edificada por Deus e o sim que abre as portas ao Salvador",
+      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) Amados irmãos e irmãs, vamos nos aproximando da Solenidade do Natal do Senhor. Ao longo das semanas anteriores deste tempo sagrado, a Santa Mãe Igreja nos conduziu por um itinerário.",
+      "url": "https://www.cnbb.org.br/dom-anuar-casa-edificada-por-deus-sim-abre-portas-ao-salvador/",
+      "published": "2026-12-19"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Conheça a antiga receita de pão de Natal de um mosteiro alemão",
+      "summary": "Os trabalhos de pesquisa em mais de mil livros de uma antiga abadia na Alemanha permitiram descobrir como as religiosas preparavam pães de gengibre para celebrar o Natal.",
+      "url": "https://www.acidigital.com/noticia/50696/conheca-a-antiga-receita-de-pao-de-natal-de-um-mosteiro-alemao",
       "published": "2026-12-21"
     },
     {
@@ -84,6 +77,13 @@
       "title": "O dia em que o túmulo de São Pedro foi redescoberto.",
       "summary": "Na manhã de 24 de dezembro, véspera de Natal, o Papa Pio XII fechou solenemente a Porta Santa da Basílica de São Pedro diante de uma vasta multidão, concluindo o Grande Jubileu de 1950. Em seguida, recebeu o Colégio Cardinalício, a.",
       "url": "https://pt.aleteia.org/2026/12/21/o-dia-em-que-o-tumulo-de-sao-pedro-foi-redescoberto/",
+      "published": "2026-12-21"
+    },
+    {
+      "source": "Aleteia",
+      "title": "As 12 prováveis viagens que aguardam Leão XIV em 2027",
+      "summary": "Nesta nova parte, tratamos das viagens já anunciadas e daquelas que são prováveis ​​para o futuro. Confira nossa programação prevista ao final do artigo. Uma viagem de três dias aguarda Leão XIV nos Bálcãs em meados de maio: ele visitará.",
+      "url": "https://pt.aleteia.org/2026/12/21/as-12-provaveis-viagens-aguardam-leao-xiv-em-2027/",
       "published": "2026-12-21"
     }
   ],
