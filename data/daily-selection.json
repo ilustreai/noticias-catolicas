@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-20",
-  "editionLabel": "20 de dezembro de 2026",
+  "date": "2026-12-21",
+  "editionLabel": "21 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Domingo IV do Advento",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Lc 1,26-38"
+    "season": "Tempo Comum",
+    "celebrationTitle": "21 de dezembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Lc 1,39-45"
   },
   "saint": {
-    "feast": "\udfe3 Domingo IV do Advento",
-    "name": "São Domingos de Silos, restaurador do mosteiro de Silos",
-    "description": "Celebração litúrgica do dia: Domingo IV do Advento.",
-    "url": "https://santo.cancaonova.com/santo/sao-domingos-de-silos-restaurador-do-mosteiro-de-silos/"
+    "feast": "\udfe3 [m*] São Pedro Canísio\\, presbítero e doutor da Igreja",
+    "name": "São Pedro Canísio, doutor da Igreja",
+    "description": "Celebração litúrgica do dia: 21 de dezembro de 2026 - Tempo Comum.",
+    "url": "https://santo.cancaonova.com/santo/sao-pedro-canisio-doutor-da-igreja/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,26-38)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,39-45)",
     "lines": [
-      "Naquele tempo, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José.",
-      "Ele era descendente de Davi e o nome da virgem era Maria O anjo entrou onde ela estava e disse: Alegra-te, cheia de graça, o Senhor está contigo! Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação.",
-      "O anjo, então, disse-lhe: Não tenhas medo, Maria, porque encontraste graça diante de Deus.",
-      "Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus.",
-      "Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi.",
-      "Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim.",
-      "Maria perguntou ao anjo: Como acontecerá isso, se eu não conheço homem algum? O anjo respondeu: O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra."
+      "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia.",
+      "Entrou na casa de Zacarias e cumprimentou Isabel.",
+      "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo.",
+      "Com um grande grito, exclamou: Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!",
+      "Como posso merecer que a mãe do meu Senhor me venha visitar?",
+      "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre.",
+      "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu."
     ],
-    "body": "Naquele tempo, 26 o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27 a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da virgem era Maria 28 O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\" 29 Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30 O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31 Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32 Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33 Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\". 34 Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\" 35 O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36 Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37 porque para Deus nada é impossível\". 38 Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se. —",
+    "body": "39 Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40 Entrou na casa de Zacarias e cumprimentou Isabel. 41 Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42 Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43 Como posso merecer que a mãe do meu Senhor me venha visitar? 44 Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45 Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Hebdomada Papae: as notícias em latim",
-      "summary": "Notícias do Vaticano em latim com tradução para o italiano, transmitidas todos os domingos. No resumo de hoje: 60ª Jornada Mundial da Paz, a mensagem de Leão XIV; a saudação do Papa ao final do Concerto de Natal; o Pontífice anunciou o.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-noticias-latim.html",
+      "title": "Parolin em L’Aquila, reabertura da Catedral: sinal de renascimento",
+      "summary": "Após 17 anos, a Catedral dos Santos Máximo e Jorge, danificada pelo terremoto de 2009, voltou a receber cultos. O secretário de Estado presidiu a celebração eucarística. Quatro cardeais concelebraram, com a presença de representantes das.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/parolin-aquila-reabertura-catedral-sinal-renascimento.html",
       "published": "2026-12-20"
     },
     {
       "source": "Vatican News",
-      "title": "O Papa: o bem-estar, devemos usá-lo em benefício daqueles que estão à margem",
-      "summary": "Leão XIV celebra a missa na paróquia de São Roberto Belarmino, a última das paróquias de Roma visitadas durante o Advento, dedicada ao santo que leva seu nome de Batismo e da qual Francisco foi titular. Em uma época marcada por conflitos,.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-bem-estar-devemos-usa-lo-beneficio-outros-paroquia.html",
+      "title": "Papa Leão XIV encontra as crianças da Paróquia São Roberto Belarmino",
+      "summary": "Entre chuva, frio e um aniversário especial, o Pontífice abençoou o Menino Jesus que será colocado no presépio na noite de Natal e convidou os pequenos a compartilharem a luz da fé com quem atravessa momentos difíceis. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontra-criancas-paroquia-roberto-belarmino.html",
       "published": "2026-12-20"
     },
     {
       "source": "CNBB",
-      "title": "A obediência da fé diante da Encarnação",
-      "summary": "Dom Orani João, Cardeal Tempesta, O. Cist. Arcebispo Metropolitano de São Sebastião do Rio de Janeiro (RJ) No desdobramento contínuo do itinerário litúrgico do Ano B, a Santa Mãe Igreja nos conduz do júbilo teologal do Domingo Gaudete.",
-      "url": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/",
-      "published": "2026-12-20"
+      "title": "Papa Leão XIV nomeia administrador apostólico sede vacante para a prelazia de São Félix",
+      "summary": "O Papa Leão XIV nomeou, nesta sexta-feira, 18, um administrador apostólico para a prelazia de São Félix (MT). Dom Paulo Renato Fernandes Gonçalves de Campos, bispo de Barra do Garças (MT), conduzirá a Igreja Particular até a nomeação do.",
+      "url": "https://www.cnbb.org.br/administrador-apostolico-sede-vacante-prelazia-sao-felix/",
+      "published": "2026-12-19"
     },
     {
       "source": "CNBB",
-      "title": "A casa edificada por Deus e o sim que abre as portas ao Salvador",
-      "summary": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) Amados irmãos e irmãs, vamos nos aproximando da Solenidade do Natal do Senhor. Ao longo das semanas anteriores deste tempo sagrado, a Santa Mãe Igreja nos conduziu por um itinerário.",
-      "url": "https://www.cnbb.org.br/dom-anuar-casa-edificada-por-deus-sim-abre-portas-ao-salvador/",
+      "title": "A casa pronta para o sim que abre as portas ao Salvador",
+      "summary": "Dom Fr. Diamantino Prata de Carvalho, OFM. Bispo Emérito da Campanha (MG) Caros irmãos e irmãs, chegamos à última etapa da nossa caminhada de preparação para o Natal. No I Domingo do Advento, nós arrumamos a casa e nos colocamos nas mãos.",
+      "url": "https://www.cnbb.org.br/dom-diamantino-casa-pronta-sim-abre-as-portas-ao-salvador/",
       "published": "2026-12-19"
     },
     {
       "source": "ACI Digital",
-      "title": "O milagre eucarístico que aconteceu no Natal e mostra um coração em agonia",
-      "summary": "Um dos milagres eucarísticos mais recentes oficialmente aprovados pela Santa Sé ocorreu no Natal de 2013 na Polônia e contém tecido de um coração em agonia.",
-      "url": "https://www.acidigital.com/noticia/50684/o-milagre-eucaristico-que-aconteceu-no-natal-e-mostra-um-coracao-em-agonia",
-      "published": "2026-12-20"
+      "title": "Conheça a antiga receita de pão de Natal de um mosteiro alemão",
+      "summary": "Os trabalhos de pesquisa em mais de mil livros de uma antiga abadia na Alemanha permitiram descobrir como as religiosas preparavam pães de gengibre para celebrar o Natal.",
+      "url": "https://www.acidigital.com/noticia/50696/conheca-a-antiga-receita-de-pao-de-natal-de-um-mosteiro-alemao",
+      "published": "2026-12-21"
     },
     {
       "source": "ACI Digital",
-      "title": "é celebrado o quarto e último domingo do Advento",
-      "summary": "Celebramos hoje o quarto domingo do Advento e a Igreja reflete sobre o anúncio do nascimento de Jesus feito a Maria. Todos são convidados a imitar Maria, a “Virgem do Advento”, que desde aquele “Sim” ao anjo, por nove meses preparou humildemente sua casa e seu coração para ter em seus braços o Salvador. Em ambiente familiar, recomenda-se que todos os preparativos sejam com o firme propósito de aceitar Jesus no lar, na comunidade, no trabalho, na paróquia etc....",
-      "url": "https://www.acidigital.com/noticia/71617/quarto-e-ultimo-domingo-do-advento",
+      "title": "Leão XIV manifesta sua ‘profunda satisfação’ pelo anúncio de novas libertações em Cuba",
+      "summary": "O papa Leão XIV manifestou a sua satisfação pela decisão das autoridades cubanas de libertar um novo grupo de pessoas por ocasião do Natal.",
+      "url": "https://www.acidigital.com/noticia/71621/leao-xiv-manifesta-sua-profunda-satisfacao-pelo-anuncio-de-novas-libertacoes-em-cuba",
       "published": "2026-12-20"
     },
     {
-      "source": "Aleteia",
-      "title": "5 formas de encontrar a paz interior nos momentos difíceis",
-      "summary": "Todos nós vivenciamos na vida momentos em que os problemas parecem superar as nossas forças. O estresse, a incerteza ou a dor fazem com que seja difícil manter a calma e confiar que Deus nos guia por meio dessas experiências. Como.",
-      "url": "https://pt.aleteia.org/2026/12/18/5-formas-de-encontrar-a-paz-interior-nos-momentos-dificeis/",
-      "published": "2026-12-18"
+      "source": "Shalom",
+      "title": "Quem é Deus, quem sou eu e qual é a minha missão: rezando com a Anunciação",
+      "summary": "José Ricardo Bezerra e Felipe Bezerra 4º Domingo do Advento, Ano B (Lc 1,26-38) Chegamos ao último domingo do Advento, já às portas do Natal, e a Igreja nos entrega o Evangelho da Anunciação do anjo a Maria. É um texto muito conhecido,.",
+      "url": "https://comshalom.org/quem-e-deus-quem-sou-eu-e-qual-e-a-minha-missao-rezando-com-a-anunciacao/",
+      "published": "2026-12-19"
     }
   ],
   "closingQuote": {
-    "text": "Eis que conceberás e darás à luz um filho.",
-    "source": "Lucas 1,26-38"
+    "text": "Como posso merecer que a mãe do meu Senhor me venha visitar?",
+    "source": "Lucas 1,39-45"
   },
   "liturgyHours": {
-    "reading": "Já é hora de despertar. Com efeito, agora a salvação está mais perto de nós do que quando abraçamos a fé. A noite já vai adiantada, o dia vem chegando: despojemo-nos das ações das trevas e vistamos as armas da luz.",
+    "reading": "Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel; ele se alimentará de manteiga e de mel até quando aprender a fugir do mal e a procurar o bem.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
