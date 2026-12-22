@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-21",
-  "editionLabel": "21 de dezembro de 2026",
+  "date": "2026-12-22",
+  "editionLabel": "22 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
-    "season": "Tempo Comum",
-    "celebrationTitle": "São Pedro Canísio, presbítero e doutor da Igreja",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
-    "gospelShort": "Lc 1,39-45"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Féria do Advento (Dezembro 22)",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Lc 1,46-56"
   },
   "saint": {
-    "feast": "\udfe3 [m*] São Pedro Canísio\\, presbítero e doutor da Igreja",
-    "name": "São Pedro Canísio, doutor da Igreja",
-    "description": "Celebração litúrgica do dia: São Pedro Canísio, presbítero e doutor da Igreja.",
-    "url": "https://santo.cancaonova.com/santo/sao-pedro-canisio-doutor-da-igreja/"
+    "feast": "\udfe3 Féria do Advento (Dezembro 22)",
+    "name": "Santa Francisca Xavier Cabríni, a \"heroína dos tempos modernos\"",
+    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 22).",
+    "url": "https://santo.cancaonova.com/santo/santa-francisca-xavier-cabrini-a-heroina-dos-tempos-modernos/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,39-45)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,46-56)",
     "lines": [
-      "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia.",
-      "Entrou na casa de Zacarias e cumprimentou Isabel.",
-      "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo.",
-      "Com um grande grito, exclamou: Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!",
-      "Como posso merecer que a mãe do meu Senhor me venha visitar?",
-      "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre.",
-      "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu."
+      "Naquele tempo, Maria disse: A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque olhou para a humildade de sua serva.",
+      "Doravante todas as gerações me chamarão bem-aventurada, porque o Todo-poderoso fez grandes coisas em meu favor.",
+      "O seu nome é santo, e sua misericórdia se estende, de geração em geração, a todos os que o temem.",
+      "Ele mostrou a força de seu braço: dispersou os soberbos de coração.",
+      "Derrubou do trono os poderosos e elevou os humildes.",
+      "Encheu de bens os famintos, e despediu os ricos de mãos vazias.",
+      "Socorreu Israel, seu servo, lembrando-se de sua misericórdia, conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre."
     ],
-    "body": "39 Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40 Entrou na casa de Zacarias e cumprimentou Isabel. 41 Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42 Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43 Como posso merecer que a mãe do meu Senhor me venha visitar? 44 Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45 Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\". —",
+    "body": "Naquele tempo, 46 Maria disse: \"A minha alma engrandece o Senhor, 47 e o meu espírito se alegra em Deus, meu Salvador, 48 porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49 porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50 e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51 Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52 Derrubou do trono os poderosos e elevou os humildes. 53 Encheu de bens os famintos, e despediu os ricos de mãos vazias. 54 Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55 conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre\". 56 Maria ficou três meses com Isabel; depois voltou para casa. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Hebdomada Papae: as notícias em latim",
-      "summary": "Notícias do Vaticano em latim com tradução para o italiano, transmitidas todos os domingos. No resumo de hoje: 60ª Jornada Mundial da Paz, a mensagem de Leão XIV; a saudação do Papa ao final do Concerto de Natal; o Pontífice anunciou o.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-noticias-latim.html",
-      "published": "2026-12-20"
+      "title": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
+      "summary": "Em sua primeira saudação como Decano do Colégio Cardinalício, o cardeal assegurou ao Papa, na audiência de hoje, 21 de dezembro, para as felicitações de Natal à Cúria Romana, \"o compromisso com uma colaboração leal e generosa\". \"Estas são.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html",
+      "published": "2026-12-21"
     },
     {
       "source": "Vatican News",
-      "title": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
-      "summary": "Nas felicitações de Natal aos funcionários da Santa Sé e do Governatorato do Estado da Cidade do Vaticano, Leão XIV os convidou a refletir sobre a forma como trabalham e como se relacionam com os colegas e superiores. Convidou a \"não.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-felicitacoes-natal-funcionarios-santa-se-governatorato.html",
+      "title": "Papa à Cúria Romana: combater os abusos é uma forma indispensável de servir a esperança",
+      "summary": "No tradicional encontro para as felicitações natalinas, Leão XIV convidou os colaboradores da Cúria Romana e do Governatorato a refletirem sobre a Igreja como organismo vivo, a virtude da esperança e a gratidão. O Pontífice pediu.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-curia-romana-felicitacao-natal-2026-combater-abuso.html",
       "published": "2026-12-21"
     },
     {
       "source": "CNBB",
-      "title": "Missão da Família ganha destaque na Igreja",
-      "summary": "Dom Paulo Mendes Peixoto Arcebispo de Uberaba (MG) A palavra missão significa compromisso e responsabilidade. A família deve ser e ter tudo isso no caminho de sua história, porque nela existe um conjunto de valores, de propósitos e de.",
-      "url": "https://www.cnbb.org.br/missao-da-familia/",
+      "title": "Visitas a brasileiros no exterior e articulação sinodal marcam trabalho da Comissão para a Ação",
+      "summary": "Escuta, proximidade e articulação pastoral foram expressões norteadoras do trabalho da Comissão Episcopal para a Ação Missionária e a Cooperação Intereclesial da CNBB, neste ano de 2026. As visitas da Pastoral dos Brasileiros no Exterior.",
+      "url": "https://www.cnbb.org.br/trabalho-comissao-acao-missionaria-da-cnbb-em-2026/",
       "published": "2026-12-21"
     },
     {
       "source": "CNBB",
-      "title": "Retrospectiva 2026: Comissão para a Animação Bíblico-Catequética fortalece ações de formação e",
-      "summary": "A formação de catequistas, o fortalecimento da Animação Bíblica da Pastoral e a consolidação da Iniciação à Vida Cristã marcaram a atuação da Comissão para a Animação Bíblico-Catequética da CNBB em 2026. Ao longo do ano, a Comissão.",
-      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-animacao-biblico-catequetica-fortalece-acoes-de-formacao-e-evangelizacao/",
+      "title": "Confissão no Advento ganha destaque na Igreja",
+      "summary": "Cardeal Orani João Tempesta, O. Cist. Arcebispo Metropolitano de São Sebastião do Rio de Janeiro (RJ) Refletindo sobre a Confissão no Tempo do Advento é importante aprofundar o sentido do Sacramento da Confissão. Pecado é uma ofensa a.",
+      "url": "https://www.cnbb.org.br/cardeal-orani-confissao-no-advento/",
       "published": "2026-12-21"
     },
     {
       "source": "ACI Digital",
-      "title": "Às vésperas do Natal, bispo encoraja peregrinos a voltar à Terra Santa",
-      "summary": "Os preparativos para as celebrações de Natal estão em andamento em cidades e vilas cristãs por toda a Terra Santa, em meio a sinais de uma volta gradual de peregrinos, depois de um declínio acentuado no turismo religioso desde o início da guerra na região em outubro de 2023....",
-      "url": "https://www.acidigital.com/noticia/71629/as-vesperas-do-natal-bispo-encoraja-peregrinos-a-voltar-a-terra-santa",
-      "published": "2026-12-21"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Igreja de São Pedro dos Clérigos em Mariana é tombada pelo Iphan",
-      "summary": "A igreja de São Pedro dos Clérigos, em Mariana (MG), recebeu o tombamento provisório do Instituto do Patrimônio Histórico e Artístico Nacional (Iphan).",
-      "url": "https://www.acidigital.com/noticia/71631/igreja-de-sao-pedro-dos-clerigos-em-mariana-e-tombada-pelo-iphan",
-      "published": "2026-12-21"
+      "title": "Cristo apareceu a duas santas chamadas “Catarina” no Natal",
+      "summary": "Na história da Igreja, duas santas chamadas Catarina têm em comum não apenas o mesmo nome, mas também um evento importante que marcou suas vidas durante a celebração do Natal, apesar do fato de terem vivido em épocas diferentes. Elas são.",
+      "url": "https://www.acidigital.com/noticia/56981/cristo-apareceu-a-duas-santas-chamadas-catarina-no-natal",
+      "published": "2026-12-22"
     },
     {
       "source": "Aleteia",
-      "title": "Não farás! 10 mandamentos da etiqueta natalina",
-      "summary": "O Natal é a estação da paz, da boa vontade e de amar o próximo. Tudo muito simples até o momento em que o seu cunhado, depois de três taças de vinho, decide explicar o que há de errado com o mundo. Some a isso um peru que está demorando.",
-      "url": "https://pt.aleteia.org/2026/12/21/nao-faras-10-mandamentos-da-etiqueta-natalina/",
+      "title": "O dia em que o túmulo de São Pedro foi redescoberto.",
+      "summary": "Na manhã de 24 de dezembro, véspera de Natal, o Papa Pio XII fechou solenemente a Porta Santa da Basílica de São Pedro diante de uma vasta multidão, concluindo o Grande Jubileu de 1950. Em seguida, recebeu o Colégio Cardinalício, a.",
+      "url": "https://pt.aleteia.org/2026/12/21/o-dia-em-que-o-tumulo-de-sao-pedro-foi-redescoberto/",
+      "published": "2026-12-21"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Irã proíbe enfeites de Natal em estabelecimentos comerciais de Teerã",
+      "summary": "Às vésperas da celebração do nascimento de Jesus, autoridades iranianas ordenaram que cafés e restaurantes deixem de utilizar árvores natalinas, luzes e outros adornos associados ao Natal. A medida se insere em um contexto de crescentes.",
+      "url": "https://gaudiumpress.org/content/ira-proibe-enfeites-de-natal-em-estabelecimentos-comerciais-de-teera/",
       "published": "2026-12-21"
     }
   ],
   "closingQuote": {
-    "text": "Como posso merecer que a mãe do meu Senhor me venha visitar?",
-    "source": "Lucas 1,39-45"
+    "text": "O Todo-poderoso fez grandes coisas em meu favor.",
+    "source": "Lucas 1,46-56"
   },
   "liturgyHours": {
-    "reading": "Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel; ele se alimentará de manteiga e de mel até quando aprender a fugir do mal e a procurar o bem.",
+    "reading": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a salvação.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
