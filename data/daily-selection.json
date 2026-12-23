@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-22",
-  "editionLabel": "22 de dezembro de 2026",
+  "date": "2026-12-23",
+  "editionLabel": "23 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
     "season": "Tempo Comum",
-    "celebrationTitle": "22 de dezembro de 2026 - Tempo Comum",
+    "celebrationTitle": "23 de dezembro de 2026 - Tempo Comum",
     "colorName": "verde",
     "cssColor": "#2E7D32",
-    "gospelShort": "Lc 1,46-56"
+    "gospelShort": "Lc 1,57-66"
   },
   "saint": {
-    "feast": "\udfe3 Féria do Advento (Dezembro 22)",
-    "name": "Santa Francisca Xavier Cabríni, a \"heroína dos tempos modernos\"",
-    "description": "Celebração litúrgica do dia: 22 de dezembro de 2026 - Tempo Comum.",
-    "url": "https://santo.cancaonova.com/santo/santa-francisca-xavier-cabrini-a-heroina-dos-tempos-modernos/"
+    "feast": "\udfe3 [m*] São João de Quenty\\, presbítero",
+    "name": "São João Câncio, um homem de grandes virtudes",
+    "description": "Celebração litúrgica do dia: 23 de dezembro de 2026 - Tempo Comum.",
+    "url": "https://santo.cancaonova.com/santo/sao-joao-cancio-um-homem-de-grandes-virtudes/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,46-56)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,57-66)",
     "lines": [
-      "Naquele tempo, Maria disse: A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque olhou para a humildade de sua serva.",
-      "Doravante todas as gerações me chamarão bem-aventurada, porque o Todo-poderoso fez grandes coisas em meu favor.",
-      "O seu nome é santo, e sua misericórdia se estende, de geração em geração, a todos os que o temem.",
-      "Ele mostrou a força de seu braço: dispersou os soberbos de coração.",
-      "Derrubou do trono os poderosos e elevou os humildes.",
-      "Encheu de bens os famintos, e despediu os ricos de mãos vazias.",
-      "Socorreu Israel, seu servo, lembrando-se de sua misericórdia, conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre."
+      "Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho.",
+      "Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela.",
+      "No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias.",
+      "Ele vai chamar-se João. Os outros disseram: Não existe nenhum parente teu com esse nome! Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse.",
+      "Zacarias pediu uma tabuinha, e escreveu: João é o seu nome. No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus.",
+      "Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia.",
+      "E todos os que ouviam a notícia, ficavam pensando: O que virá a ser este menino? De fato, a mão do Senhor estava com ele."
     ],
-    "body": "Naquele tempo, 46 Maria disse: \"A minha alma engrandece o Senhor, 47 e o meu espírito se alegra em Deus, meu Salvador, 48 porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49 porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50 e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51 Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52 Derrubou do trono os poderosos e elevou os humildes. 53 Encheu de bens os famintos, e despediu os ricos de mãos vazias. 54 Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55 conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre\". 56 Maria ficou três meses com Isabel; depois voltou para casa. —",
+    "body": "57 Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58 Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela. 59 No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60 A mãe porém disse: \"Não! Ele vai chamar-se João.\" 61 Os outros disseram: \"Não existe nenhum parente teu com esse nome!\" 62 Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63 Zacarias pediu uma tabuinha, e escreveu: \"João é o seu nome.\" 64 No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus. 65 Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66 E todos os que ouviam a notícia, ficavam pensando: \"O que virá a ser este menino?\" De fato, a mão do Senhor estava com ele. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Shevchuk agradece ao Papa: “Sob os escombros, uma centelha de luz”",
-      "summary": "Líder da Igreja Greco-Católica Ucraniana destaca a coragem silenciosa de quem continua sendo portador de esperança em meio à guerra. Em entrevista, agradece a Leão XIV pela mediação que possibilitou o retorno de mais de mil prisioneiros.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/shevchuk-ucrania-russia-paz-papa-leao-criancas-luz-belem.html",
+      "title": "Imagens 3D de Leão XIV em telões em Roma e Milão",
+      "summary": "De 23 de dezembro a 2 de janeiro, graças à colaboração entre o Dicastério para a Comunicação e a plataforma Selfiestreet, fotografias oficiais do Papa serão exibidas com efeito 3D em diversos telões em Roma e Milão. A programação começa.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/leao-xiv-dicasterio-comunicacao-imagens-roma-milao.html",
       "published": "2026-12-22"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV unifica a Pontifícia Academia das Ciências e a das Ciências Sociais",
-      "summary": "Foram publicados hoje, 22 de dezembro, os novos Estatutos das duas Academias, aprovados por Leão XIV e acompanhados de um quirógrafo, no qual o Papa determina que sejam reunidas na nova “Pontifícia Academia das Ciências e das Ciências.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-unifica-a-pontificia-academia-das-ciencias-vaticano.html",
-      "published": "2026-12-22"
+      "title": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
+      "summary": "Em sua primeira saudação como Decano do Colégio Cardinalício, o cardeal assegurou ao Papa, na audiência de hoje, 21 de dezembro, para as felicitações de Natal à Cúria Romana, \"o compromisso com uma colaboração leal e generosa\". \"Estas são.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html",
+      "published": "2026-12-21"
     },
     {
       "source": "CNBB",
-      "title": "Com 19 pareceres, Comissão para a Doutrina da Fé contribui para fidelidade e integridade na tra",
-      "summary": "Entre os materiais que foram revisados em 2026, destacam-se o texto final das Diretrizes Gerais da Ação Evangelizadora da Igreja no Brasil, aprovado na 62ª Assembleia Geral; o texto base e o roteiro para Hora Santa do XIX Congresso.",
-      "url": "https://www.cnbb.org.br/pareceres-comissao-doutrina-da-fe-fidelidade-integridade-transmissao-magisterio/",
-      "published": "2026-12-22"
+      "title": "Missão da Família ganha destaque na Igreja",
+      "summary": "Dom Paulo Mendes Peixoto Arcebispo de Uberaba (MG) A palavra missão significa compromisso e responsabilidade. A família deve ser e ter tudo isso no caminho de sua história, porque nela existe um conjunto de valores, de propósitos e de.",
+      "url": "https://www.cnbb.org.br/missao-da-familia/",
+      "published": "2026-12-21"
     },
     {
-      "source": "CNBB",
-      "title": "Em 2026, Comissão para a Ação Sociotransformadora fortalece integração pastoral e presença nas",
-      "summary": "Processos, iniciativas e eventos traduziram o esforço pelo fortalecimento da articulação nacional e do Projeto Popular \"O Brasil que queremos: o Bem-viver dos povos\"; pela consolidação da formação na Dimensão Social da Fé; pela afirmação.",
-      "url": "https://www.cnbb.org.br/retrospectiva-2026-acao-sociotransformadora-integracao-pastoral-presenca-bases/",
+      "source": "ACI Digital",
+      "title": "Missa de Natal de Leão XIV terá orações em cinco idiomas e canções natalinas tradicionais",
+      "summary": "O livreto da Missa de Natal que Leão XIV vai rezar no Vaticano tem orações em cinco idiomas e canções tradicionais da celebração.",
+      "url": "https://www.acidigital.com/noticia/71663/missa-de-natal-de-leao-xiv-tera-oracoes-em-cinco-idiomas-e-cancoes-natalinas-tradicionais",
       "published": "2026-12-22"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV unifica pontifícias academias de ciências e de ciências sociais",
-      "summary": "A reforma estabelece uma estrutura comum para ambas as academias, embora elas mantenham duas seções distintas para preservar sua identidade, autonomia científica e tradição histórica.",
-      "url": "https://www.acidigital.com/noticia/71653/leao-xiv-unifica-pontificias-academias-de-ciencias-e-de-ciencias-sociais",
-      "published": "2026-12-22"
+      "title": "Conheça a imagem do Menino Jesus à qual padre Pio rezava todos os dias",
+      "summary": "São Pio de Pietrelcina era muito devoto de uma imagem especial do Menino Jesus que tinha em sua cela em San Giovanni Rotondo, onde vivia. O santo dos estigmas a chamava de Bambinello dei baci (Menininho dos beijos), porque todas as vezes.",
+      "url": "https://www.acidigital.com/noticia/50611/conheca-a-imagem-do-menino-jesus-a-qual-padre-pio-rezava-todos-os-dias",
+      "published": "2026-12-23"
     },
     {
-      "source": "ACI Digital",
-      "title": "Trump quer subsidiar famílias que cuidam dos filhos em casa",
-      "summary": "As novas regras propostas concederiam subsídios para cuidados infantis a casais em que um dos cônjuges fica em casa cuidando dos filhos.",
-      "url": "https://www.acidigital.com/noticia/71647/trump-quer-subsidiar-familias-que-cuidam-dos-filhos-em-casa",
+      "source": "Shalom",
+      "title": "Casa de Retiro São João Paulo II inicia construção de novo bloco de hospedagem",
+      "summary": "Com previsão de conclusão para dezembro de 2027, a obra ampliará a capacidade de acolhimento do espaço formativo da Comunidade Shalom para 156 pessoas.",
+      "url": "https://comshalom.org/casa-de-retiro-sao-joao-paulo-ii-obras-bloco-b/",
       "published": "2026-12-22"
     },
     {
       "source": "Aleteia",
-      "title": "Não farás! 10 mandamentos da etiqueta natalina",
-      "summary": "O Natal é a estação da paz, da boa vontade e de amar o próximo. Tudo muito simples até o momento em que o seu cunhado, depois de três taças de vinho, decide explicar o que há de errado com o mundo. Some a isso um peru que está demorando.",
-      "url": "https://pt.aleteia.org/2026/12/21/nao-faras-10-mandamentos-da-etiqueta-natalina/",
-      "published": "2026-12-21"
+      "title": "A dor não é o ponto final da sua história",
+      "summary": "Há momentos na vida em que a dor parece maior do que a nossa capacidade de suportá-la. Dias em que levantar da cama exige um esforço imenso, em que o futuro perde o brilho e até mesmo as coisas que antes nos traziam alegria parecem.",
+      "url": "https://pt.aleteia.org/2026/12/22/a-dor-nao-e-o-ponto-final-da-sua-historia/",
+      "published": "2026-12-22"
     }
   ],
   "closingQuote": {
-    "text": "O Todo-poderoso fez grandes coisas em meu favor.",
-    "source": "Lucas 1,46-56"
+    "text": "Nascimento de João Batista.",
+    "source": "Lucas 1,57-66"
   },
   "liturgyHours": {
-    "reading": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a salvação.",
+    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
