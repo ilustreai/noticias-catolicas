@@ -39,16 +39,23 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Português percorreu mais de 5 mil quilômetros para encontrar Leão XIV",
-      "summary": "Márcio Almeida, natural de Alfarim, em Sesimbra, partiu em 27 de setembro do Santuário de Nossa Senhora do Cabo Espichel. Após 85 dias de caminhada por quatro países, chegou ao Vaticano, trazendo consigo as intenções e orações das pessoas.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/portugal-marcio-almeida-5-mil-quilometros-vaticano-leao-xiv.html",
-      "published": "2026-12-23"
+      "title": "Shevchuk agradece ao Papa: “Sob os escombros, uma centelha de luz”",
+      "summary": "Líder da Igreja Greco-Católica Ucraniana destaca a coragem silenciosa de quem continua sendo portador de esperança em meio à guerra. Em entrevista, agradece a Leão XIV pela mediação que possibilitou o retorno de mais de mil prisioneiros.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/shevchuk-ucrania-russia-paz-papa-leao-criancas-luz-belem.html",
+      "published": "2026-12-22"
     },
     {
       "source": "Vatican News",
-      "title": "Rezem pela paz e pela reconciliação, pede futuro cardeal da Etiópia",
-      "summary": "Entre os novos cardeais indicados pelo Papa para o próximo Consistório está o metropolita de Adis Abeba. Ao término da Assembleia Geral dos Bispos do país, ele compartilha as preocupações com as “situações difíceis e complexas do nosso.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/etiopia-cardeal-anunciadotesfaye-tadesse-gebresilasie.html",
+      "title": "Papa Leão: Natal, Deus vem ao encontro do homem",
+      "summary": "\"O Verbo, que estava junto de Deus e era Deus, sem renunciar à sua soberania, aproxima-se do homem, tornando-se tão íntimo dele a ponto de assumir a sua própria condição. É isso que nos revela o Menino nascido em Belém da Virgem Maria\",.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html",
+      "published": "2026-12-23"
+    },
+    {
+      "source": "CNBB",
+      "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacion",
+      "summary": "A Comissão Episcopal para os Ministérios Ordenados e a Vida Consagrada da CNBB desenvolveu, ao longo de 2026, uma série de iniciativas voltadas à formação, ao acompanhamento e à promoção das diferentes vocações e ministérios na Igreja no.",
+      "url": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/",
       "published": "2026-12-23"
     },
     {
@@ -59,32 +66,25 @@
       "published": "2026-12-22"
     },
     {
-      "source": "CNBB",
-      "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
-      "summary": "Comissão Episcopal para a Liturgia da CNBB dedicou-se neste ano de 2026 a ações de articulação pastoral, diálogo e à formação e acompanhamento do povo de Deus quanto à celebração dos mistérios da fé católica. Já nos três setores da.",
-      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
-      "published": "2026-12-23"
-    },
-    {
       "source": "ACI Digital",
-      "title": "Dez santos padroeiros que podem te ajudar na cozinha neste Natal",
-      "summary": "Quando se aproxima a comemoração do nascimento de Jesus, o costume familiar de receber o Natal ao redor da mesa pode exigir experiência na cozinha, o que só alguns têm. Pode lhes interessar esta lista dos santos que foram especialistas na.",
-      "url": "https://www.acidigital.com/noticia/50616/dez-santos-padroeiros-que-podem-te-ajudar-na-cozinha-neste-natal",
-      "published": "2026-12-23"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Leão XIV unifica pontifícias academias de ciências e de ciências sociais",
-      "summary": "A reforma estabelece uma estrutura comum para ambas as academias, embora elas mantenham duas seções distintas para preservar sua identidade, autonomia científica e tradição histórica.",
-      "url": "https://www.acidigital.com/noticia/71653/leao-xiv-unifica-pontificias-academias-de-ciencias-e-de-ciencias-sociais",
+      "title": "Missa de Natal de Leão XIV terá orações em cinco idiomas e canções natalinas tradicionais",
+      "summary": "O livreto da Missa de Natal que Leão XIV vai rezar no Vaticano tem orações em cinco idiomas e canções tradicionais da celebração.",
+      "url": "https://www.acidigital.com/noticia/71663/missa-de-natal-de-leao-xiv-tera-oracoes-em-cinco-idiomas-e-cancoes-natalinas-tradicionais",
       "published": "2026-12-22"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Conheça a imagem do Menino Jesus à qual padre Pio rezava todos os dias",
+      "summary": "São Pio de Pietrelcina era muito devoto de uma imagem especial do Menino Jesus que tinha em sua cela em San Giovanni Rotondo, onde vivia. O santo dos estigmas a chamava de Bambinello dei baci (Menininho dos beijos), porque todas as vezes.",
+      "url": "https://www.acidigital.com/noticia/50611/conheca-a-imagem-do-menino-jesus-a-qual-padre-pio-rezava-todos-os-dias",
+      "published": "2026-12-23"
     },
     {
       "source": "Aleteia",
-      "title": "Ainda vai a tempo: neste Natal, aproveite esta graça especial do Ano Jubilar de São Francisco",
-      "summary": "Durante este último ano, a Igreja Católica vem celebrando de maneira especial a vida e o legado de São Francisco de Assis, já que em 2026 se completa o 800º aniversário da morte de São Francisco. O Papa Leão XIV promulgou um Ano Jubilar.",
-      "url": "https://pt.aleteia.org/2026/12/22/ainda-vai-a-tempo-neste-natal-aproveite-esta-graca-especial-do-ano-jubilar-de-sao-francisco/",
-      "published": "2026-12-22"
+      "title": "A filha ficou doente e ele fez uma promessa a Nossa Senhora. Há 7 anos, ele a cumpre todos no",
+      "summary": "Há promessas que nascem nos momentos mais difíceis da vida. São feitas quando o medo aperta o coração, quando não sabemos o que fazer e quando a única coisa que nos resta é confiar. Foi precisamente de uma dessas situações que nasceu uma.",
+      "url": "https://pt.aleteia.org/2026/12/23/a-filha-ficou-doente-e-ele-fez-uma-promessa-a-nossa-senhora-ha-sete-anos-cumpre-a-de-uma-forma-emocionante/",
+      "published": "2026-12-23"
     }
   ],
   "closingQuote": {
