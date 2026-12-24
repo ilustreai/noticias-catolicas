@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Féria do Advento (Dezembro 24)",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
+    "season": "Tempo Comum",
+    "celebrationTitle": "24 de dezembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
     "gospelShort": "Lc 1,67-79 e Mt 1,1-25"
   },
   "saint": {
     "feast": "\udfe3 Féria do Advento (Dezembro 24)",
     "name": "Santa Paula Cerioli, uma mulher de maternidade alargada",
-    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 24).",
+    "description": "Celebração litúrgica do dia: 24 de dezembro de 2026 - Tempo Comum.",
     "url": "https://santo.cancaonova.com/santo/santa-paula-cerioli-uma-mulher-de-maternidade-alargada/"
   },
   "gospel": {
@@ -39,52 +39,52 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV preside a Missa na Noite de Natal na Basílica de São Pedro",
-      "summary": "A celebração terá início às 22h desta quinta-feira, 24 de dezembro, no Vaticano, com transmissão ao vivo, também com comentários em português. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-preside-missa-noite-natal-basilica-sao-pedro.html",
+      "title": "Entrevista com o cardeal Sérgio da Rocha: “eu mudo de casa, mas não mudo de família”",
+      "summary": "Em entrevista ao padre Luiz Miguel Modino, para o Vatican News, o cardeal Sérgio da Rocha nomeado pelo Papa Leão como arcebispo de São Paulo, fala do momento que está vivendo, suas expectativas para a nova missão e o agradecimento ao povo.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entrevista-cardeal-sergio-rocha-mudo-casa.html",
       "published": "2026-12-24"
     },
     {
       "source": "Vatican News",
-      "title": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
-      "summary": "Cerca de trezentas crianças de uma escola em Cápua entraram na Sala Paulo VI, na manhã de quarta-feira, 23 de dezembro, vestidas de Papai Noel para participar da Audiência Geral — a última antes do Natal — e ouvir a catequese de Leão XIV.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
+      "title": "Mattarella ao Papa: o Natal nos lembra que a paz é fruto de escolhas conscientes",
+      "summary": "Em sua mensagem a Leão XIV por ocasião do Natal, o presidente italiano expressou a esperança de que, nestes dias festivos e solenes, as consciências, tocadas pelos apelos do Pontífice, \"saibam redescobrir as razões do diálogo e da.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/mattarella-mensagem-natal-papa-leao-xiv.html",
       "published": "2026-12-24"
     },
     {
       "source": "CNBB",
-      "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
-      "summary": "\"Amados irmãos e irmãs de todo o Brasil eu vos anuncio uma grande alegria\", com as mesmas palavras que o anjo anunciou o nascimento de Jesus em Belém, o arcebispo de Porto Alegre (RS) e presidente da Conferência Nacional dos Bispos do.",
-      "url": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/",
-      "published": "2026-12-24"
+      "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
+      "summary": "Comissão Episcopal para a Liturgia da CNBB dedicou-se neste ano de 2026 a ações de articulação pastoral, diálogo e à formação e acompanhamento do povo de Deus quanto à celebração dos mistérios da fé católica. Já nos três setores da.",
+      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
+      "published": "2026-12-23"
     },
     {
-      "source": "ACI Digital",
-      "title": "A história da salvação é a busca incessante de Deus pelo homem perdido, diz Leão XIV",
-      "summary": "O papa dedicou a última audiência geral antes do Natal a falar sobre o significado do “mistério” do nascimento de Jesus Cristo.",
-      "url": "https://www.acidigital.com/noticia/71667/a-historia-da-salvacao-e-a-busca-incessante-de-deus-pelo-homem-perdido-diz-leao-xiv",
+      "source": "CNBB",
+      "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacion",
+      "summary": "A Comissão Episcopal para os Ministérios Ordenados e a Vida Consagrada da CNBB desenvolveu, ao longo de 2026, uma série de iniciativas voltadas à formação, ao acompanhamento e à promoção das diferentes vocações e ministérios na Igreja no.",
+      "url": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/",
       "published": "2026-12-23"
     },
     {
       "source": "ACI Digital",
-      "title": "Dez santos padroeiros que podem te ajudar na cozinha neste Natal",
-      "summary": "Quando se aproxima a comemoração do nascimento de Jesus, o costume familiar de receber o Natal ao redor da mesa pode exigir experiência na cozinha, o que só alguns têm. Pode lhes interessar esta lista dos santos que foram especialistas na.",
-      "url": "https://www.acidigital.com/noticia/50616/dez-santos-padroeiros-que-podem-te-ajudar-na-cozinha-neste-natal",
-      "published": "2026-12-23"
-    },
-    {
-      "source": "Aleteia",
-      "title": "“Trazer a paz para a minha casa”: a missão de Lison, 12 anos",
-      "summary": "Na sala da família Delhomelle, em Sotteville-lès-Rouen (Sena Marítimo), uma pequena chama queima desde o domingo, 13 de dezembro. Os quatro membros da família velam por ela com cuidado, revezando-se para trocar as velas antes que se.",
-      "url": "https://pt.aleteia.org/2026/12/23/trazer-a-paz-para-a-minha-casa-a-missao-de-lison-12-anos/",
-      "published": "2026-12-23"
-    },
-    {
-      "source": "Aleteia",
-      "title": "O que aconteceu quando o Papai Noel foi a Nárnia?",
-      "summary": "O leão, a feiticeira e o guarda-roupa, de autoria de C.S. Lewis, é um dos livros infantis mais amados e mais vendidos de todos os tempos. Quando Lúcia chega a Nárnia por meio de um guarda-roupa mágico, ela mergulha em um mundo de neve e.",
-      "url": "https://pt.aleteia.org/2026/12/24/o-que-aconteceu-quando-o-papai-noel-foi-a-narnia/",
+      "title": "As calendas de Natal servem para firmar a fé na divindade e na humanidade de Jesus, diz padre",
+      "summary": "Na Missa da Noite de Natal, em 24 de dezembro, é entoado o hino das calendas, que anuncia o nascimento de Jesus. Trata-se de uma tradição antiga e, segundo o padre Rafhael Maciel, liturgista da arquidiocese de Fortaleza (CE), “as calendas.",
+      "url": "https://www.acidigital.com/noticia/60619/as-calendas-de-natal-servem-para-firmar-a-fe-na-divindade-e-na-humanidade-de-jesus-diz-padre",
       "published": "2026-12-24"
+    },
+    {
+      "source": "Shalom",
+      "title": "O Natal do Senhor: uma data cuja essência não deve ser esquecida",
+      "summary": "Quando se fala do Natal do Senhor, volto sempre minha memória para as cenas em torno do evento da Encarnação e Nascimento de Jesus Cristo...",
+      "url": "https://comshalom.org/o-natal-do-senhor-uma-data-cuja-essencia-nao-deve-ser-esquecida/",
+      "published": "2026-12-24"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Como a debilidade humana deu origem ao progresso",
+      "summary": "As conquistas mais recentes do homem contemporâneo fornecem elementos para uma consideração particular. Foto: Brandon Romanchuk/ Unsplash Redação ( 23/12/2026 17:12 , Gaudium Press ) “Alexa! Abaixe o volume. Siri! Ligue para a Júlia”.",
+      "url": "https://gaudiumpress.org/content/como-a-debilidade-humana-deu-origem-ao-progresso/",
+      "published": "2026-12-23"
     }
   ],
   "closingQuote": {
