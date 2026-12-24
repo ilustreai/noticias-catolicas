@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-23",
-  "editionLabel": "23 de dezembro de 2026",
+  "date": "2026-12-24",
+  "editionLabel": "24 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
-    "season": "Tempo Comum",
-    "celebrationTitle": "São João de Quenty, presbítero",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
-    "gospelShort": "Lc 1,57-66"
+    "rank": "tempo",
+    "season": "Advento",
+    "celebrationTitle": "Féria do Advento (Dezembro 24)",
+    "colorName": "roxo",
+    "cssColor": "#7B2D26",
+    "gospelShort": "Lc 1,67-79 e Mt 1,1-25"
   },
   "saint": {
-    "feast": "\udfe3 [m*] São João de Quenty\\, presbítero",
-    "name": "São João Câncio, um homem de grandes virtudes",
-    "description": "Celebração litúrgica do dia: São João de Quenty, presbítero.",
-    "url": "https://santo.cancaonova.com/santo/sao-joao-cancio-um-homem-de-grandes-virtudes/"
+    "feast": "\udfe3 Féria do Advento (Dezembro 24)",
+    "name": "Santa Paula Cerioli, uma mulher de maternidade alargada",
+    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 24).",
+    "url": "https://santo.cancaonova.com/santo/santa-paula-cerioli-uma-mulher-de-maternidade-alargada/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,57-66)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,67-79 e Mt 1,1-25)",
     "lines": [
-      "Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho.",
-      "Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela.",
-      "No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias.",
-      "Ele vai chamar-se João. Os outros disseram: Não existe nenhum parente teu com esse nome! Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse.",
-      "Zacarias pediu uma tabuinha, e escreveu: João é o seu nome. No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus.",
-      "Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia.",
-      "E todos os que ouviam a notícia, ficavam pensando: O que virá a ser este menino? De fato, a mão do Senhor estava com ele."
+      "Naquele tempo, Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo: Bendito seja o Senhor, Deus de Israel, porque a seu povo visitou e libertou.",
+      "Fez aparecer para nós uma força de salvação na casa de seu servo Davi, como tinha prometido desde outrora, pela boca de seus santos profetas, para nos salvar dos nossos inimigos e da mão de todos os que nos odeiam.",
+      "Ele usou de misericórdia para com nossos pais, recordando-se de sua santa aliança e do juramento que fez a nosso pai Abraão, para conceder-nos, que, sem temor e libertos das mãos dos inimigos, nós o sirvamos, com santidade e justiça, em sua presença, todos os nossos dias.",
+      "E tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos, anunciando ao seu povo a salvação, pelo perdão dos seus pecados.",
+      "Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará, para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz. Missa da Vigília Evangelho (Mt ,-25) - Aleluia, Aleluia, Aleluia.",
+      "Amanhã será varrida da terra a iniquidade e sobre nós há de reinar o Salvador do mundo.",
+      "Proclamação do Evangelho de Jesus Cristo + segundo Mateus - Glória a vós, Senhor."
     ],
-    "body": "57 Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58 Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela. 59 No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60 A mãe porém disse: \"Não! Ele vai chamar-se João.\" 61 Os outros disseram: \"Não existe nenhum parente teu com esse nome!\" 62 Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63 Zacarias pediu uma tabuinha, e escreveu: \"João é o seu nome.\" 64 No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus. 65 Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66 E todos os que ouviam a notícia, ficavam pensando: \"O que virá a ser este menino?\" De fato, a mão do Senhor estava com ele. —",
+    "body": "Naquele tempo, 67 Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo: 68 \"Bendito seja o Senhor, Deus de Israel, porque a seu povo visitou e libertou. 69 Fez aparecer para nós uma força de salvação na casa de seu servo Davi, 70 como tinha prometido desde outrora, pela boca de seus santos profetas, 71 para nos salvar dos nossos inimigos e da mão de todos os que nos odeiam. 72 Ele usou de misericórdia para com nossos pais, recordando-se de sua santa aliança 73 e do juramento que fez a nosso pai Abraão, para conceder-nos, 74 que, sem temor e libertos das mãos dos inimigos, nós o sirvamos, 75 com santidade e justiça, em sua presença, todos os nossos dias. 76 E tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos, 77 anunciando ao seu povo a salvação, pelo perdão dos seus pecados. 78 Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará, 79 para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz.\" Missa da Vigília Evangelho (Mt 1,1-25) - Aleluia, Aleluia, Aleluia. - Amanhã será varrida da terra a iniquidade e sobre nós há de reinar o Salvador do mundo. Proclamação do Evangelho de Jesus Cristo + segundo Mateus - Glória a vós, Senhor. Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão. 2 Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos. 3 Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram; 4 Aram gerou Aminadab; Aminadab gerou Naasson; Naasson Gerou Salmon; 5 Salmon gerou Booz, cuja mãe era Raab. Booz gerou Jobed, cuja mãe era Rute. Jobed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias. 7 Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; 8 Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; 9 Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; 10 Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias. 11 Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia. 12 Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; 13 Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor; 14 Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud; 15 Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó. 16 Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo. 17 Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze. 18 A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19 José, seu marido, era justo e, não querendo denunciá-Ia, resolveu abandonar Maria, em segredo. 20 Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: \"José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21 Ela dará à luz um filho e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados\". 22 Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23 \"Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco\", 24 Quando acordou, José fez conforme o anjo do Senhor havia mandado: e aceitou sua esposa. 25 E sem ter relações com ela, Maria deu à luz um filho. E José deu ao Menino o nome de Jesus. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,60 +39,56 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Português percorreu mais de 5 mil quilômetros para encontrar Leão XIV",
-      "summary": "Márcio Almeida, natural de Alfarim, em Sesimbra, partiu em 27 de setembro do Santuário de Nossa Senhora do Cabo Espichel. Após 85 dias de caminhada por quatro países, chegou ao Vaticano, trazendo consigo as intenções e orações das pessoas.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/portugal-marcio-almeida-5-mil-quilometros-vaticano-leao-xiv.html",
+      "title": "Papa Leão: Natal, Deus vem ao encontro do homem",
+      "summary": "\"O Verbo, que estava junto de Deus e era Deus, sem renunciar à sua soberania, aproxima-se do homem, tornando-se tão íntimo dele a ponto de assumir a sua própria condição. É isso que nos revela o Menino nascido em Belém da Virgem Maria\",.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html",
       "published": "2026-12-23"
     },
     {
       "source": "Vatican News",
-      "title": "Rezem pela paz e pela reconciliação, pede futuro cardeal da Etiópia",
-      "summary": "Entre os novos cardeais indicados pelo Papa para o próximo Consistório está o metropolita de Adis Abeba. Ao término da Assembleia Geral dos Bispos do país, ele compartilha as preocupações com as “situações difíceis e complexas do nosso.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/etiopia-cardeal-anunciadotesfaye-tadesse-gebresilasie.html",
+      "title": "Parolin no Bambino Gesù: “trago a vocês a bênção do Papa Leão”",
+      "summary": "O cardeal secretário de Estado visitou na tarde desta terça-feira, 22 de dezembro, a unidade do Gianicolo, onde se reuniu com médicos, dirigentes e pequenos pacientes. “O hospital”, disse ele, “é o melhor lugar para acolher Jesus”. Leia.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/parolin-bambino-gesu-trago-bencao-papa-leao.html",
       "published": "2026-12-23"
     },
     {
       "source": "CNBB",
-      "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
-      "summary": "Comissão Episcopal para a Liturgia da CNBB dedicou-se neste ano de 2026 a ações de articulação pastoral, diálogo e à formação e acompanhamento do povo de Deus quanto à celebração dos mistérios da fé católica. Já nos três setores da.",
-      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
-      "published": "2026-12-23"
-    },
-    {
-      "source": "CNBB",
-      "title": "Com 19 pareceres, Comissão para a Doutrina da Fé contribui para fidelidade e integridade na tra",
-      "summary": "Entre os materiais que foram revisados em 2026, destacam-se o texto final das Diretrizes Gerais da Ação Evangelizadora da Igreja no Brasil, aprovado na 62ª Assembleia Geral; o texto base e o roteiro para Hora Santa do XIX Congresso.",
-      "url": "https://www.cnbb.org.br/pareceres-comissao-doutrina-da-fe-fidelidade-integridade-transmissao-magisterio/",
-      "published": "2026-12-22"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "A história da salvação é a busca incessante de Deus pelo homem perdido, diz Leão XIV",
-      "summary": "O papa dedicou a última audiência geral antes do Natal a falar sobre o significado do “mistério” do nascimento de Jesus Cristo.",
-      "url": "https://www.acidigital.com/noticia/71667/a-historia-da-salvacao-e-a-busca-incessante-de-deus-pelo-homem-perdido-diz-leao-xiv",
+      "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacion",
+      "summary": "A Comissão Episcopal para os Ministérios Ordenados e a Vida Consagrada da CNBB desenvolveu, ao longo de 2026, uma série de iniciativas voltadas à formação, ao acompanhamento e à promoção das diferentes vocações e ministérios na Igreja no.",
+      "url": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/",
       "published": "2026-12-23"
     },
     {
       "source": "ACI Digital",
-      "title": "Dez santos padroeiros que podem te ajudar na cozinha neste Natal",
-      "summary": "Quando se aproxima a comemoração do nascimento de Jesus, o costume familiar de receber o Natal ao redor da mesa pode exigir experiência na cozinha, o que só alguns têm. Pode lhes interessar esta lista dos santos que foram especialistas na.",
-      "url": "https://www.acidigital.com/noticia/50616/dez-santos-padroeiros-que-podem-te-ajudar-na-cozinha-neste-natal",
+      "title": "Bispos celebram o Natal com presos em ao menos três Estados do Brasil",
+      "summary": "Bispos celebraram missas em preparação para o Natal com detentos em quatro unidades prisionais em São Paulo, Minas Gerais e Piauí.",
+      "url": "https://www.acidigital.com/noticia/71681/bispos-celebram-o-natal-com-presos-em-ao-menos-tres-estados-do-brasil",
+      "published": "2026-12-23"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Arcebispo de Paris defende histórico depois de vítimas de abuso se oporem à sua nomeação como c",
+      "summary": "Ulrich diz ter proibido o ex-padre Jacques Delfosse de exercer qualquer atividade pastoral em 2008. O grupo de vítimas diz que Delfosse permaneceu no estado clerical até o ano passado.",
+      "url": "https://www.acidigital.com/noticia/71675/arcebispo-de-paris-defende-historico-depois-de-vitimas-de-abuso-se-oporem-a-sua-nomeacao-como",
       "published": "2026-12-23"
     },
     {
       "source": "Aleteia",
-      "title": "“Trazer a paz para a minha casa”: a missão de Lison, 12 anos",
-      "summary": "Na sala da família Delhomelle, em Sotteville-lès-Rouen (Sena Marítimo), uma pequena chama queima desde o domingo, 13 de dezembro. Os quatro membros da família velam por ela com cuidado, revezando-se para trocar as velas antes que se.",
-      "url": "https://pt.aleteia.org/2026/12/23/trazer-a-paz-para-a-minha-casa-a-missao-de-lison-12-anos/",
+      "title": "Açúcar elevado? Como cuidar da glicose nesta temporada",
+      "summary": "As posadas, o Natal, o Ano-Novo e o Dia de Reis são tradições que esperamos com emoção para celebrar e compartilhar com a família e com os amigos. Mas o que acontece quando você vai a um jantar em família e alguém lhe oferece um buñuelo.",
+      "url": "https://pt.aleteia.org/2026/12/22/acucar-elevado-como-cuidar-da-glicose-nesta-temporada/",
+      "published": "2026-12-22"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Como a debilidade humana deu origem ao progresso",
+      "summary": "As conquistas mais recentes do homem contemporâneo fornecem elementos para uma consideração particular. Foto: Brandon Romanchuk/ Unsplash Redação ( 23/12/2026 17:12 , Gaudium Press ) “Alexa! Abaixe o volume. Siri! Ligue para a Júlia”.",
+      "url": "https://gaudiumpress.org/content/como-a-debilidade-humana-deu-origem-ao-progresso/",
       "published": "2026-12-23"
     }
   ],
   "closingQuote": {
-    "text": "Nascimento de João Batista.",
-    "source": "Lucas 1,57-66"
-  },
-  "liturgyHours": {
-    "reading": "Eis o que diz o Senhor: Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Sereis meu povo e eu serei vosso Deus.",
-    "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
+    "text": "O sol que nasce do alto nos visitará.",
+    "source": "Lucas 1,67-79"
   }
 }
