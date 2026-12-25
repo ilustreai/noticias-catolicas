@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-24",
-  "editionLabel": "24 de dezembro de 2026",
+  "date": "2026-12-25",
+  "editionLabel": "25 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
-    "season": "Advento",
-    "celebrationTitle": "Féria do Advento (Dezembro 24)",
-    "colorName": "roxo",
-    "cssColor": "#7B2D26",
-    "gospelShort": "Lc 1,67-79 e Mt 1,1-25"
+    "rank": "solenidade",
+    "season": "Tempo do Natal",
+    "celebrationTitle": "Natal do Senhor",
+    "colorName": "branco",
+    "cssColor": "#FFFFFF",
+    "gospelShort": "Lc 2,15-20 e Jo 1,1-18"
   },
   "saint": {
-    "feast": "\udfe3 Féria do Advento (Dezembro 24)",
-    "name": "Santa Paula Cerioli, uma mulher de maternidade alargada",
-    "description": "Celebração litúrgica do dia: Féria do Advento (Dezembro 24).",
-    "url": "https://santo.cancaonova.com/santo/santa-paula-cerioli-uma-mulher-de-maternidade-alargada/"
+    "feast": "Natal do Senhor",
+    "name": "O Menino Jesus nasceu. Viva o Natal do Senhor!",
+    "description": "Celebração litúrgica do dia: Natal do Senhor.",
+    "url": "https://santo.cancaonova.com/santo/o-menino-jesus-nasceu-viva-o-natal-do-senhor/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 1,67-79 e Mt 1,1-25)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 2,15-20 e Jo 1,1-18)",
     "lines": [
-      "Naquele tempo, Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo: Bendito seja o Senhor, Deus de Israel, porque a seu povo visitou e libertou.",
-      "Fez aparecer para nós uma força de salvação na casa de seu servo Davi, como tinha prometido desde outrora, pela boca de seus santos profetas, para nos salvar dos nossos inimigos e da mão de todos os que nos odeiam.",
-      "Ele usou de misericórdia para com nossos pais, recordando-se de sua santa aliança e do juramento que fez a nosso pai Abraão, para conceder-nos, que, sem temor e libertos das mãos dos inimigos, nós o sirvamos, com santidade e justiça, em sua presença, todos os nossos dias.",
-      "E tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos, anunciando ao seu povo a salvação, pelo perdão dos seus pecados.",
-      "Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará, para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz. Missa da Vigília Evangelho (Mt ,-25) - Aleluia, Aleluia, Aleluia.",
-      "Amanhã será varrida da terra a iniquidade e sobre nós há de reinar o Salvador do mundo.",
-      "Proclamação do Evangelho de Jesus Cristo + segundo Mateus - Glória a vós, Senhor."
+      "Quando os anjos se afastaram, voltando para o céu, os pastores disseram entre si: Vamos a Belém ver este acontecimento que o Senhor nos revelou.",
+      "Os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura.",
+      "Tendo-o visto, contaram o que lhes fora dito sobre o menino.",
+      "E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.",
+      "Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração.",
+      "Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham visto e ouvido, conforme lhes tinha sido dito.",
+      "Missa do dia Evangelho (Jo , -18) - Aleluia, Aleluia, Aleluia."
     ],
-    "body": "Naquele tempo, 67 Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo: 68 \"Bendito seja o Senhor, Deus de Israel, porque a seu povo visitou e libertou. 69 Fez aparecer para nós uma força de salvação na casa de seu servo Davi, 70 como tinha prometido desde outrora, pela boca de seus santos profetas, 71 para nos salvar dos nossos inimigos e da mão de todos os que nos odeiam. 72 Ele usou de misericórdia para com nossos pais, recordando-se de sua santa aliança 73 e do juramento que fez a nosso pai Abraão, para conceder-nos, 74 que, sem temor e libertos das mãos dos inimigos, nós o sirvamos, 75 com santidade e justiça, em sua presença, todos os nossos dias. 76 E tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos, 77 anunciando ao seu povo a salvação, pelo perdão dos seus pecados. 78 Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará, 79 para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz.\" Missa da Vigília Evangelho (Mt 1,1-25) - Aleluia, Aleluia, Aleluia. - Amanhã será varrida da terra a iniquidade e sobre nós há de reinar o Salvador do mundo. Proclamação do Evangelho de Jesus Cristo + segundo Mateus - Glória a vós, Senhor. Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão. 2 Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos. 3 Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram; 4 Aram gerou Aminadab; Aminadab gerou Naasson; Naasson Gerou Salmon; 5 Salmon gerou Booz, cuja mãe era Raab. Booz gerou Jobed, cuja mãe era Rute. Jobed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias. 7 Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; 8 Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; 9 Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; 10 Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias. 11 Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia. 12 Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; 13 Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor; 14 Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud; 15 Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó. 16 Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo. 17 Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze. 18 A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19 José, seu marido, era justo e, não querendo denunciá-Ia, resolveu abandonar Maria, em segredo. 20 Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: \"José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21 Ela dará à luz um filho e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados\". 22 Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23 \"Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco\", 24 Quando acordou, José fez conforme o anjo do Senhor havia mandado: e aceitou sua esposa. 25 E sem ter relações com ela, Maria deu à luz um filho. E José deu ao Menino o nome de Jesus. —",
+    "body": "Quando os anjos se afastaram, voltando para o céu, os pastores disseram entre si: \"Vamos a Belém ver este acontecimento que o Senhor nos revelou\". 16 Os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura. 17 Tendo-o visto, contaram o que lhes fora dito sobre o menino. 18 E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam. 19 Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração. 20 Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham visto e ouvido, conforme lhes tinha sido dito. Palavra da Salvação. Missa do dia Evangelho (Jo 1, 1-18) - Aleluia, Aleluia, Aleluia. - Despontou o santo dia para nós: &Oacute; nações, vinde adorar o Senhor Deus, porque hoje grande luz brilhou na terra! Proclamação do Evangelho de Jesus Cristo + segundo João - Glória a vós, Senhor. No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2 No princípio estava ela com Deus. 3 Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. 4 Nela estava a vida, e a vida era a luz dos homens. 5 E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6 Surgiu um homem enviado por Deus; seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz: 9 daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10 A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la. 11 Veio para o que era seu, e os seus não a acolheram. 12 Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome, 13 pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14 E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade. 15 Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim\". 16 De sua plenitude todos nós recebemos graça por graça. 17 Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18 A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer. —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,56 +39,56 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV preside a Missa na Noite de Natal na Basílica de São Pedro",
-      "summary": "A celebração terá início às 22h desta quinta-feira, 24 de dezembro, no Vaticano, com transmissão ao vivo, também com comentários em português. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-preside-missa-noite-natal-basilica-sao-pedro.html",
+      "title": "Entrevista com o cardeal Sérgio da Rocha: “eu mudo de casa, mas não mudo de família”",
+      "summary": "Em entrevista ao padre Luiz Miguel Modino, para o Vatican News, o cardeal Sérgio da Rocha nomeado pelo Papa Leão como arcebispo de São Paulo, fala do momento que está vivendo, suas expectativas para a nova missão e o agradecimento ao povo.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entrevista-cardeal-sergio-rocha-mudo-casa.html",
       "published": "2026-12-24"
     },
     {
       "source": "Vatican News",
-      "title": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
-      "summary": "Cerca de trezentas crianças de uma escola em Cápua entraram na Sala Paulo VI, na manhã de quarta-feira, 23 de dezembro, vestidas de Papai Noel para participar da Audiência Geral — a última antes do Natal — e ouvir a catequese de Leão XIV.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
+      "title": "Mattarella ao Papa: o Natal nos lembra que a paz é fruto de escolhas conscientes",
+      "summary": "Em sua mensagem a Leão XIV por ocasião do Natal, o presidente italiano expressou a esperança de que, nestes dias festivos e solenes, as consciências, tocadas pelos apelos do Pontífice, \"saibam redescobrir as razões do diálogo e da.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/mattarella-mensagem-natal-papa-leao-xiv.html",
       "published": "2026-12-24"
     },
     {
       "source": "CNBB",
-      "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
-      "summary": "\"Amados irmãos e irmãs de todo o Brasil eu vos anuncio uma grande alegria\", com as mesmas palavras que o anjo anunciou o nascimento de Jesus em Belém, o arcebispo de Porto Alegre (RS) e presidente da Conferência Nacional dos Bispos do.",
-      "url": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/",
-      "published": "2026-12-24"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "A história da salvação é a busca incessante de Deus pelo homem perdido, diz Leão XIV",
-      "summary": "O papa dedicou a última audiência geral antes do Natal a falar sobre o significado do “mistério” do nascimento de Jesus Cristo.",
-      "url": "https://www.acidigital.com/noticia/71667/a-historia-da-salvacao-e-a-busca-incessante-de-deus-pelo-homem-perdido-diz-leao-xiv",
+      "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
+      "summary": "Comissão Episcopal para a Liturgia da CNBB dedicou-se neste ano de 2026 a ações de articulação pastoral, diálogo e à formação e acompanhamento do povo de Deus quanto à celebração dos mistérios da fé católica. Já nos três setores da.",
+      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
       "published": "2026-12-23"
     },
     {
       "source": "ACI Digital",
-      "title": "Comissão ligada à CNBB defende aprovação do PL da Misoginia, enquanto Conferência pede debate",
-      "summary": "A Comissão Brasileira Justiça e Paz (CBJP), organismo vinculado à Conferência Nacional dos Bispos do Brasil (CNBB), defendeu ontem (23) em nota, a aprovação do Projeto de Lei (PL) 896/2023, conhecido como PL da Misoginia, sem alterações.",
-      "url": "https://www.acidigital.com/noticia/71701/comissao-ligada-a-cnbb-defende-aprovacao-do-pl-da-misoginia-enquanto-conferencia-pede-debate",
+      "title": "começa a oitava de Natal, celebramos o nascimento de Jesus por oito dias",
+      "summary": "A celebração da “oitava” tem suas raízes no Antigo Testamento, no qual os judeus festejavam as grandes festas por oito dias. Do mesmo modo, como se lê em Gênesis (17,9-14), há muito séculos, deus fez uma aliança com Abraão e sua.",
+      "url": "https://www.acidigital.com/noticia/50618/hoje-comeca-a-oitava-de-natal-celebramos-o-nascimento-de-jesus-por-oito-dias",
+      "published": "2026-12-25"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "O relato de uma famosa beata e mística que viu o nascimento de Jesus",
+      "summary": "No final do século XVIII e início do XIX, surgiu na Alemanha a famosa mística Anna Catarina Emmerick (1774-1824), que teve os estigmas da Paixão de Cristo e, nos últimos anos de vida, sustentou-se apenas da Eucaristia.",
+      "url": "https://www.acidigital.com/noticia/50620/o-relato-de-uma-famosa-beata-e-mistica-que-viu-o-nascimento-de-jesus",
+      "published": "2026-12-25"
+    },
+    {
+      "source": "Aleteia",
+      "title": "O Natal em que o Menino Jesus apareceu ao Padre",
+      "summary": "São Padre Pio amava o Natal e sentia uma devoção especial pelo Menino Jesus desde criança. O padre capuchinho Frei José Maria, o Velho , explica : Em sua casa em Pietrelcina, ele mesmo preparava o presépio. Muitas vezes, começava a.",
+      "url": "https://pt.aleteia.org/2026/12/24/o-natal-em-que-o-menino-jesus-apareceu-ao-padre-pio/",
       "published": "2026-12-24"
     },
     {
       "source": "Aleteia",
-      "title": "“Trazer a paz para a minha casa”: a missão de Lison, 12 anos",
-      "summary": "Na sala da família Delhomelle, em Sotteville-lès-Rouen (Sena Marítimo), uma pequena chama queima desde o domingo, 13 de dezembro. Os quatro membros da família velam por ela com cuidado, revezando-se para trocar as velas antes que se.",
-      "url": "https://pt.aleteia.org/2026/12/23/trazer-a-paz-para-a-minha-casa-a-missao-de-lison-12-anos/",
-      "published": "2026-12-23"
-    },
-    {
-      "source": "Aleteia",
-      "title": "O que aconteceu quando o Papai Noel foi a Nárnia?",
-      "summary": "O leão, a feiticeira e o guarda-roupa, de autoria de C.S. Lewis, é um dos livros infantis mais amados e mais vendidos de todos os tempos. Quando Lúcia chega a Nárnia por meio de um guarda-roupa mágico, ela mergulha em um mundo de neve e.",
-      "url": "https://pt.aleteia.org/2026/12/24/o-que-aconteceu-quando-o-papai-noel-foi-a-narnia/",
+      "title": "Por que tem quatro missas diferentes no Natal?",
+      "summary": "Imagine o tempo não apenas como o ponteiro implacável do relógio — o chronos que mede horas, dias, solstícios e séculos —, mas como um limiar sagrado em que o eterno irrompe na história humana, aquilo que os antigos chamavam de kairós. É.",
+      "url": "https://pt.aleteia.org/2026/12/24/por-que-tem-quatro-missas-diferentes-no-natal/",
       "published": "2026-12-24"
     }
   ],
   "closingQuote": {
-    "text": "O sol que nasce do alto nos visitará.",
-    "source": "Lucas 1,67-79"
+    "text": "Os pastores encontraram Maria e José e o recém-nascido.",
+    "source": "Lucas 2,15-20"
   }
 }
