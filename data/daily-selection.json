@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-25",
-  "editionLabel": "25 de dezembro de 2026",
+  "date": "2026-12-26",
+  "editionLabel": "26 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "solenidade",
-    "season": "Tempo do Natal",
-    "celebrationTitle": "Natal do Senhor",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Lc 2,15-20 e Jo 1,1-18"
+    "rank": "tempo",
+    "season": "Tempo Comum",
+    "celebrationTitle": "26 de dezembro de 2026 - Tempo Comum",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Mt 10,17-22"
   },
   "saint": {
-    "feast": "Natal do Senhor",
-    "name": "O Menino Jesus nasceu. Viva o Natal do Senhor!",
-    "description": "Celebração litúrgica do dia: Natal do Senhor.",
-    "url": "https://santo.cancaonova.com/santo/o-menino-jesus-nasceu-viva-o-natal-do-senhor/"
+    "feast": "\udd34 [F] Santo Estêvão\\, primeiro mártir",
+    "name": "Santo Estêvão, o Protomártir",
+    "description": "Celebração litúrgica do dia: 26 de dezembro de 2026 - Tempo Comum.",
+    "url": "https://santo.cancaonova.com/santo/santo-estevao-o-protomartir/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 2,15-20 e Jo 1,1-18)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 10,17-22)",
     "lines": [
-      "Quando os anjos se afastaram, voltando para o céu, os pastores disseram entre si: Vamos a Belém ver este acontecimento que o Senhor nos revelou.",
-      "Os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura.",
-      "Tendo-o visto, contaram o que lhes fora dito sobre o menino.",
-      "E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.",
-      "Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração.",
-      "Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham visto e ouvido, conforme lhes tinha sido dito.",
-      "Missa do dia Evangelho (Jo , -18) - Aleluia, Aleluia, Aleluia."
+      "Naquele tempo, disse Jesus aos seus apóstolos: Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas.",
+      "Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações.",
+      "Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer.",
+      "Então naquele momento vos será indicado o que deveis dizer.",
+      "Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós.",
+      "O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão.",
+      "Vós sereis odiados por todos, por causa do meu nome."
     ],
-    "body": "Quando os anjos se afastaram, voltando para o céu, os pastores disseram entre si: \"Vamos a Belém ver este acontecimento que o Senhor nos revelou\". 16 Os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura. 17 Tendo-o visto, contaram o que lhes fora dito sobre o menino. 18 E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam. 19 Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração. 20 Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham visto e ouvido, conforme lhes tinha sido dito. Palavra da Salvação. Missa do dia Evangelho (Jo 1, 1-18) - Aleluia, Aleluia, Aleluia. - Despontou o santo dia para nós: &Oacute; nações, vinde adorar o Senhor Deus, porque hoje grande luz brilhou na terra! Proclamação do Evangelho de Jesus Cristo + segundo João - Glória a vós, Senhor. No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2 No princípio estava ela com Deus. 3 Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. 4 Nela estava a vida, e a vida era a luz dos homens. 5 E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6 Surgiu um homem enviado por Deus; seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz: 9 daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10 A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la. 11 Veio para o que era seu, e os seus não a acolheram. 12 Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome, 13 pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14 E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade. 15 Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim\". 16 De sua plenitude todos nós recebemos graça por graça. 17 Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18 A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer. —",
+    "body": "Naquele tempo, disse Jesus aos seus apóstolos: 17 \"Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. 18 Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19 Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20 Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós. 21 O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22 Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo\". —",
     "keyVerse": ""
   },
   "sponsor": {
@@ -39,16 +39,16 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
-      "summary": "Na mensagem de Natal, o Papa citou as \"escuridões\" que envolvem o nosso tempo, mencionando Ucrânia, Gaza e Sudão. \"Diante do Menino que nos desperta do torpor, a nossa voz se faz grito para que a humanidade desorientada redescubra o.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026.html",
+      "title": "Papa: as guerras desfiguram o rosto de Cristo",
+      "summary": "Na homilia da Missa de Natal, Leão XIV recordou aos fiéis a \"grande responsabilidade\" dos cristãos: \"Anunciar ao mundo que a nossa humanidade tem um rosto que não pode ser violado, porque, em Cristo, esse rosto é a própria imagem de.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-natal-2026-homilia.html",
       "published": "2026-12-25"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV preside a Missa na Noite de Natal na Basílica de São Pedro",
-      "summary": "A celebração terá início às 22h desta quinta-feira, 24 de dezembro, no Vaticano, com transmissão ao vivo, também com comentários em português. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-preside-missa-noite-natal-basilica-sao-pedro.html",
+      "title": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
+      "summary": "Cerca de trezentas crianças de uma escola em Cápua entraram na Sala Paulo VI, na manhã de quarta-feira, 23 de dezembro, vestidas de Papai Noel para participar da Audiência Geral — a última antes do Natal — e ouvir a catequese de Leão XIV.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
       "published": "2026-12-24"
     },
     {
@@ -60,35 +60,39 @@
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV denuncia ‘graves violações do direito humanitário’ na mensagem de Natal",
-      "summary": "O papa apareceu no balcão central da basílica vaticana para dirigir ao mundo sua mensagem de Natal e conceder a tradicional bênção Urbi et Orbi.",
-      "url": "https://www.acidigital.com/noticia/71707/leao-xiv-denuncia-graves-violacoes-do-direito-humanitario-na-mensagem-de-natal",
-      "published": "2026-12-25"
+      "title": "Como morreu santo Estêvão e o que ele disse antes de morrer",
+      "summary": "A vida, o julgamento e a morte de santo Estêvão, reconhecido como o primeiro mártir da Igreja, são narrados detalhadamente nos capítulos 6, 7 e 8 do livro dos Atos dos Apóstolos. É lá que encontramos a narrativa completa de seu corajoso.",
+      "url": "https://www.acidigital.com/noticia/56995/como-morreu-santo-estevao-e-o-que-ele-disse-antes-de-morrer",
+      "published": "2026-12-26"
     },
     {
-      "source": "ACI Digital",
-      "title": "No Natal, Leão XIV convida a contemplar a fragilidade do Menino Jesus, alheia a toda “lógica de",
-      "summary": "Leão XIV recordou durante a missa do dia de Natal que a responsabilidade dos cristãos é anunciar “ao mundo que a nossa humanidade tem um rosto que não pode ser violado”.",
-      "url": "https://www.acidigital.com/noticia/71709/no-natal-leao-xiv-convida-a-contemplar-a-fragilidade-do-menino-jesus-alheia-a-toda-logica-de",
+      "source": "Shalom",
+      "title": "Papa pede que humanidade redescubra o sentido da vida na mensagem de Natal",
+      "summary": "No tradicional Urbi et Orbi, o Pontífice recordou as vítimas das guerras na Ucrânia, em Gaza e no Sudão e fez um apelo para que as pessoas retomem a consciência do que significa ser humano.",
+      "url": "https://comshalom.org/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026/",
       "published": "2026-12-25"
     },
     {
       "source": "Aleteia",
-      "title": "O que aconteceu quando o Papai Noel foi a Nárnia?",
-      "summary": "O leão, a feiticeira e o guarda-roupa, de autoria de C.S. Lewis, é um dos livros infantis mais amados e mais vendidos de todos os tempos. Quando Lúcia chega a Nárnia por meio de um guarda-roupa mágico, ela mergulha em um mundo de neve e.",
-      "url": "https://pt.aleteia.org/2026/12/24/o-que-aconteceu-quando-o-papai-noel-foi-a-narnia/",
-      "published": "2026-12-24"
+      "title": "Presentes incomuns no Natal, mas com muito sentido",
+      "summary": "A temporada de Natal já começou e, estando dias de lembrar o nascimento de Jesus, muitos se reunirão em sua casa com seus entes queridos para compartilhar a mesa, a alegria e também um detalhe com os presentes na véspera de Natal. Todos.",
+      "url": "https://pt.aleteia.org/2026/12/25/presentes-incomuns-no-natal-mas-com-muito-sentido/",
+      "published": "2026-12-25"
     },
     {
-      "source": "Gaudium Press",
-      "title": "Que presente dar ao Deus‑Menino?",
-      "summary": "Diante da frieza do mundo, o Natal traz um convite luminoso: fazer do próprio coração a manjedoura que acolha o Recém-Nascido. Foto: Wikipedia Redação ( 24/12/2026 15:05 , Gaudium Press ) Por amor à humanidade decaída, um Menino padece o.",
-      "url": "https://gaudiumpress.org/content/que-presente-dar-ao-deus-menino/",
+      "source": "Aleteia",
+      "title": "Falar com a IA não faz ninguém se sentir menos sozinho",
+      "summary": "Contar a ela como foi o dia, confiar-lhe as próprias angústias, pedir conselhos no meio da madrugada ou até estabelecer com ela uma relação amorosa… A tentação é grande de fazer da inteligência artificial um verdadeiro confidente. Mas.",
+      "url": "https://pt.aleteia.org/2026/12/25/falar-com-a-ia-nao-faz-ninguem-se-sentir-menos-sozinho/",
       "published": "2026-12-25"
     }
   ],
   "closingQuote": {
-    "text": "Os pastores encontraram Maria e José e o recém-nascido.",
-    "source": "Lucas 2,15-20"
+    "text": "Não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai.",
+    "source": "Mateus 10,17-22"
+  },
+  "liturgyHours": {
+    "reading": "Não está certo que nós deixemos a pregação da Palavra de Deus para servir às mesas. Irmãos, é melhor que escolhais entre vós sete homens de boa fama, repletos do Espírito e de sabedoria, e nós os encarregaremos desta tarefa. Desse modo nós poderemos...",
+    "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
