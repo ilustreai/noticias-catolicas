@@ -3,17 +3,17 @@
   "editionLabel": "26 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
+    "rank": "festa",
     "season": "Tempo Comum",
-    "celebrationTitle": "26 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "celebrationTitle": "Santo Estêvão, primeiro mártir",
+    "colorName": "vermelho",
+    "cssColor": "#C62828",
     "gospelShort": "Mt 10,17-22"
   },
   "saint": {
     "feast": "\udd34 [F] Santo Estêvão\\, primeiro mártir",
     "name": "Santo Estêvão, o Protomártir",
-    "description": "Celebração litúrgica do dia: 26 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Santo Estêvão, primeiro mártir.",
     "url": "https://santo.cancaonova.com/santo/santo-estevao-o-protomartir/"
   },
   "gospel": {
@@ -39,51 +39,51 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa: as guerras desfiguram o rosto de Cristo",
-      "summary": "Na homilia da Missa de Natal, Leão XIV recordou aos fiéis a \"grande responsabilidade\" dos cristãos: \"Anunciar ao mundo que a nossa humanidade tem um rosto que não pode ser violado, porque, em Cristo, esse rosto é a própria imagem de.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-natal-2026-homilia.html",
-      "published": "2026-12-25"
-    },
-    {
-      "source": "Vatican News",
-      "title": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
-      "summary": "Cerca de trezentas crianças de uma escola em Cápua entraram na Sala Paulo VI, na manhã de quarta-feira, 23 de dezembro, vestidas de Papai Noel para participar da Audiência Geral — a última antes do Natal — e ouvir a catequese de Leão XIV.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
-      "published": "2026-12-24"
-    },
-    {
-      "source": "CNBB",
-      "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
-      "summary": "\"Amados irmãos e irmãs de todo o Brasil eu vos anuncio uma grande alegria\", com as mesmas palavras que o anjo anunciou o nascimento de Jesus em Belém, o arcebispo de Porto Alegre (RS) e presidente da Conferência Nacional dos Bispos do.",
-      "url": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/",
-      "published": "2026-12-24"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Como morreu santo Estêvão e o que ele disse antes de morrer",
-      "summary": "A vida, o julgamento e a morte de santo Estêvão, reconhecido como o primeiro mártir da Igreja, são narrados detalhadamente nos capítulos 6, 7 e 8 do livro dos Atos dos Apóstolos. É lá que encontramos a narrativa completa de seu corajoso.",
-      "url": "https://www.acidigital.com/noticia/56995/como-morreu-santo-estevao-e-o-que-ele-disse-antes-de-morrer",
+      "title": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
+      "summary": "Em Angola, a tradicional mensagem Urbi et Orbi do Papa Leão XIV, por ocasião da solenidade do Natal, proferida nesta sexta-feira, 25 de dezembro, foi recebida com grande entusiasmo pelos fiéis católicos e não só, sobretudo pelo facto de o.",
+      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html",
       "published": "2026-12-26"
     },
     {
-      "source": "Shalom",
-      "title": "Papa pede que humanidade redescubra o sentido da vida na mensagem de Natal",
-      "summary": "No tradicional Urbi et Orbi, o Pontífice recordou as vítimas das guerras na Ucrânia, em Gaza e no Sudão e fez um apelo para que as pessoas retomem a consciência do que significa ser humano.",
-      "url": "https://comshalom.org/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026/",
+      "source": "Vatican News",
+      "title": "Leão XIV: que Santo Estêvão dê coragem e perseverança aos cristãos perseguidos",
+      "summary": "Na festa de Santo Estêvão, primeiro mártir da Igreja, o Papa dirigiu um pensamento especial àqueles que vivem o Evangelho em situações de perseguição e hostilidade, e convidou todos a serem promotores da paz, do diálogo e da.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html",
+      "published": "2026-12-26"
+    },
+    {
+      "source": "CNBB",
+      "title": "Formação, mobilização e cuidado com as famílias pautam atuação da Comissão para a Vida e a Famí",
+      "summary": "A promoção da cultura da vida e do amor, a formação dos agentes pastorais, o acompanhamento das famílias e o fortalecimento da articulação da Pastoral Familiar marcaram a atuação da Comissão para a Vida e a Família da CNBB em 2026. Ao.",
+      "url": "https://www.cnbb.org.br/formacao-mobilizacao-e-cuidado-com-as-familias-pautam-atuacao-da-comissao-para-a-vida-e-a-familia-em-2026/",
+      "published": "2026-12-26"
+    },
+    {
+      "source": "CNBB",
+      "title": "Comissão para o Laicato amplia iniciativas de formação e participação dos cristãos leigos na mi",
+      "summary": "A formação permanente, a articulação das organizações laicais, o acompanhamento das Comunidades Eclesiais de Base (CEBs) e a promoção da formação política estiveram entre os principais eixos de atuação da Comissão Episcopal para o Laicato.",
+      "url": "https://www.cnbb.org.br/comissao-para-o-laicato-amplia-iniciativas-de-formacao-e-participacao-dos-cristaos-leigos-e-leigas-na-missao-da-igreja-em-2026/",
+      "published": "2026-12-26"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "No Natal, Leão XIV convida a contemplar a fragilidade do Menino Jesus, alheia a toda “lógica de",
+      "summary": "Leão XIV recordou durante a missa do dia de Natal que a responsabilidade dos cristãos é anunciar “ao mundo que a nossa humanidade tem um rosto que não pode ser violado”.",
+      "url": "https://www.acidigital.com/noticia/71709/no-natal-leao-xiv-convida-a-contemplar-a-fragilidade-do-menino-jesus-alheia-a-toda-logica-de",
       "published": "2026-12-25"
     },
     {
-      "source": "Aleteia",
-      "title": "Presentes incomuns no Natal, mas com muito sentido",
-      "summary": "A temporada de Natal já começou e, estando dias de lembrar o nascimento de Jesus, muitos se reunirão em sua casa com seus entes queridos para compartilhar a mesa, a alegria e também um detalhe com os presentes na véspera de Natal. Todos.",
-      "url": "https://pt.aleteia.org/2026/12/25/presentes-incomuns-no-natal-mas-com-muito-sentido/",
+      "source": "ACI Digital",
+      "title": "Leão XIV denuncia ‘graves violações do direito humanitário’ na mensagem de Natal",
+      "summary": "O papa apareceu no balcão central da basílica vaticana para dirigir ao mundo sua mensagem de Natal e conceder a tradicional bênção Urbi et Orbi.",
+      "url": "https://www.acidigital.com/noticia/71707/leao-xiv-denuncia-graves-violacoes-do-direito-humanitario-na-mensagem-de-natal",
       "published": "2026-12-25"
     },
     {
-      "source": "Aleteia",
-      "title": "Falar com a IA não faz ninguém se sentir menos sozinho",
-      "summary": "Contar a ela como foi o dia, confiar-lhe as próprias angústias, pedir conselhos no meio da madrugada ou até estabelecer com ela uma relação amorosa… A tentação é grande de fazer da inteligência artificial um verdadeiro confidente. Mas.",
-      "url": "https://pt.aleteia.org/2026/12/25/falar-com-a-ia-nao-faz-ninguem-se-sentir-menos-sozinho/",
+      "source": "Gaudium Press",
+      "title": "Que presente dar ao Deus‑Menino?",
+      "summary": "Diante da frieza do mundo, o Natal traz um convite luminoso: fazer do próprio coração a manjedoura que acolha o Recém-Nascido. Foto: Wikipedia Redação ( 24/12/2026 15:05 , Gaudium Press ) Por amor à humanidade decaída, um Menino padece o.",
+      "url": "https://gaudiumpress.org/content/que-presente-dar-ao-deus-menino/",
       "published": "2026-12-25"
     }
   ],
