@@ -39,10 +39,10 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
-      "summary": "Em Angola, a tradicional mensagem Urbi et Orbi do Papa Leão XIV, por ocasião da solenidade do Natal, proferida nesta sexta-feira, 25 de dezembro, foi recebida com grande entusiasmo pelos fiéis católicos e não só, sobretudo pelo facto de o.",
-      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html",
-      "published": "2026-12-26"
+      "title": "Hebdomada Papae, o boletim em latim do Vatican News",
+      "summary": "No boletim desta edição: a audiência anual do Papa com a Cúria Romana; no Angelus, Leão XIV fala sobre a trégua entre a Rússia e a Ucrânia: que as armas realmente se calem. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html",
+      "published": "2026-12-27"
     },
     {
       "source": "Vatican News",
@@ -59,17 +59,10 @@
       "published": "2026-12-26"
     },
     {
-      "source": "CNBB",
-      "title": "Comissão para o Laicato amplia iniciativas de formação e participação dos cristãos leigos na mi",
-      "summary": "A formação permanente, a articulação das organizações laicais, o acompanhamento das Comunidades Eclesiais de Base (CEBs) e a promoção da formação política estiveram entre os principais eixos de atuação da Comissão Episcopal para o Laicato.",
-      "url": "https://www.cnbb.org.br/comissao-para-o-laicato-amplia-iniciativas-de-formacao-e-participacao-dos-cristaos-leigos-e-leigas-na-missao-da-igreja-em-2026/",
-      "published": "2026-12-26"
-    },
-    {
       "source": "ACI Digital",
-      "title": "é celebrada a festa da Sagrada Família",
-      "summary": "Hoje é celebrada a festa da Sagrada Família e a Igreja convida a contemplar José, Maria e o Menino Jesus como modelos para a vida cotidiana. Os três juntos, desde o início, tiveram de enfrentar perigos, privações e dificuldades. No.",
-      "url": "https://www.acidigital.com/noticia/65875/hoje-e-celebrada-a-festa-da-sagrada-familia",
+      "title": "‘É importante viver a fé nas nossas famílias’, diz Leão XIV",
+      "summary": "O papa Leão XIV refletiu no último Ângelus antes do fim do ano sobre “o quanto é importante viver a fé nas nossas famílias”. “A identidade de Cristo e a sua missão manifestam-se assim através de uma família e de um encontro entre gerações”, disse hoje (27), dia em que a Igreja celebra a festa da Sagrada Família e o Evangelho fala sobre a apresentação de Jesus no Templo de Jerusalém....",
+      "url": "https://www.acidigital.com/noticia/71717/e-importante-viver-a-fe-nas-nossas-familias-diz-leao-xiv",
       "published": "2026-12-27"
     },
     {
@@ -81,10 +74,17 @@
     },
     {
       "source": "Aleteia",
-      "title": "Falar com a IA não faz ninguém se sentir menos sozinho",
-      "summary": "Contar a ela como foi o dia, confiar-lhe as próprias angústias, pedir conselhos no meio da madrugada ou até estabelecer com ela uma relação amorosa… A tentação é grande de fazer da inteligência artificial um verdadeiro confidente. Mas.",
-      "url": "https://pt.aleteia.org/2026/12/25/falar-com-a-ia-nao-faz-ninguem-se-sentir-menos-sozinho/",
+      "title": "O som do silêncio nos mosteiros do Brasil",
+      "summary": "Basta cruzar uma pesada porta de madeira maciça para que o barulho frenético das avenidas desapareça em questão de segundos. Do lado de fora, corre a urgência de um mundo conectado, barulhento e ansioso; do lado de dentro, impõe-se um.",
+      "url": "https://pt.aleteia.org/2026/12/25/o-som-do-silencio-nos-mosteiros-do-brasil/",
       "published": "2026-12-25"
+    },
+    {
+      "source": "Gaudium Press",
+      "title": "Ângelus na festa da Sagrada Família: a importância de viver a fé nas nossas famílias",
+      "summary": "Na meditação antes da recitação do Ângelus, o Papa Leão XIV convidou os fiéis a refletirem sobre a importância de viver a fé no seio das famílias e sobre a responsabilidade que isso implica para cada um. Redação ( 27/12/2026 11:22 ,.",
+      "url": "https://gaudiumpress.org/content/angelus-na-festa-da-sagrada-familia-a-importancia-de-viver-a-fe-nas-nossas-familias/",
+      "published": "2026-12-27"
     }
   ],
   "closingQuote": {
