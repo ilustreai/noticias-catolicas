@@ -3,17 +3,17 @@
   "editionLabel": "27 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
+    "rank": "festa",
     "season": "Tempo Comum",
-    "celebrationTitle": "27 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "celebrationTitle": "Sagrada Familia de Jesus, Maria e José",
+    "colorName": "branco",
+    "cssColor": "#FFFFFF",
     "gospelShort": "Lc 2,22-40"
   },
   "saint": {
     "feast": "Sagrada Familia de Jesus\\, Maria e José",
     "name": "São João Evangelista, o Apóstolo que Jesus amava",
-    "description": "Celebração litúrgica do dia: 27 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: Sagrada Familia de Jesus, Maria e José.",
     "url": "https://santo.cancaonova.com/santo/sao-joao-evangelista-o-apostolo-que-jesus-amava/"
   },
   "gospel": {
@@ -39,16 +39,23 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Papa: quantas vezes se pede a paz, mas, na verdade, se quer a guerra!",
-      "summary": "Na festa de Santo Estêvão, primeiro mártir da Igreja, Leão XIV refletiu sobre as perseguições contra os cristãos, as contradições de um mundo que clama pela paz e a força do amor de Cristo, que vence a violência e a morte. O Pontífice.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/angelus-papa-leao-xiv-santo-estevao-martir.html",
-      "published": "2026-12-26"
+      "title": "Leão XIV: que a paz e a serenidade reinem em todas as famílias do mundo",
+      "summary": "Após a oração do Angelus deste domingo (27/12), festa da Sagrada Família, o Papa convidou os fiéis a rezarem pelos jovens que participarão do Encontro Europeu de Taizé, na Polônia, e dirigiu um pensamento especial às famílias \"para que.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html",
+      "published": "2026-12-27"
     },
     {
       "source": "Vatican News",
-      "title": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
-      "summary": "Em telegrama enviado ao arcebispo de Filadélfia, Leão XIV expressa sua gratidão a Deus pelos longos anos de serviço à Igreja do purpurado, falecido no dia de Natal, aos 91 anos, e confia sua alma à misericórdia de Cristo, o Bom Pastor.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-telegrama-morte-cardeal-justin-rigali.html",
+      "title": "Hebdomada Papae, o boletim em latim do Vatican News",
+      "summary": "No boletim desta edição: a audiência anual do Papa com a Cúria Romana; no Angelus, Leão XIV fala sobre a trégua entre a Rússia e a Ucrânia: que as armas realmente se calem. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html",
+      "published": "2026-12-27"
+    },
+    {
+      "source": "CNBB",
+      "title": "Formação, mobilização e cuidado com as famílias pautam atuação da Comissão para a Vida e a Famí",
+      "summary": "A promoção da cultura da vida e do amor, a formação dos agentes pastorais, o acompanhamento das famílias e o fortalecimento da articulação da Pastoral Familiar marcaram a atuação da Comissão para a Vida e a Família da CNBB em 2026. Ao.",
+      "url": "https://www.cnbb.org.br/formacao-mobilizacao-e-cuidado-com-as-familias-pautam-atuacao-da-comissao-para-a-vida-e-a-familia-em-2026/",
       "published": "2026-12-26"
     },
     {
@@ -60,9 +67,9 @@
     },
     {
       "source": "ACI Digital",
-      "title": "Como morreu santo Estêvão e o que ele disse antes de morrer",
-      "summary": "A vida, o julgamento e a morte de santo Estêvão, reconhecido como o primeiro mártir da Igreja, são narrados detalhadamente nos capítulos 6, 7 e 8 do livro dos Atos dos Apóstolos. É lá que encontramos a narrativa completa de seu corajoso.",
-      "url": "https://www.acidigital.com/noticia/56995/como-morreu-santo-estevao-e-o-que-ele-disse-antes-de-morrer",
+      "title": "a Igreja celebra santo Estêvão, diácono e primeiro mártir",
+      "summary": "Hoje (26) é celebrado o primeiro mártir de toda a Igreja Católica, santo Estêvão. O protomártir morreu apedrejado logo depois de ser arrastado para fora da cidade, após ser levado ante o Sinédrio por falsas acusações. Ele acusou os judeus.",
+      "url": "https://www.acidigital.com/noticia/71711/igreja-celebra-santo-estevao-diacono-e-primeiro-martir",
       "published": "2026-12-26"
     },
     {
@@ -73,17 +80,10 @@
       "published": "2026-12-26"
     },
     {
-      "source": "Shalom",
-      "title": "Uma família diante do Senhor: a apresentação de Jesus no Templo",
-      "summary": "José Ricardo Bezerra e Felipe Bezerra Festa da Sagrada Família de Jesus, Maria e José, Ano B (Lc 2,22-40) Neste domingo, dentro da Oitava do Natal, a Igreja celebra a festa da Sagrada Família. No Ano B, o ano de Marcos, que não narra a.",
-      "url": "https://comshalom.org/uma-familia-diante-do-senhor-a-apresentacao-de-jesus-no-templo/",
-      "published": "2026-12-26"
-    },
-    {
       "source": "Aleteia",
-      "title": "Falar com a IA não faz ninguém se sentir menos sozinho",
-      "summary": "Contar a ela como foi o dia, confiar-lhe as próprias angústias, pedir conselhos no meio da madrugada ou até estabelecer com ela uma relação amorosa… A tentação é grande de fazer da inteligência artificial um verdadeiro confidente. Mas.",
-      "url": "https://pt.aleteia.org/2026/12/25/falar-com-a-ia-nao-faz-ninguem-se-sentir-menos-sozinho/",
+      "title": "O som do silêncio nos mosteiros do Brasil",
+      "summary": "Basta cruzar uma pesada porta de madeira maciça para que o barulho frenético das avenidas desapareça em questão de segundos. Do lado de fora, corre a urgência de um mundo conectado, barulhento e ansioso; do lado de dentro, impõe-se um.",
+      "url": "https://pt.aleteia.org/2026/12/25/o-som-do-silencio-nos-mosteiros-do-brasil/",
       "published": "2026-12-25"
     }
   ],
