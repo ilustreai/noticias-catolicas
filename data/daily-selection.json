@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-27",
-  "editionLabel": "27 de dezembro de 2026",
+  "date": "2026-12-28",
+  "editionLabel": "28 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
     "rank": "festa",
     "season": "Tempo Comum",
-    "celebrationTitle": "Sagrada Familia de Jesus, Maria e José",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Lc 2,22-40"
+    "celebrationTitle": "Santos Inocentes, mártires",
+    "colorName": "vermelho",
+    "cssColor": "#C62828",
+    "gospelShort": "Mt 2,13-18"
   },
   "saint": {
-    "feast": "Sagrada Familia de Jesus\\, Maria e José",
-    "name": "São João Evangelista, o Apóstolo que Jesus amava",
-    "description": "Celebração litúrgica do dia: Sagrada Familia de Jesus, Maria e José.",
-    "url": "https://santo.cancaonova.com/santo/sao-joao-evangelista-o-apostolo-que-jesus-amava/"
+    "feast": "\udd34 [F] Santos Inocentes\\, mártires",
+    "name": "Santos Inocentes, padroeiros das crianças abandonadas",
+    "description": "Celebração litúrgica do dia: Santos Inocentes, mártires.",
+    "url": "https://santo.cancaonova.com/santo/santos-inocentes-padroeiros-das-criancas-abandonadas/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 2,22-40)",
+    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 2,13-18)",
     "lines": [
-      "Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor.",
-      "Conforme está escrito na Lei do Senhor: Todo primogênito do sexo masculino deve ser consagrado ao Senhor.",
-      "Foram também oferecer o sacrifício &mdash; um par de rolas ou dois pombinhos &mdash; como está ordenado na Lei do Senhor.",
-      "Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel.",
-      "O Espírito Santo estava com ele e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor.",
-      "Movido pelo Espírito, Simeão veio ao Templo.",
-      "Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, Simeão tomou o menino nos braços e bendisse a Deus: Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; porque meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo Israel."
+      "Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: Levanta-te, pega o menino e sua mãe e foge para o Egito!",
+      "Porque Herodes vai procurar o menino para matá-lo.",
+      "José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito.",
+      "Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: Do Egito chamei o meu Filho.",
+      "Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso.",
+      "Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos.",
+      "Então se cumpriu o que foi dito pelo profeta Jeremias: Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais."
     ],
-    "body": "22 Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor. 23 Conforme está escrito na Lei do Senhor: \"Todo primogênito do sexo masculino deve ser consagrado ao Senhor\". 24 Foram também oferecer o sacrifício &mdash; um par de rolas ou dois pombinhos &mdash; como está ordenado na Lei do Senhor. 25 Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26 e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor. 27 Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, 28 Simeão tomou o menino nos braços e bendisse a Deus: 29 \"Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30 porque meus olhos viram a tua salvação, 31 que preparaste diante de todos os povos: 32 luz para iluminar as nações e glória do teu povo Israel\". 33 O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34 Simeão os abençoou e disse a Maria, a mãe de Jesus: \"Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35 Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma\". 36 Havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37 Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38 Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém. 39 Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40 O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele. —",
-    "keyVerse": "Que a paz de Cristo reine em vossos corações e ricamente habite em vós sua palavra!"
+    "body": "13 Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: \"Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo\". 14 José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15 Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: \"Do Egito chamei o meu Filho\". 16 Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17 Então se cumpriu o que foi dito pelo profeta Jeremias: 18 \"Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais\". —",
+    "keyVerse": "A vós, ó Deus, louvamos, a vós, Senhor, cantamos; vos louva o exército dos vossos santos mártires!"
   },
   "sponsor": {
     "enabled": true,
@@ -39,10 +39,10 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Hebdomada Papae, o boletim em latim do Vatican News",
-      "summary": "No boletim desta edição: a audiência anual do Papa com a Cúria Romana; no Angelus, Leão XIV fala sobre a trégua entre a Rússia e a Ucrânia: que as armas realmente se calem. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html",
-      "published": "2026-12-27"
+      "title": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
+      "summary": "Em Angola, a tradicional mensagem Urbi et Orbi do Papa Leão XIV, por ocasião da solenidade do Natal, proferida nesta sexta-feira, 25 de dezembro, foi recebida com grande entusiasmo pelos fiéis católicos e não só, sobretudo pelo facto de o.",
+      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html",
+      "published": "2026-12-26"
     },
     {
       "source": "Vatican News",
@@ -50,6 +50,13 @@
       "summary": "Após a oração do Angelus deste domingo (27/12), festa da Sagrada Família, o Papa convidou os fiéis a rezarem pelos jovens que participarão do Encontro Europeu de Taizé, na Polônia, e dirigiu um pensamento especial às famílias \"para que.",
       "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html",
       "published": "2026-12-27"
+    },
+    {
+      "source": "CNBB",
+      "title": "Comissão para o Laicato amplia iniciativas de formação e participação dos cristãos leigos na mi",
+      "summary": "A formação permanente, a articulação das organizações laicais, o acompanhamento das Comunidades Eclesiais de Base (CEBs) e a promoção da formação política estiveram entre os principais eixos de atuação da Comissão Episcopal para o Laicato.",
+      "url": "https://www.cnbb.org.br/comissao-para-o-laicato-amplia-iniciativas-de-formacao-e-participacao-dos-cristaos-leigos-e-leigas-na-missao-da-igreja-em-2026/",
+      "published": "2026-12-26"
     },
     {
       "source": "CNBB",
@@ -73,26 +80,19 @@
       "published": "2026-12-26"
     },
     {
-      "source": "Aleteia",
-      "title": "O som do silêncio nos mosteiros do Brasil",
-      "summary": "Basta cruzar uma pesada porta de madeira maciça para que o barulho frenético das avenidas desapareça em questão de segundos. Do lado de fora, corre a urgência de um mundo conectado, barulhento e ansioso; do lado de dentro, impõe-se um.",
-      "url": "https://pt.aleteia.org/2026/12/25/o-som-do-silencio-nos-mosteiros-do-brasil/",
-      "published": "2026-12-25"
-    },
-    {
       "source": "Gaudium Press",
-      "title": "Ângelus na festa da Sagrada Família: a importância de viver a fé nas nossas famílias",
-      "summary": "Na meditação antes da recitação do Ângelus, o Papa Leão XIV convidou os fiéis a refletirem sobre a importância de viver a fé no seio das famílias e sobre a responsabilidade que isso implica para cada um. Redação ( 27/12/2026 11:22 ,.",
-      "url": "https://gaudiumpress.org/content/angelus-na-festa-da-sagrada-familia-a-importancia-de-viver-a-fe-nas-nossas-familias/",
+      "title": "Como se fosse uma história sem fim",
+      "summary": "Entre o temor da morte e a ilusão da eterna juventude, precisamos aprender a viver plenamente, sem esquecer que nossa passagem por este mundo é breve. Foto: Mark Timberlake/ Unsplash Redação ( 27/12/2026 11:22 , Gaudium Press ) Há alguns.",
+      "url": "https://gaudiumpress.org/content/como-se-fosse-uma-historia-sem-fim/",
       "published": "2026-12-27"
     }
   ],
   "closingQuote": {
-    "text": "O menino crescia cheio de sabedoria.",
-    "source": "Lucas 2,22-40"
+    "text": "Herodes mandou matar todos os meninos de Belém.",
+    "source": "Mateus 2,13-18"
   },
   "liturgyHours": {
-    "reading": "Honra teu pai e tua mãe, como o Senhor teu Deus te ordenou, para que vivas por longo tempo e sejas feliz na terra que o Senhor teu Deus te vai dar.",
+    "reading": "Ouviu-se uma voz em Ramá – voz de lamento, gemido e pranto – de Raquel chorando seus filhos, recusando-se a ser consolada, pois eles não existem mais.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
