@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-28",
-  "editionLabel": "28 de dezembro de 2026",
+  "date": "2026-12-29",
+  "editionLabel": "29 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "festa",
+    "rank": "memoria",
     "season": "Tempo Comum",
-    "celebrationTitle": "Santos Inocentes, mártires",
-    "colorName": "vermelho",
-    "cssColor": "#C62828",
-    "gospelShort": "Mt 2,13-18"
+    "celebrationTitle": "São Tomás Becket, bispo e mártir",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Lc 2,22-35"
   },
   "saint": {
-    "feast": "\udd34 [F] Santos Inocentes\\, mártires",
-    "name": "Santos Inocentes, padroeiros das crianças abandonadas",
-    "description": "Celebração litúrgica do dia: Santos Inocentes, mártires.",
-    "url": "https://santo.cancaonova.com/santo/santos-inocentes-padroeiros-das-criancas-abandonadas/"
+    "feast": "São Tomás Becket\\, bispo e mártir",
+    "name": "São Tomás Becket, defensor da justiça e da Igreja",
+    "description": "Celebração litúrgica do dia: São Tomás Becket, bispo e mártir.",
+    "url": "https://santo.cancaonova.com/santo/sao-tomas-becket-defensor-da-justica-e-da-igreja/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Mateus (Mt 2,13-18)",
+    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 2,22-35)",
     "lines": [
-      "Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: Levanta-te, pega o menino e sua mãe e foge para o Egito!",
-      "Porque Herodes vai procurar o menino para matá-lo.",
-      "José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito.",
-      "Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: Do Egito chamei o meu Filho.",
-      "Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso.",
-      "Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos.",
-      "Então se cumpriu o que foi dito pelo profeta Jeremias: Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais."
+      "Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor.",
+      "Conforme está escrito na Lei do Senhor: Todo primogênito do sexo masculino deve ser consagrado ao Senhor.",
+      "Foram também oferecer o sacrifício - um par de rolas ou dois pombinhos - como está ordenado na Lei do Senhor.",
+      "Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel.",
+      "O Espírito Santo estava com ele e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor.",
+      "Movido pelo Espírito, Simeão veio ao Templo.",
+      "Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, Simeão tomou o menino nos braços e bendisse a Deus: Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; porque meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo Israel."
     ],
-    "body": "13 Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: \"Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo\". 14 José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15 Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: \"Do Egito chamei o meu Filho\". 16 Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17 Então se cumpriu o que foi dito pelo profeta Jeremias: 18 \"Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais\". —",
-    "keyVerse": "A vós, ó Deus, louvamos, a vós, Senhor, cantamos; vos louva o exército dos vossos santos mártires!"
+    "body": "22 Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor. 23 Conforme está escrito na Lei do Senhor: \"Todo primogênito do sexo masculino deve ser consagrado ao Senhor\". 24 Foram também oferecer o sacrifício - um par de rolas ou dois pombinhos - como está ordenado na Lei do Senhor. 25 Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26 e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor. 27 Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, 28 Simeão tomou o menino nos braços e bendisse a Deus: 29 \"Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30 porque meus olhos viram a tua salvação, 31 que preparaste diante de todos os povos: 32 luz para iluminar as nações e glória do teu povo Israel\". 33 O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34 Simeão os abençoou e disse a Maria, a mãe de Jesus: \"Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35 Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma\". —",
+    "keyVerse": "Sois a luz que brilhará para os gentios e para a glória de Israel, o vosso povo."
   },
   "sponsor": {
     "enabled": true,
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Hebdomada Papae, o boletim em latim do Vatican News",
-      "summary": "No boletim desta edição: a audiência anual do Papa com a Cúria Romana; no Angelus, Leão XIV fala sobre a trégua entre a Rússia e a Ucrânia: que as armas realmente se calem. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html",
-      "published": "2026-12-27"
+      "title": "Leão XIV em 2026. França: Paz, diálogo e direitos humanos",
+      "summary": "Papa Leão XIV na Vigília de oração com os jovens, durante a Viagem Apostólica em França (VATICAN MEDIA) Igreja igreja católica Papa Leão XIV viagem apostólica França jovens oração diálogo direitos humanos Leão XIV em 2026. França: Paz, diálogo e direitos humanos Dos muitos encontros do Papa em França, em setembro, destacamos três momentos especiais em Paris e Lourdes....",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/papa-leao-viagem-franca-jovens-paz-dialogo-direitos-humanos.html",
+      "published": "2026-12-28"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV: que a paz e a serenidade reinem em todas as famílias do mundo",
-      "summary": "Após a oração do Angelus deste domingo (27/12), festa da Sagrada Família, o Papa convidou os fiéis a rezarem pelos jovens que participarão do Encontro Europeu de Taizé, na Polônia, e dirigiu um pensamento especial às famílias \"para que.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html",
-      "published": "2026-12-27"
+      "title": "Fundação JPII premia hospice de Vilnius pela assistência aos doentes",
+      "summary": "A Fundação Vaticana comunica que o Prêmio São João Paulo II de 2026 foi concedido à unidade de cuidados paliativos do Beato padre Michał Sopoćko, de Vilnius. Fundada e dirigida pela irmã Michaela Rak ZSJM, a instituição atende anualmente.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-fundacao-joao-paulo-ii-premio-hospice-lituania.html",
+      "published": "2026-12-28"
     },
     {
       "source": "CNBB",
-      "title": "Comissões Especiais da CNBB fortalecem a comunhão e a missão eclesial",
-      "summary": "O fortalecimento da comunhão episcopal, a solidariedade entre as Igrejas Particulares, a promoção da cultura do cuidado, a valorização das relações institucionais e o aprimoramento dos textos litúrgicos estiveram entre os principais eixos.",
-      "url": "https://www.cnbb.org.br/comissoes-especiais-da-cnbb-fortalecem-a-comunhao-e-a-missao-eclesial/",
+      "title": "Comissões Especiais promovem iniciativas de fortalecimento da presença da Igreja na defesa, no",
+      "summary": "Na retrospectiva da CNBB neste ano de 2026, confira um destaque de cada uma dessas Comissões Especiais da CNBB: Comissão Especial para a Amazônia, Comissão Especial de Bioética, Comissão Especial para o Enfrentamento ao Tráfico Humano e.",
+      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissoes-especiais-vida-integral/",
       "published": "2026-12-28"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV diz acompanhar com atenção a situação de Cuba",
-      "summary": "A Santa Sé disse que Leão XIV acompanha com atenção a situação em Cuba depois do ataque aéreo dos EUA e da declaração do governo cubano de que responderá a qualquer agressão.",
-      "url": "https://www.acidigital.com/noticia/71731/leao-xiv-diz-acompanhar-com-atencao-a-situacao-de-cuba",
+      "title": "são celebrados os Santos Inocentes, crianças que morreram por Cristo",
+      "summary": "“Ainda não falam e já confessam a Cristo. Ainda não podem mover os seus membros para travar batalha e já alcançam a palma da vitória”, disse uma vez são Quodvultdeus (século V) ao exortar os fiéis sobre os Santos Inocentes, as crianças.",
+      "url": "https://www.acidigital.com/noticia/71719/igreja-celebra-santos-inocentes-criancas-que-morreram-por-cristo",
       "published": "2026-12-28"
     },
     {
       "source": "ACI Digital",
-      "title": "Plataforma digital católica organiza ajuda às vítimas das enchentes em Mato Grosso do",
-      "summary": "Uma plataforma digital criada por um voluntário católico de Mato Grosso do Sul busca facilitar a assistência às famílias atingidas pelas enchentes no estado. A Rede Solidária de Católicos por MS reúne informações sobre locais de.",
-      "url": "https://www.acidigital.com/noticia/71739/plataforma-digital-catolica-organiza-ajuda-as-vitimas-das-enchentes-em-mato-grosso-do-sul",
-      "published": "2026-12-28"
+      "title": "é celebrado são Tomás Becket, mártir inglês",
+      "summary": "“Morro voluntariamente pelo nome de Jesus e pela defesa de sua Igreja”, disse são Tomás Becket de Canterbury antes de morrer como mártir e fiel à Igreja por se opor às intenções do rei da Inglaterra de controlar a Igreja local. Sua festa.",
+      "url": "https://www.acidigital.com/noticia/71745/igreja-celebra-sao-tomas-becket-martir-ingles",
+      "published": "2026-12-29"
     },
     {
       "source": "Aleteia",
-      "title": "Leão XIV pede para “proteger as crianças em sua inocência”",
-      "summary": "Da Praça de São Pedro, o Papa apresentou um roteiro para as famílias, incentivando-as a oferecer aos jovens “modelos de vida confiáveis, sólidos e estáveis”, a ouvir melhor os idosos e a “cuidar uns dos outros”. Ao introduzir a oração.",
-      "url": "https://pt.aleteia.org/2026/12/28/leao-xiv-pede-para-proteger-as-criancas-em-sua-inocencia/",
+      "title": "O papagaio de Frei Damião que guardava os seus segredos",
+      "summary": "Imagine por um instante a luz dourada do fim de tarde no Cariri paraibano. Estamos no município de Livramento, uma terra onde o silêncio do sertão parece guardar a memória de séculos. Se entrarmos com passos leves na sala de estar de Dona.",
+      "url": "https://pt.aleteia.org/2026/12/28/o-papagaio-de-frei-damiao-que-guardava-os-seus-segredos/",
       "published": "2026-12-28"
     },
     {
       "source": "Gaudium Press",
-      "title": "Massacre liderado por jihadistas deixa 34 cristãos mortos no norte de Moçambique",
-      "summary": "Vítimas estavam entre cerca de 50 fiéis sequestrados em uma capela na comunidade de Manlia; ofensiva é a terceira contra a mesma paróquia em pouco mais de duas semanas.",
-      "url": "https://gaudiumpress.org/content/massacre-liderado-por-jihadistas-deixa-34-cristaos-mortos-no-norte-de-mocambique/",
+      "title": "Leão XIV: as reformas que estão por vir",
+      "summary": "No fim, o Papa tomará suas próprias decisões. Ele não lançará revoluções. O objetivo principal parece ser sempre colocar Cristo de volta no centro. Foto: Vatican News ( 28/12/2026 17:25 , Gaudium Press ) Os observadores do Vaticano e da.",
+      "url": "https://gaudiumpress.org/content/leao-xiv-as-proximas-reformas/",
       "published": "2026-12-28"
     }
   ],
   "closingQuote": {
-    "text": "Herodes mandou matar todos os meninos de Belém.",
-    "source": "Mateus 2,13-18"
+    "text": "Luz para iluminar as nações.",
+    "source": "Lucas 2,22-35"
   },
   "liturgyHours": {
-    "reading": "Ouviu-se uma voz em Ramá – voz de lamento, gemido e pranto – de Raquel chorando seus filhos, recusando-se a ser consolada, pois eles não existem mais.",
+    "reading": "Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
