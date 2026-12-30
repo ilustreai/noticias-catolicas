@@ -4,16 +4,16 @@
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
-    "season": "Tempo Comum",
-    "celebrationTitle": "30 de dezembro de 2026 - Tempo Comum",
-    "colorName": "verde",
-    "cssColor": "#2E7D32",
+    "season": "Tempo do Natal",
+    "celebrationTitle": "6º dia da Oitava do Natal",
+    "colorName": "branco",
+    "cssColor": "#FFFFFF",
     "gospelShort": "Lc 2,36-40"
   },
   "saint": {
     "feast": "6º dia da Oitava do Natal",
     "name": "Sagrada Família, um modelo para a atualidade",
-    "description": "Celebração litúrgica do dia: 30 de dezembro de 2026 - Tempo Comum.",
+    "description": "Celebração litúrgica do dia: 6º dia da Oitava do Natal.",
     "url": "https://santo.cancaonova.com/santo/sagrada-familia-um-modelo-para-a-atualidade/"
   },
   "gospel": {
@@ -39,51 +39,51 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV em 2026, o Papa em missão pelo mundo, entre fragilidade e beleza",
-      "summary": "Do fechamento da Porta Santa do Jubileu à bênção Urbi et Orbi no Natal: doze meses cheios de compromissos e viagens, que viram Leão XIV percorrer as fronteiras da Igreja com sua mensagem de paz, unidade e acolhimento, levando a resposta.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/2026-leao-papa-missao-mundo-video.html",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "Vatican News",
-      "title": "Cuba e Estados Unidos: o empenho da Santa Sé em prol do diálogo",
-      "summary": "Pouco mais de dez anos após os marcos desse processo, as tensões renovadas entre Cuba e os EUA suscitam preocupação quanto ao futuro da ilha. Apesar disso, a Santa Sé e a Igreja local nunca deixaram de promover iniciativas de caráter.",
-      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cuba-estados-unidos-america-trump-papa-vaticano-francisco-leao.html",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "CNBB",
-      "title": "Formação ecumênica e promoção da unidade cristã marcam a atuação da Comissão para o Ecumenismo",
-      "summary": "Ao longo de 2026, a Comissão Episcopal para o Ecumenismo e o Diálogo Inter-Religioso da Conferência Nacional dos Bispos do Brasil (CNBB) promoveu iniciativas voltadas à formação, à convivência fraterna e ao fortalecimento da unidade dos.",
-      "url": "https://www.cnbb.org.br/formacao-ecumenica-e-promocao-da-unidade-crista-marcam-a-atuacao-da-comissao-para-o-ecumenismo-em-2026/",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "CNBB",
-      "title": "manifesta, em Nota, solidariedade aos bispos e ao povo cubanos e aponta o diálogo como caminho",
-      "summary": "A Conferência Nacional dos Bispos dos Brasil (CNBB) diante dos acontecimentos recentes ocorridos em Cuba enviou, neste dia 28 de dezembro, uma \"Mensagem de Solidariedade à Conferência dos Bispos Católicos de Cuba\". No documento, a CNBB.",
-      "url": "https://www.cnbb.org.br/cnbb-manifesta-em-nota-solidariedade-aos-bispos-cubanos-e-reafirma/",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "A história de uma santa que passou do rancor aos milagres",
-      "summary": "Hoje (30) é a festa de santa Jacinta Marescotti, que sofreu uma terrível decepção amorosa. Isso a levou pelo caminho da rejeição até encontrar o amor pleno e fiel de Cristo.",
-      "url": "https://www.acidigital.com/noticia/57261/a-historia-de-uma-santa-que-passou-do-rancor-aos-milagres",
+      "title": "Catequese de Leão XIV: um agradecimento aos sacerdotes",
+      "summary": "Leão XIV encerra as catequeses de 2026 falando sobre a identidade, a missão e a espiritualidade dos sacerdotes, inspirado no Decreto \"Presbyterorum Ordinis\", do Concílio Vaticano II. O Pontífice fez um agradecimento a todos eles, de modo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-geral-presbyterorum-ordinis-catequese.html",
       "published": "2026-12-30"
     },
     {
-      "source": "Shalom",
-      "title": "Réveillon da Paz: Comunidade Shalom em Manaus realiza virada de ano diferente",
-      "summary": "O Reveillon da Paz é o evento para quem deseja iniciar o ano colocando tudo nas mãos de Deus. Iniciaremos com a Santa Missa e em seguida a Virada do ano em Adoração diante do Santíssimo Sacramento, com momento de oração, colocando nas.",
-      "url": "https://comshalom.org/reveillon-da-paz-comunidade-shalom-em-manaus-realiza-virada-de-ano-diferente/",
+      "source": "Vatican News",
+      "title": "Taizé, 9 mil jovens em Łódź em nome do encontro e da paz",
+      "summary": "A cidade polonesa acolhe, pela primeira vez, o 49º Encontro Europeu de Jovens, promovido pela Comunidade de Taizé. Oração comum, partilha da fé e a hospitalidade das famílias locais unem peregrinos de todo o mundo. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/taize-lodz-jovens-europa-igreja-papa-leao-vaticano.html",
+      "published": "2026-12-30"
+    },
+    {
+      "source": "CNBB",
+      "title": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para s",
+      "summary": "A mensagem de Leão XIV para o 60º Dia Mundial da Paz tem como tema \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\". O Pontífice alerta para o risco de que o uso da inteligência artificial no setor.",
+      "url": "https://www.cnbb.org.br/mensagem-do-papa-leao-xiv-para-o-dia-mundial-da-paz-que-a-politica-desarme-a-tecnologia-para-servir-a-paz/",
       "published": "2026-12-29"
     },
     {
-      "source": "Shalom",
-      "title": "Encontro de Taizé reúne 9 mil jovens de vários países na Polônia",
-      "summary": "Cerca de 9 mil jovens provenientes de países da Europa e de outros continentes estão reunidos na cidade de Łódź, na Polônia, para o 49º Encontro Europeu de Jovens de Taizé. Iniciado nesta segunda-feira (28), o evento segue até 1º de janeiro de 2027, proporcionando aos participantes cinco dias de oração, reflexão, partilha e convivência fraterna....",
-      "url": "https://comshalom.org/encontro-taize-2026-jovens-polonia/",
+      "source": "CNBB",
+      "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no",
+      "summary": "A formação dos agentes da Pastoral da Comunicação (Pascom), o planejamento das ações pastorais, a articulação com os regionais e a evangelização no ambiente digital estiveram entre os principais eixos de atuação da Comissão Episcopal para.",
+      "url": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/",
+      "published": "2026-12-30"
+    },
+    {
+      "source": "ACI Digital",
+      "title": "Morre o cardeal espanhol Julián Herranz canonista de dois papas",
+      "summary": "O cardeal espanhol Julián Herranz Casado, uma das figuras mais veteranas da Cúria Romana e um dos grandes especialistas em direito canônico das últimas décadas, morreu em Roma na madrugada de hoje (29), aos 96 anos. Nascido em 31 de março de 1930 em Baena, Herranz dedicou 66 anos de sua vida ao serviço da Santa Sé, onde trabalhou por sete pontificados, de são João XXIII a Leão XIV....",
+      "url": "https://www.acidigital.com/noticia/71757/morre-o-cardeal-espanhol-julian-herranz-canonista-de-dois-papas",
+      "published": "2026-12-29"
+    },
+    {
+      "source": "Aleteia",
+      "title": "O ano novo não promete uma vida sem dores, mas nos oferece a esperança de recomeçar",
+      "summary": "O calendário muda, os dias ganham novos números e, quase sem perceber, somos convidados a olhar novamente para o futuro. Não porque tudo o que passou tenha sido esquecido, mas porque compreendemos que a nossa história não precisa terminar.",
+      "url": "https://pt.aleteia.org/2026/12/30/o-ano-novo-nao-promete-uma-vida-sem-dores-mas-nos-oferece-a-esperanca-de-recomecar/",
+      "published": "2026-12-30"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Estados Unidos ataca Cuba: Após os ataques em Havana, vem o temor da escalada",
+      "summary": "Donald Trump anunciou na segunda-feira que os Estados Unidos realizaram um ataque com o objetivo de eliminar um importante programa de drones em Cuba e alertou o governo comunista contra qualquer retaliação. Sob minhas instruções, as.",
+      "url": "https://pt.aleteia.org/2026/12/29/estados-unidos-ataca-cuba-apos-os-ataques-em-havana-vem-o-temor-da-escalada/",
       "published": "2026-12-29"
     }
   ],
