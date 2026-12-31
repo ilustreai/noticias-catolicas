@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-30",
-  "editionLabel": "30 de dezembro de 2026",
+  "date": "2026-12-31",
+  "editionLabel": "31 de dezembro de 2026",
   "liturgical": {
     "country": "BR",
-    "rank": "tempo",
-    "season": "Tempo do Natal",
-    "celebrationTitle": "6º dia da Oitava do Natal",
-    "colorName": "branco",
-    "cssColor": "#FFFFFF",
-    "gospelShort": "Lc 2,36-40"
+    "rank": "memoria",
+    "season": "Tempo Comum",
+    "celebrationTitle": "São Silvestre I, papa",
+    "colorName": "verde",
+    "cssColor": "#2E7D32",
+    "gospelShort": "Jo 1,1-18"
   },
   "saint": {
-    "feast": "6º dia da Oitava do Natal",
-    "name": "Sagrada Família, um modelo para a atualidade",
-    "description": "Celebração litúrgica do dia: 6º dia da Oitava do Natal.",
-    "url": "https://santo.cancaonova.com/santo/sagrada-familia-um-modelo-para-a-atualidade/"
+    "feast": "São Silvestre I\\, papa",
+    "name": "São Silvestre I, o Papa que “recebeu” a Igreja de Constantino",
+    "description": "Celebração litúrgica do dia: São Silvestre I, papa.",
+    "url": "https://santo.cancaonova.com/santo/sao-silvestre-i-o-papa-que-recebeu-a-igreja-de-constantino/"
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo Lucas (Lc 2,36-40)",
+    "ref": "Evangelho de Jesus Cristo segundo João (Jo 1,1-18)",
     "lines": [
-      "Naquele tempo, havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser.",
-      "Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido.",
-      "Depois ficara viúva, e agora já estava com oitenta e quatro anos.",
-      "Não saía do Templo, dia e noite servindo a Deus com jejuns e orações.",
-      "Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.",
-      "Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade.",
-      "O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele."
+      "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.",
+      "No princípio estava ela com Deus.",
+      "Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito.",
+      "Nela estava a vida, e a vida era a luz dos homens.",
+      "E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.",
+      "Surgiu um homem enviado por Deus; Seu nome era João.",
+      "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
     ],
-    "body": "Naquele tempo, 36 havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37 Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38 Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém. 39 Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40 O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele. —",
-    "keyVerse": "Um dia sagrado brilhou para nós: Nações, vinde todas adorar o Senhor: pois hoje desceu grande luz sobre a terra!"
+    "body": "1 No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2 No princípio estava ela com Deus. 3 Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito. 4 Nela estava a vida, e a vida era a luz dos homens. 5 E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6 Surgiu um homem enviado por Deus; Seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz: 9 daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10 A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la. 11 Veio para o que era seu, e os seus não a acolheram. 12 Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome, 13 pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14 E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade. 15 Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: 'O que vem depois de mim passou à minha frente, porque ele existia antes de mim' \". 16 De sua plenitude todos nós recebemos graça por graça. 17 Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18 A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer. —",
+    "keyVerse": "A palavra se fez carne, entre nós ela habitou; e todos os que a acolheram, de Deus filhos se tornaram."
   },
   "sponsor": {
     "enabled": true,
@@ -39,60 +39,60 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Catequese de Leão XIV: um agradecimento aos sacerdotes",
-      "summary": "Leão XIV encerra as catequeses de 2026 falando sobre a identidade, a missão e a espiritualidade dos sacerdotes, inspirado no Decreto \"Presbyterorum Ordinis\", do Concílio Vaticano II. O Pontífice fez um agradecimento a todos eles, de modo.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-geral-presbyterorum-ordinis-catequese.html",
+      "title": "Dois jovens jesuítas, uma mesma vocação: viver para a maior glória de Deus",
+      "summary": "Na Audiência Geral desta quarta-feira, Leão XIV recordou o terceiro centenário da canonização dos dois jesuítas - um italiano e outro polonês - e confiou à sua intercessão as novas gerações, convidadas a escolher, entre tantas propostas.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-sao-estanislau-kostka-sao-luis-gonzaga-jesuitas-jovens.html",
       "published": "2026-12-30"
     },
     {
       "source": "Vatican News",
-      "title": "Taizé, 9 mil jovens em Łódź em nome do encontro e da paz",
-      "summary": "A cidade polonesa acolhe, pela primeira vez, o 49º Encontro Europeu de Jovens, promovido pela Comunidade de Taizé. Oração comum, partilha da fé e a hospitalidade das famílias locais unem peregrinos de todo o mundo. Leia tudo.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/taize-lodz-jovens-europa-igreja-papa-leao-vaticano.html",
+      "title": "Apelo do Papa: Cuba e EUA dialoguem pelo bem do povo cubano",
+      "summary": "Ao final da Audiência Geral desta quarta-feira, Leão XIV manifestou profunda preocupação com a situação em Cuba e pediu às autoridades dos dois países que iniciem um diálogo sincero e construtivo. Leia tudo.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-cuba-eua-audiencia-geral-30-dezembro.html",
       "published": "2026-12-30"
     },
     {
       "source": "CNBB",
-      "title": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para s",
-      "summary": "A mensagem de Leão XIV para o 60º Dia Mundial da Paz tem como tema \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\". O Pontífice alerta para o risco de que o uso da inteligência artificial no setor.",
-      "url": "https://www.cnbb.org.br/mensagem-do-papa-leao-xiv-para-o-dia-mundial-da-paz-que-a-politica-desarme-a-tecnologia-para-servir-a-paz/",
-      "published": "2026-12-29"
+      "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no",
+      "summary": "A formação dos agentes da Pastoral da Comunicação (Pascom), o planejamento das ações pastorais, a articulação com os regionais e a evangelização no ambiente digital estiveram entre os principais eixos de atuação da Comissão Episcopal para.",
+      "url": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/",
+      "published": "2026-12-30"
     },
     {
       "source": "CNBB",
-      "title": "Em Mensagem de Fim de Ano, CNBB deseja a paz fundada na dignidade humana, na justiça e na recon",
-      "summary": "Mais do que uma palavra, o presidente da CNBB reforça que a paz se manifesta em cada pessoa, no modo com acolhemos e agimos. \"Cultivada nas relações cotidianas, a paz alcança as famílias, comunidades e toda sociedade. A verdadeira paz vem.",
-      "url": "https://www.cnbb.org.br/em-mensagem-de-fim-de-ano-cnbb-deseja-a-paz-fundada-na-dignidade-humana-na-justica-e-na-reconciliacao/",
+      "title": "Encontros nacionais e fundo para Patrimônio Cultural marcam atuação da Comissão para a Cultura",
+      "summary": "Em 2026, a Comissão para a Cultura e a Educação da CNBB realizou encontros que marcaram a articulação da Igreja nas áreas em que atua. Também relevante foi o esforço institucional para garantir a preservação dos bens culturais, com a.",
+      "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-cultura-e-a-educacao/",
       "published": "2026-12-30"
     },
     {
       "source": "ACI Digital",
-      "title": "Leão XIV aceita renúncia de arcebispo de Rabat, investigado por supostos abusos",
-      "summary": "O cardeal Cristóbal López Romero renunciou ao seu ministério em julho, depois de receber denúncias de suposto comportamento inadequado com mulheres adultas.",
-      "url": "https://www.acidigital.com/noticia/71781/leao-xiv-aceita-renuncia-de-arcebispo-de-rabat-investigado-por-supostos-abusos",
+      "title": "Leão XIV explica por que o sacerdócio é reservado aos homens",
+      "summary": "O papa Leão XIV falou hoje (30) sobre por que o sacerdócio é reservado aos homens ao abordar o decreto Presbyterorum ordinis , no qual o Concílio Vaticano II falou organicamente sobre a identidade, a missão e a espiritualidade dos sacerdotes. “Com a eleição dos seus Apóstolos, Cristo designou homens que, por meio do Sacramento que constitui esses ministros específicos, sejam conformados a Cristo e capazes de agir em nome de Cristo Cabeça da Igreja, ao serviço dos seus irmãos e irmãs”, disse ele....",
+      "url": "https://www.acidigital.com/noticia/71769/leao-xiv-explica-por-que-o-sacerdocio-e-reservado-aos-homens",
       "published": "2026-12-30"
     },
     {
       "source": "ACI Digital",
-      "title": "Bispos na Flórida e vários grupos católicos pedem orações por Cuba",
-      "summary": "“Colocamos o destino de Cuba sob a proteção de sua Mãe e padroeira, Nossa Senhora da Caridade do Cobre, Rainha da Paz”, disse o arcebispo de Miami, EUA, Thomas Wenski.",
-      "url": "https://www.acidigital.com/noticia/71777/bispos-na-florida-e-varios-grupos-catolicos-pedem-oracoes-por-cuba",
+      "title": "Missionários combonianos abrigam mais de 600 pessoas em meio a ataques mortais contra cristãos",
+      "summary": "Centenas de pessoas, principalmente mulheres e crianças, buscaram refúgio em uma capela e uma escola para escapar da violência extremista que assola a região norte do país.",
+      "url": "https://www.acidigital.com/noticia/71775/missionarios-combonianos-abrigam-mais-de-600-pessoas-em-meio-a-ataques-mortais-contra-cristaos",
       "published": "2026-12-30"
     },
     {
       "source": "Aleteia",
-      "title": "O ano novo não promete uma vida sem dores, mas nos oferece a esperança de recomeçar",
-      "summary": "O calendário muda, os dias ganham novos números e, quase sem perceber, somos convidados a olhar novamente para o futuro. Não porque tudo o que passou tenha sido esquecido, mas porque compreendemos que a nossa história não precisa terminar.",
-      "url": "https://pt.aleteia.org/2026/12/30/o-ano-novo-nao-promete-uma-vida-sem-dores-mas-nos-oferece-a-esperanca-de-recomecar/",
-      "published": "2026-12-30"
+      "title": "Estados Unidos ataca Cuba: Após os ataques em Havana, vem o temor da escalada",
+      "summary": "Donald Trump anunciou na segunda-feira que os Estados Unidos realizaram um ataque com o objetivo de eliminar um importante programa de drones em Cuba e alertou o governo comunista contra qualquer retaliação. Sob minhas instruções, as.",
+      "url": "https://pt.aleteia.org/2026/12/29/estados-unidos-ataca-cuba-apos-os-ataques-em-havana-vem-o-temor-da-escalada/",
+      "published": "2026-12-29"
     }
   ],
   "closingQuote": {
-    "text": "Pôs-se a falar do menino a todos que esperavam a libertação de Jerusalém.",
-    "source": "Lucas 2,36-40"
+    "text": "E a Palavra se fez carne.",
+    "source": "João 1,1-18"
   },
   "liturgyHours": {
-    "reading": "Nasceu para nós um menino, foi-nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável, Deus forte, Pai dos tempos futuros, Príncipe da Paz.",
+    "reading": "Naquele dia, o povo do Senhor terá esplendor e glória, e o fruto da terra será de grande alegria para os sobreviventes de Israel. Então, os que forem deixados em Sião, os sobreviventes de Jerusalém, serão chamados santos, a saber, todos os...",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
