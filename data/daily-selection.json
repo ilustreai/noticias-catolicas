@@ -1,34 +1,28 @@
 {
-  "date": "2026-12-31",
-  "editionLabel": "31 de dezembro de 2026",
+  "date": "2027-01-01",
+  "editionLabel": "1 de janeiro de 2027",
   "liturgical": {
     "country": "BR",
-    "rank": "memoria",
+    "rank": "tempo",
     "season": "Tempo Comum",
-    "celebrationTitle": "São Silvestre I, papa",
+    "celebrationTitle": "",
     "colorName": "verde",
     "cssColor": "#2E7D32",
-    "gospelShort": "Jo 1,1-18"
+    "gospelShort": "Liturgia do Dia"
   },
   "saint": {
-    "feast": "São Silvestre I\\, papa",
-    "name": "São Silvestre I, o Papa que “recebeu” a Igreja de Constantino",
-    "description": "Celebração litúrgica do dia: São Silvestre I, papa.",
-    "url": "https://santo.cancaonova.com/santo/sao-silvestre-i-o-papa-que-recebeu-a-igreja-de-constantino/"
+    "feast": "2027-01-01",
+    "name": "Tempo Comum",
+    "description": "Liturgia do Tempo Comum.",
+    "url": ""
   },
   "gospel": {
-    "ref": "Evangelho de Jesus Cristo segundo João (Jo 1,1-18)",
+    "ref": "Liturgia do Dia",
     "lines": [
-      "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.",
-      "No princípio estava ela com Deus.",
-      "Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito.",
-      "Nela estava a vida, e a vida era a luz dos homens.",
-      "E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.",
-      "Surgiu um homem enviado por Deus; Seu nome era João.",
-      "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
+      "Que a Palavra de Deus ilumine nosso dia."
     ],
-    "body": "1 No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2 No princípio estava ela com Deus. 3 Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito. 4 Nela estava a vida, e a vida era a luz dos homens. 5 E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6 Surgiu um homem enviado por Deus; Seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz: 9 daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10 A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la. 11 Veio para o que era seu, e os seus não a acolheram. 12 Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome, 13 pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14 E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade. 15 Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: 'O que vem depois de mim passou à minha frente, porque ele existia antes de mim' \". 16 De sua plenitude todos nós recebemos graça por graça. 17 Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18 A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer. —",
-    "keyVerse": "A palavra se fez carne, entre nós ela habitou; e todos os que a acolheram, de Deus filhos se tornaram."
+    "body": "",
+    "keyVerse": ""
   },
   "sponsor": {
     "enabled": true,
@@ -39,60 +33,53 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Leão XIV em 2026: um ano a serviço da unidade e da paz",
-      "summary": "O ano das viagens internacionais e das visitas à Itália, da primeira encíclica, da cirurgia no Gemelli, dos novos cardeais, dos Consistórios, dos apelos e dos encontros. Doze meses intensos que viram delinear-se o perfil do primeiro.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-ano-2026-viagens-missao-pontificado-paz.html",
+      "title": "Mais de 2,4 milhões de fiéis participaram de encontros com Leão XIV em 2026",
+      "summary": "A Prefeitura da Casa Pontifícia divulgou os dados relativos à participação nas audiências, nas celebrações litúrgicas e nas orações marianas do meio-dia presididas pelo Papa ao longo de 2026. Os encontros dominicais e festivos para a.",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/2026-mais-2-milhoes-fieis-participaram-encontros-leao-xiv.html",
       "published": "2026-12-31"
     },
     {
       "source": "Vatican News",
-      "title": "Gaza: Pe. Romanelli diz que a paz é possível, mas são necessários passos concretos",
-      "summary": "O pároco da Sagrada Família relata aos meios de comunicação vaticanos a dramática situação da população da Faixa, onde o número de vítimas desde o início da guerra chegou a 75 mil. Apesar do cessar-fogo, os bombardeios continuam, enquanto.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/gaza-oriente-medio-paz-guerra-emergencia-direiros-humanos-igreja.html",
+      "title": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
+      "summary": "Ao presidir às Primeiras Vésperas da Solenidade de Maria Santíssima, Mãe de Deus, Leão XIV convidou a recordar os acontecimentos do ano transcorrido com um coração agradecido, a aprender com Maria a olhar o mundo com os olhos dos pequenos.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/te-deum-com-o-papa-leao-homilia-31-dezembro-2026-logica-de-deus.html",
       "published": "2026-12-31"
     },
     {
       "source": "CNBB",
-      "title": "Em Mensagem de Fim de Ano, CNBB deseja a paz fundada na dignidade humana, na justiça e na recon",
-      "summary": "Mais do que uma palavra, o presidente da CNBB reforça que a paz se manifesta em cada pessoa, no modo com acolhemos e agimos. \"Cultivada nas relações cotidianas, a paz alcança as famílias, comunidades e toda sociedade. A verdadeira paz vem.",
-      "url": "https://www.cnbb.org.br/em-mensagem-de-fim-de-ano-cnbb-deseja-a-paz-fundada-na-dignidade-humana-na-justica-e-na-reconciliacao/",
+      "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no",
+      "summary": "A formação dos agentes da Pastoral da Comunicação (Pascom), o planejamento das ações pastorais, a articulação com os regionais e a evangelização no ambiente digital estiveram entre os principais eixos de atuação da Comissão Episcopal para.",
+      "url": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/",
+      "published": "2026-12-30"
+    },
+    {
+      "source": "CNBB",
+      "title": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da",
+      "summary": "Em 2026, foram organizados 20 eventos e atividades pelo Secretariado-Geral ou pelas Comissões da Conferência Nacional do Brasil (CNBB). Os encontros, com diferentes públicos da ação da Igreja, tratatam de temas importantes para a vida da.",
+      "url": "https://www.cnbb.org.br/em-2026-cnbb-promoveu-20-eventos-e-encontros-com-temas-importantes-para-animacao-da-vida-da-igreja-no-brasil/",
       "published": "2026-12-30"
     },
     {
       "source": "ACI Digital",
-      "title": "Peregrinos tecerão “um verdadeiro campo de estrelas” no Ano Santo de Compostela, diz papa",
-      "summary": "O papa Leão XIV pediu que o Ano Santo de Compostela 2027 seja “um tempo de graça e de despertar espiritual” para as comunidades cristãs.",
-      "url": "https://www.acidigital.com/noticia/71807/peregrinos-tecerao-um-verdadeiro-campo-de-estrelas-no-ano-santo-de-compostela-diz-papa",
+      "title": "Oração para se despedir do ano que termina e receber o Ano Novo",
+      "summary": "O final de 2026 está se aproximando e o muitos se preparam para receber o ano novo com festas e fogos de artifício, mas muitos se esquecem de celebrá-lo com Deus, dono da vida e do tempo. Por isso, compartilhamos esta oração para rezar.",
+      "url": "https://www.acidigital.com/noticia/71787/oracao-para-o-ano-novo",
       "published": "2026-12-31"
     },
     {
       "source": "ACI Digital",
-      "title": "CNBB pede paz para o Brasil e para todos os povos em mensagem de Ano-Novo",
-      "summary": "“A paz fundada na dignidade humana, na justiça e reconciliação é o que a CNBB deseja para o Brasil e para todos os povos”, disse o arcebispo de Porto Alegre (RS), cardeal Jaime Spengler, presidente da Conferência Nacional dos Bispos do Brasil (CNBB), na mensagem de fim de ano divulgada ontem (30). “A verdadeira paz vem de Jesus Cristo e do seu Evangelho”, disse o cardeal em nome da CNBB. “Ela começa em cada pessoa, no modo como acolhemos, escutamos e agimos....",
-      "url": "https://www.acidigital.com/noticia/71793/cnbb-pede-paz-para-o-brasil-e-para-todos-os-povos-em-mensagem-de-ano-novo",
-      "published": "2026-12-31"
-    },
-    {
-      "source": "Aleteia",
-      "title": "O ano novo não promete uma vida sem dores, mas nos oferece a esperança de recomeçar",
-      "summary": "O calendário muda, os dias ganham novos números e, quase sem perceber, somos convidados a olhar novamente para o futuro. Não porque tudo o que passou tenha sido esquecido, mas porque compreendemos que a nossa história não precisa terminar.",
-      "url": "https://pt.aleteia.org/2026/12/30/o-ano-novo-nao-promete-uma-vida-sem-dores-mas-nos-oferece-a-esperanca-de-recomecar/",
-      "published": "2026-12-30"
-    },
-    {
-      "source": "Gaudium Press",
-      "title": "21 missionários assassinados em 2026; África é o continente mais atingido",
-      "summary": "Relatório anual da Agência Fides recorda bispo, sacerdotes, religiosa, catequistas e leigos mortos em meio a guerras e violência criminosa. Desde o início do século, 647 agentes pastorais perderam a vida violentamente.",
-      "url": "https://gaudiumpress.org/content/21-missionarios-assassinados-em-2026-africa-e-o-continente-mais-atingido/",
-      "published": "2026-12-31"
+      "title": "a Igreja celebra a solenidade de Santa Maria, Mãe de Deus",
+      "summary": "A solenidade de Santa Maria, Mãe de Deus (Theotokos) é a mais antiga que se conhece no Ocidente. Nas Catacumbas ou antiquíssimos subterrâneos de Roma, onde se reuniam os primeiros cristãos para celebrar a Santa Missa, encontram-se.",
+      "url": "https://www.acidigital.com/noticia/71813/igreja-celebra-a-solenidade-de-santa-maria-mae-de-deus",
+      "published": "2027-01-01"
     }
   ],
   "closingQuote": {
-    "text": "E a Palavra se fez carne.",
-    "source": "João 1,1-18"
+    "text": "Fazei tudo por amor.",
+    "source": "São Francisco de Sales"
   },
   "liturgyHours": {
-    "reading": "Naquele dia, o povo do Senhor terá esplendor e glória, e o fruto da terra será de grande alegria para os sobreviventes de Israel. Então, os que forem deixados em Sião, os sobreviventes de Jerusalém, serão chamados santos, a saber, todos os...",
+    "reading": "Deus deixará seu povo ao abandono, até ao tempo em que uma mãe der à luz; e o resto de seus irmãos se voltará para os filhos de Israel. Ele não recuará, apascentará com a força do Senhor e com a majestade do nome do Senhor seu Deus; e ele será a paz.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
