@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "editionLabel": "1 de janeiro de 2027",
+  "date": "2027-01-02",
+  "editionLabel": "2 de janeiro de 2027",
   "liturgical": {
     "country": "BR",
     "rank": "tempo",
@@ -11,7 +11,7 @@
     "gospelShort": "Liturgia do Dia"
   },
   "saint": {
-    "feast": "2027-01-01",
+    "feast": "2027-01-02",
     "name": "Tempo Comum",
     "description": "Liturgia do Tempo Comum.",
     "url": ""
@@ -33,52 +33,59 @@
   "news": [
     {
       "source": "Vatican News",
-      "title": "Moçambique: Papa pede proteção aos cristãos e respeito à liberdade religiosa",
-      "summary": "Ao final do Angelus deste primeiro dia de janeiro, Leão XIV manifestou profunda dor pelos ataques contra as comunidades cristãs no norte de Moçambique e pediu às autoridades que garantam os direitos fundamentais da população. No 60ª Dia.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-apelo-angelus-mocambique-paz-1-janeiro-2027.html",
-      "published": "2027-01-01"
+      "title": "Papa reza Angelus e faz apelos por paz no Oriente Médio no Dia dos Avós",
+      "summary": "O Papa Leão XIV rezou o Angelus deste domingo fazendo fortes apelos pela paz no Oriente Médio e na Terra Santa, e saudou os avós em seu dia.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-07/papa-apelos-angelus-oriente-medio-guerra-paz-dia-avos-idosos.html",
+      "published": "2027-01-02"
     },
     {
       "source": "Vatican News",
-      "title": "Leão XIV em 2026: um ano a serviço da unidade e da paz",
-      "summary": "O ano das viagens internacionais e das visitas à Itália, da primeira encíclica, da cirurgia no Gemelli, dos novos cardeais, dos Consistórios, dos apelos e dos encontros. Doze meses intensos que viram delinear-se o perfil do primeiro.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-ano-2026-viagens-missao-pontificado-paz.html",
-      "published": "2026-12-31"
+      "title": "Cardeais do mundo todo reunidos em Roma para o Consistório Extraordinário",
+      "summary": "O colégio cardinalício está reunido em Roma para o consistório convocado pelo Papa Leão XIV, com pauta voltada à reforma da Cúria e à nova evangelização.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-07/9-encontro-nacional-pascom-dias-aprendizados-imersao.html",
+      "published": "2027-01-02"
     },
     {
       "source": "CNBB",
-      "title": "Em Mensagem de Fim de Ano, CNBB deseja a paz fundada na dignidade humana, na justiça e na recon",
-      "summary": "Mais do que uma palavra, o presidente da CNBB reforça que a paz se manifesta em cada pessoa, no modo com acolhemos e agimos. \"Cultivada nas relações cotidianas, a paz alcança as famílias, comunidades e toda sociedade. A verdadeira paz vem.",
-      "url": "https://www.cnbb.org.br/em-mensagem-de-fim-de-ano-cnbb-deseja-a-paz-fundada-na-dignidade-humana-na-justica-e-na-reconciliacao/",
-      "published": "2026-12-30"
+      "title": "Bispos referenciais e assessores da Pastoral Familiar debatem aprofundamento da evangelização das famílias",
+      "summary": "A CNBB destacou o encontro voltado ao fortalecimento da Pastoral Familiar e ao amadurecimento da evangelização das famílias.",
+      "url": "https://www.cnbb.org.br/bispos-referenciais-e-assessores-pastoral-familiar-evangelizacao-das-familias/",
+      "published": "2027-01-02"
     },
     {
       "source": "ACI Digital",
-      "title": "A salvação nos envolve na luta contra as formas atuais de escravidão, diz Leão XIV",
-      "summary": "Leão XIV disse que existe em todo o mundo “uma grande necessidade de salvação, que de nenhuma forma pode ser garantida pelo culto ao poder e pela aceleração tecnológica”.",
-      "url": "https://www.acidigital.com/noticia/71817/a-salvacao-nos-envolve-na-luta-contra-as-formas-atuais-de-escravidao-diz-leao-xiv",
-      "published": "2027-01-01"
-    },
-    {
-      "source": "ACI Digital",
-      "title": "Gritos de ‘Allah Akbar’ forçam a evacuação da catedral de Estrasburgo",
-      "summary": "A polícia prendeu dois homens em Estrasburgo. As autoridades descartaram a possibilidade de terrorismo e revelaram que o homem que provocou a evacuação da catedral tinha histórico psiquiátrico.",
-      "url": "https://www.acidigital.com/noticia/71823/gritos-de-allah-akbar-forcam-a-evacuacao-da-catedral-de-estrasburgo",
-      "published": "2027-01-01"
+      "title": "Santuários brasileiros registram aumento de peregrinos em 2026",
+      "summary": "Aparecida, Juazeiro do Norte e outros santuários nacionais relatam crescimento significativo no número de visitantes neste ano.",
+      "url": "https://www.acidigital.com/noticia/52755/hoje-a-igreja-celebra-sao-joaquim-e-santana-padroeiros-dos-avos",
+      "published": "2027-01-02"
     },
     {
       "source": "Shalom",
-      "title": "Enquanto o Brasil espera, missões Shalom pelo mundo já celebram a chegada de 2027",
-      "summary": "De Taiwan a Portugal, missionários e participantes do Réveillon da Paz acolhem o novo ano com Santa Missa, Adoração ao Santíssimo, evangelização e fraternidade.",
-      "url": "https://comshalom.org/reveillon-da-paz-2027-shalom-pelo-mundo/",
-      "published": "2027-01-01"
+      "title": "Após recorde de público em 2025, Frei Gilson volta ao Palco Alive do Halleluya",
+      "summary": "Frei Gilson retorna ao Festival Halleluya cercado de expectativa após protagonizar uma das noites mais marcantes do evento no ano anterior.",
+      "url": "https://comshalom.org/apos-recorde-de-publico-em-2025-frei-gilson-volta-ao-palco-alive-do-halleluya/",
+      "published": "2027-01-02"
     },
     {
       "source": "Shalom",
-      "title": "Na virada do ano, missionários oferecem escuta e acolhimento a quem enfrenta a solidão",
-      "summary": "Iniciativa disponibiliza atendimento online com escuta e oração durante o Réveillon da Paz; na edição anterior, foram realizados quase 200 atendimentos.",
-      "url": "https://comshalom.org/aconselhamento-reveillon-da-paz/",
-      "published": "2026-12-31"
+      "title": "Adriana Arydes no Halleluya 2026: Cantora revisita canções de mais de duas décadas de missão",
+      "summary": "A cantora Adriana Arydes se apresentou no Festival Halleluya 2026 emocionando o público ao revisitar canções que marcaram sua trajetória de mais de vinte anos de missão.",
+      "url": "https://comshalom.org/adriana-arydes-no-halleluya-2026-cantora-revisita-cancoes-de-mais-de-duas-decadas-de-missao/",
+      "published": "2027-01-02"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Depois das urnas: A Igreja e o desafio de reunir um Brasil dividido",
+      "summary": "Quando o silêncio da noite de domingo, 25 de outubro de 2026, finalmente tomou conta das seções eleitorais espalhadas de Norte a Sul do país, o Brasil já conhecia o veredito soberano de suas urnas. A matemática democrática havia cumprido.",
+      "url": "https://pt.aleteia.org/2027/01/01/depois-das-urnas-a-igreja-e-o-desafio-de-reunir-um-brasil-dividido/",
+      "published": "2027-01-01"
+    },
+    {
+      "source": "Aleteia",
+      "title": "Sempre online, sempre cansados: a ilusão da produtividade que nos está a esgotar",
+      "summary": "O mundo digital mudou radicalmente o ritmo da vida humana. Antigamente ditado pelo nascer e pôr do sol, hoje vivemos em uma avalanche digital que nos esgota.",
+      "url": "https://pt.aleteia.org/2026/07/27/sempre-online-sempre-cansados-a-ilusao-da-produtividade-que-nos-esta-a-esgotar",
+      "published": "2027-01-02"
     }
   ],
   "closingQuote": {
@@ -86,7 +93,7 @@
     "source": "São Francisco de Sales"
   },
   "liturgyHours": {
-    "reading": "Deus deixará seu povo ao abandono, até ao tempo em que uma mãe der à luz; e o resto de seus irmãos se voltará para os filhos de Israel. Ele não recuará, apascentará com a força do Senhor e com a majestade do nome do Senhor seu Deus; e ele será a paz.",
+    "reading": "Aprendi a Sabedoria sem maldade e reparto-a sem inveja; não escondo a sua riqueza. É um tesouro inesgotável para os homens; os que a adquirem atraem a amizade de Deus, porque recomendados pelos dons da instrução.",
     "url": "https://www.paulus.com.br/portal/liturgia-diaria-das-horas/"
   }
 }
